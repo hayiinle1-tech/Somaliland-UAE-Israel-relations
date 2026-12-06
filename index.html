@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Somaliland–UAE–Israel Relations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: analyst's desk — sober, precise, neutral about a contested status.
+   IDEA: a nautical chart of the Gulf of Aden with a triangle of relations drawn on it.
+   PICTURE: live triangle network (SL, UAE, IL) with pressure actors around it.
+   COLOUR+TYPE: chart-sea ground, ink; actor colours from flags (green, red, blue); Archivo + Inter.
+   LAYOUT: finding + figures, network, simulator (controls | results), timeline, method. */
+:root{color-scheme:light dark;--bg:light-dark(#eef3f2,#0a1820);--card:light-dark(#ffffff,#10242e);--ink:light-dark(#0b2230,#e4eef1);--mute:light-dark(#4d6470,#94aab4);--line:light-dark(#cfdcdf,#22404c);--sea:light-dark(#0b2a3a,#06131a);--sl:#16834a;--uae:#b91c1c;--il:#1e4fd6;--pos:light-dark(#0f766e,#2dd4bf);--neg:light-dark(#c2410c,#fb923c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;font-weight:700;line-height:1.08;text-wrap:balance;margin:0 0 .4em}
+h2{font-size:clamp(24px,3vw,32px)}a{color:inherit}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.wrap{max-width:1240px;margin:auto}
+.mute{color:var(--mute)}.small{font-size:13px}
+.fig{position:relative;min-height:340px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+button,select,input{font:inherit}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--il);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--sea);color:#e8f2f5}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,48px);align-items:center}
+.hero h1{font-size:clamp(32px,4.6vw,50px)}
+.hero p{max-width:62ch;color:#b9cdd4}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
+.kpi{border-top:3px solid var(--c);padding-top:8px}
+.kpi b{display:block;font:700 clamp(28px,3.4vw,40px)/1 Archivo,sans-serif;white-space:nowrap}
+.kpi span{font-size:13px;color:#b9cdd4}
+.net{min-height:400px;background:radial-gradient(circle at 50% 55%,#12405566,transparent 70%);border-radius:14px}
+.meta{margin-top:18px;font-size:13px;color:#9fb6be}
+@media(max-width:760px){.hero .grid{grid-template-columns:1fr}.net{min-height:330px}}
+</style>
+<header class="band hero">
+ <div class="wrap grid">
+  <div>
+   <h1>Somaliland, the UAE and Israel: recognition by one, ports and bases from another</h1>
+   <p>Israel is still the only UN member state that recognises Somaliland (since 26 Dec 2025). The UAE runs Berbera port and is expanding facilities there but has not recognised it. Somalia's federal government treats both moves as violations of its sovereignty. This site tracks the news, scores each relationship, and lets you test where it could go.</p>
+   <div class="kpis" id="kpis"></div>
+   <div class="meta" id="meta">Loading data…</div>
+  </div>
+  <div><div class="fig net"><svg id="net" role="img" aria-label="Network of relations between Somaliland, UAE and Israel with outside actors"></svg></div>
+   <p class="meta" style="text-align:center">Line width = strength of the index · solid = cooperative, dashed = adversarial · dots: orange = opposes, teal = supports, grey = undecided</p></div>
+ </div>
+</header>
+
+<style>
+.sim{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:clamp(20px,3vw,40px)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,2.4vw,26px)}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 18px}
+.presets button,.btn{min-height:44px;padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.presets button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.drv{margin-bottom:14px}.drv label{display:flex;justify-content:space-between;gap:10px;font-weight:500;font-size:15px}
+.drv output{font-variant-numeric:tabular-nums;color:var(--mute)}
+.drv small{display:block;color:var(--mute);font-size:13px;line-height:1.35}
+input[type=range]{width:100%;height:30px;accent-color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+select{min-height:44px;padding:6px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:16px}
+.out{display:grid;gap:10px;margin:14px 0 22px}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) 3.6em;gap:10px;align-items:center}
+.bar .t{font-size:14px}.bar .track{grid-column:1/-1;height:10px;border-radius:6px;background:var(--line);overflow:hidden}
+.bar .fill{height:100%;background:var(--c,var(--ink));transition:width .5s}
+.bar b{text-align:right;font-variant-numeric:tabular-nums;grid-row:1;grid-column:2}
+.fan{min-height:260px}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--mute)}.legend i{display:inline-block;width:14px;height:4px;border-radius:2px;margin-right:6px;vertical-align:middle}
+@media(max-width:860px){.sim{grid-template-columns:1fr}}
+</style>
+<section class="band" id="simulator">
+ <div class="wrap">
+  <h2>Scenario simulator</h2>
+  <p class="mute" style="max-width:70ch">Set the drivers, then run 2,000 Monte Carlo paths. Each month, events fire with probabilities that depend on the drivers and on what has already happened (for example, a US recognition makes others more likely). The weights are stated assumptions for exploring scenarios, not a forecast.</p>
+  <div class="sim">
+   <div class="panel">
+    <div class="presets" id="presets"></div>
+    <div id="drivers"></div>
+    <div class="row"><label for="hz">Horizon</label>
+     <select id="hz"><option value="12">12 months</option><option value="24" selected>24 months</option><option value="36">36 months</option></select>
+     <button class="btn" id="run">Run again</button></div>
+   </div>
+   <div class="panel">
+    <h3 id="outTitle">Chance within 24 months</h3>
+    <div class="out" id="out"></div>
+    <h3>Alignment index by dyad (−100 hostile … +100 allied)</h3>
+    <div class="legend"><span><i style="background:var(--il)"></i>Somaliland–Israel</span><span><i style="background:var(--uae)"></i>Somaliland–UAE</span><span><i style="background:#8a6d1f"></i>UAE–Israel</span><span>median line, shaded 10–90% of paths</span></div>
+    <div class="fig fan"><svg id="fan" role="img" aria-label="Projected alignment index by dyad"></svg></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.tl-tools{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 16px}
+.tl-tools input{min-height:44px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:16px;flex:1 1 220px}
+.ev{display:grid;grid-template-columns:7.2em minmax(0,1fr) 3.2em;gap:14px;padding:14px 0;border-top:1px solid var(--line);align-items:start}
+.ev time{font-variant-numeric:tabular-nums;color:var(--mute);font-size:14px;white-space:nowrap}
+.ev h4{margin:0 0 4px;font:600 16px/1.35 Inter,sans-serif}
+.ev h4 a{text-decoration:none}.ev h4 a:hover{text-decoration:underline}
+.tags{display:flex;flex-wrap:wrap;gap:6px;font-size:13px}
+.tag{padding:1px 8px;border-radius:20px;border:1px solid var(--line);color:var(--mute)}
+.tag.d{color:#fff;border-color:transparent;background:var(--c)}
+.sc{text-align:right;font:700 16px Archivo,sans-serif;font-variant-numeric:tabular-nums}
+.sc.p{color:var(--pos)}.sc.n{color:var(--neg)}
+.count{font-size:13px;color:var(--mute)}
+@media(max-width:560px){.ev{grid-template-columns:minmax(0,1fr) 3em}.ev time{grid-column:1/-1}}
+</style>
+<section class="band" id="timeline" style="background:var(--card);border-block:1px solid var(--line)">
+ <div class="wrap">
+  <h2>Event timeline</h2>
+  <p class="mute small">Curated milestones plus items collected by the daily scraper. Score: −10 (conflict) to +10 (cooperation), from a keyword lexicon. Click a headline for the source.</p>
+  <div class="tl-tools">
+   <input id="q" type="search" placeholder="Search headlines, e.g. Berbera" aria-label="Search events">
+   <select id="fd" aria-label="Filter by relationship"><option value="">All relationships</option><option>SL-IL</option><option>SL-UAE</option><option>UAE-IL</option><option value="TRI">All three</option></select>
+   <select id="ft" aria-label="Filter by type"><option value="">All types</option><option>recognition</option><option>diplomatic</option><option>military</option><option>economic</option><option>condemnation</option><option>threat</option><option value="external-pressure">outside pressure</option></select>
+  </div>
+  <div class="count" id="count"></div>
+  <div id="list"></div>
+ </div>
+</section>
+
+<style>
+.meth{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.meth p,.meth li{font-size:15px}
+details{margin-top:24px}summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+textarea{width:100%;min-height:140px;font:13px/1.4 ui-monospace,monospace;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:10px}
+pre{overflow-x:auto;font-size:13px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}
+footer{font-size:13px;color:var(--mute)}
+</style>
+<section class="band" id="method">
+ <div class="wrap">
+  <h2>How it works and what it can't tell you</h2>
+  <div class="meth">
+   <div><h3>Scraper</h3><p><code>scraper/scraper.py</code> reads Google News searches and regional feeds daily (via GitHub Actions), keeps items naming at least two of the three actors, tags the relationship and event type, scores tone, and merges new items into <code>data/events.json</code>, which this page loads.</p></div>
+   <div><h3>Index</h3><p>Each relationship's index is the sum of event scores, weighted so that an event loses half its weight in about eight months, scaled to ±100. Items about all three count towards each pair. Condemnations by Mogadishu, the AU, Egypt, Türkiye or Saudi Arabia are tagged as outside pressure and score 0, because they are about the triangle rather than between its members. Tone scoring by keywords is rough: read the sources.</p></div>
+   <div><h3>Positions</h3><p>Somaliland considers itself independent since 1991. Somalia's federal government, the African Union, Egypt, Türkiye and others reject Israel's recognition as a breach of Somalia's territorial integrity. The US has kept its non-recognition policy. The page records these positions and doesn't take a side.</p></div>
+  </div>
+  <details><summary>Model assumptions (monthly probabilities)</summary>
+   <pre id="eqs"></pre></details>
+  <details><summary>Paste your own events JSON</summary>
+   <p class="small mute">Same shape as data/events.json: {"events":[{"date","title","url","source","dyads":["SL-IL"],"types":["diplomatic"],"score":3}]}</p>
+   <textarea id="paste" aria-label="Events JSON"></textarea>
+   <div class="row" style="margin-top:8px"><button class="btn" id="load">Load events</button><span id="perr" class="small"></span></div>
+  </details>
+  <footer style="margin-top:32px">Built by Hayiinle Solutions · Together Better Tomorrow · Seed events checked against linked sources on 6 Dec 2026.</footer>
+ </div>
+</section>
+
+<script id="seed" type="application/json">{"updated": "2026-12-06T17:00:00+00:00", "events": [{"id": "seed-2026-12-03", "date": "2026-12-03", "title": "Israel still the only UN member to recognise Somaliland; maritime-security cooperation discussed", "source": "Kaab TV", "url": "https://en.kaabtv.com/somaliland-israel-ties-deepen-amid-regional-tensions/", "dyads": ["SL-IL"], "types": ["diplomatic", "military"], "score": 3, "others": ["Houthis"], "origin": "curated", "actors": ["IL", "SL"]}, {"id": "seed-2026-11-20", "date": "2026-11-20", "title": "NYT investigation details UAE military infrastructure in Somaliland and Puntland", "source": "Times of Israel blogs", "url": "https://blogs.timesofisrael.com/from-berbera-to-washington-military-reality-behind-somalilands-strategic-rise/", "dyads": ["SL-UAE"], "types": ["military"], "score": 1, "others": ["USA"], "origin": "curated", "actors": ["SL", "UAE"]}, {"id": "seed-2026-11-19", "date": "2026-11-19", "title": "Mogadishu orders UAE ambassador out within 72h; Abu Dhabi says embassy closed since January", "source": "Times of Israel blogs", "url": "https://blogs.timesofisrael.com/mogadishu-escalates-against-the-uae-as-somaliland-widens-its-partnerships/", "dyads": ["SL-UAE"], "types": ["condemnation", "diplomatic", "external-pressure"], "score": 0, "others": ["Somalia(FGS)"], "origin": "curated", "actors": ["SL", "UAE"]}, {"id": "seed-2026-11-17", "date": "2026-11-17", "title": "Somalia's president accuses UAE of major role in Israel's recognition of Somaliland", "source": "Dawan", "url": "https://www.dawan.africa/news/uae-played-major-role-in-israels-recognition-of-somaliland-somalias-president-says", "dyads": ["TRI"], "types": ["condemnation", "recognition", "external-pressure"], "score": 0, "others": ["Somalia(FGS)"], "origin": "curated", "actors": ["IL", "SL", "UAE"]}, {"id": "seed-2026-07-06", "date": "2026-07-06", "title": "Le Monde: UAE developing military infrastructure at Berbera airport that could serve US and Israeli interests", "source": "The New Arab", "url": "https://www.newarab.com/news/uae-quietly-building-military-base-somaliland", "dyads": ["TRI", "SL-UAE"], "types": ["military"], "score": 2, "others": ["USA"], "origin": "curated", "actors": ["IL", "SL", "UAE"]}, {"id": "seed-2026-06-15", "date": "2026-06-15", "title": "Somaliland opens embassy to Israel in Jerusalem", "source": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Israel%E2%80%93Somaliland_relations", "dyads": ["SL-IL"], "types": ["diplomatic"], "score": 6, "others": [], "origin": "curated", "actors": ["IL", "SL"]}, {"id": "seed-2026-05-21", "date": "2026-05-21", "title": "Emirati official's remarks spark talk of UAE recognising Somaliland", "source": "The New Arab", "url": "https://www.newarab.com/news/will-uae-follow-israels-footsteps-and-recognise-somaliland", "dyads": ["SL-UAE"], "types": ["recognition"], "score": 3, "others": [], "origin": "curated", "actors": ["SL", "UAE"]}, {"id": "seed-2026-04-15", "date": "2026-04-15", "title": "Israel appoints Michael Lotem as ambassador to Somaliland", "source": "Alhurra", "url": "https://alhurra.com/en/21052", "dyads": ["SL-IL"], "types": ["diplomatic"], "score": 5, "others": [], "origin": "curated", "actors": ["IL", "SL"]}, {"id": "seed-2026-02-15", "date": "2026-02-15", "title": "Somaliland appoints first ambassador to Israel (Mohamed Hagi)", "source": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Israel%E2%80%93Somaliland_relations", "dyads": ["SL-IL"], "types": ["diplomatic"], "score": 5, "others": [], "origin": "curated", "actors": ["IL", "SL"]}, {"id": "seed-2026-01-12", "date": "2026-01-12", "title": "Somalia cancels all agreements with UAE; Somaliland rejects the ruling for its own deals and calls UAE a trusted friend", "source": "Dawn / AFP", "url": "https://www.dawn.com/news/1966668", "dyads": ["SL-UAE"], "types": ["condemnation", "economic", "external-pressure"], "score": 2, "others": ["Somalia(FGS)"], "origin": "curated", "actors": ["SL", "UAE"]}, {"id": "seed-2026-01-08", "date": "2026-01-08", "title": "Yemeni STC leader al-Zubaidi reportedly transits Berbera en route to UAE", "source": "AP / Yahoo", "url": "https://www.yahoo.com/news/articles/somalia-cancels-agreements-uae-over-175326944.html", "dyads": ["SL-UAE"], "types": ["military"], "score": 1, "others": ["Saudi"], "origin": "curated", "actors": ["SL", "UAE"]}, {"id": "seed-2026-01-06", "date": "2026-01-06", "title": "Israeli FM Gideon Sa'ar visits Hargeisa, meets President Abdullahi", "source": "Middle East Eye", "url": "https://www.middleeasteye.net/news/somaliland-leader-says-israeli-firm-could-be-granted-port-access", "dyads": ["SL-IL"], "types": ["diplomatic"], "score": 5, "others": [], "origin": "curated", "actors": ["IL", "SL"]}, {"id": "seed-2025-12-28", "date": "2025-12-28", "title": "Houthis threaten Somaliland after recognition", "source": "AP / Yahoo", "url": "https://www.yahoo.com/news/articles/israels-recognition-breakaway-somaliland-brings-155718603.html", "dyads": ["SL-IL"], "types": ["threat"], "score": -6, "others": ["Houthis"], "origin": "curated", "actors": ["IL", "SL"]}, {"id": "seed-2025-12-27", "date": "2025-12-27", "title": "Somalia, African Union, Egypt reject Israel's recognition of Somaliland", "source": "PBS / AP", "url": "https://www.pbs.org/newshour/world/african-regional-bodies-reject-somalilands-recognition-as-independent-nation-by-israel", "dyads": ["SL-IL"], "types": ["condemnation", "external-pressure"], "score": 0, "others": ["Somalia(FGS)", "AU/IGAD", "Egypt"], "origin": "curated", "actors": ["IL", "SL"]}, {"id": "seed-2025-12-26", "date": "2025-12-26", "title": "Israel recognises Somaliland; joint declaration signed; Somaliland states intent to join Abraham Accords", "source": "Al Jazeera", "url": "https://aljazeera.com/news/2025/12/26/israel-becomes-first-country-to-recognise-somaliland", "dyads": ["SL-IL", "TRI"], "types": ["recognition", "diplomatic"], "score": 9, "others": [], "origin": "curated", "actors": ["IL", "SL", "UAE"]}, {"id": "seed-2025-10-15", "date": "2025-10-15", "title": "Satellite imagery later shows excavation and works at Berbera airport (Oct 2025–Mar 2026)", "source": "Jerusalem Post / Le Monde", "url": "https://jpost.com/middle-east/article-915630", "dyads": ["SL-UAE", "TRI"], "types": ["military"], "score": 3, "others": [], "origin": "curated", "actors": ["IL", "SL", "UAE"]}, {"id": "seed-2024-01-01", "date": "2024-01-01", "title": "Ethiopia–Somaliland MoU on sea access, with UAE backing", "source": "Times of Israel blogs", "url": "https://blogs.timesofisrael.com/across-the-red-sea-the-uae-somaliland-strategic-convergence/", "dyads": ["SL-UAE"], "types": ["economic", "recognition"], "score": 4, "others": ["Ethiopia", "Somalia(FGS)"], "origin": "curated", "actors": ["SL", "UAE"]}, {"id": "seed-2020-08-13", "date": "2020-08-13", "title": "Israel–UAE normalisation (Abraham Accords) announced; Somaliland voices support", "source": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Israel%E2%80%93Somaliland_relations", "dyads": ["UAE-IL", "SL-IL"], "types": ["recognition", "diplomatic"], "score": 7, "others": [], "origin": "curated", "actors": ["IL", "SL", "UAE"]}, {"id": "seed-2019-06-01", "date": "2019-06-01", "title": "Berbera base plan revised; airport redirected toward civilian use", "source": "Alhurra", "url": "https://alhurra.com/en/21052", "dyads": ["SL-UAE"], "types": ["military", "economic"], "score": -1, "others": [], "origin": "curated", "actors": ["SL", "UAE"]}, {"id": "seed-2017-02-12", "date": "2017-02-12", "title": "Somaliland accepts UAE bid for a military base at Berbera; airport use for military purposes", "source": "The New Arab", "url": "https://www.newarab.com/news/uae-quietly-building-military-base-somaliland", "dyads": ["SL-UAE"], "types": ["military"], "score": 6, "others": [], "origin": "curated", "actors": ["SL", "UAE"]}, {"id": "seed-2016-09-05", "date": "2016-09-05", "title": "DP World wins 30-year concession to run Berbera port", "source": "AP / Yahoo", "url": "https://www.yahoo.com/news/articles/somalia-cancels-agreements-uae-over-175326944.html", "dyads": ["SL-UAE"], "types": ["economic"], "score": 6, "others": [], "origin": "curated", "actors": ["SL", "UAE"]}]}</script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const DY={'SL-IL':{n:'Somaliland–Israel',c:'var(--il)'},'SL-UAE':{n:'Somaliland–UAE',c:'var(--uae)'},'UAE-IL':{n:'UAE–Israel',c:'#8a6d1f'},'TRI':{n:'All three',c:'#475569'},'SL-only':{n:'Somaliland',c:'var(--sl)'}};
+let DATA=JSON.parse($('#seed').textContent);
+
+/* ---------- indices from events ---------- */
+function indices(evs){
+  const now=new Date(),r={'SL-IL':0,'SL-UAE':0,'UAE-IL':0},last={'SL-IL':0,'SL-UAE':0,'UAE-IL':0};
+  for(const e of evs){
+    const age=(now-new Date(e.date+'T12:00:00'))/864e5, w=Math.pow(.5,age/240);
+    const ds=new Set((e.dyads||[]).flatMap(d=>d==='TRI'?Object.keys(r):[d]));
+    for(const d of ds) if(d in r){r[d]+=e.score*w; if(age<=90) last[d]+=e.score*w;}
+  }
+  const base={'UAE-IL':38}; // Abraham Accords baseline (normalised since 2020)
+  const out={};for(const d in r){out[d]=Math.max(-100,Math.min(100,Math.round((base[d]||0)+r[d]*4)));}
+  return {v:out,d90:Object.fromEntries(Object.keys(last).map(k=>[k,Math.round(last[k]*4)]))};
+}
+
+/* ---------- header ---------- */
+function header(){
+  const {v,d90}=indices(DATA.events);
+  $('#kpis').innerHTML=['SL-IL','SL-UAE','UAE-IL'].map(k=>`<div class="kpi" style="--c:${DY[k].c}"><b>${v[k]>0?'+':''}${v[k]}</b><span>${DY[k].n} index · ${d90[k]>=0?'+':''}${d90[k]} from last 90 days</span></div>`).join('');
+  const sc=DATA.events.filter(e=>e.origin==='scraped').length;
+  $('#meta').textContent=`${DATA.events.length} events (${sc} scraped) · updated ${DATA.updated?new Date(DATA.updated).toLocaleString():'—'}`;
+  drawNet(v);
+}
+const net=$('#net');
+function drawNet(v){
+  net._v=v||net._v; v=net._v; if(!v)return;
+  const W=net.clientWidth,H=net.clientHeight,sm=W<480,R=sm?26:34;
+  const N={SL:{x:W*.5,y:H*.74,l:'Somaliland',c:'#16834a'},UAE:{x:W*.22,y:H*.3,l:'UAE',c:'#b91c1c'},IL:{x:W*.78,y:H*.3,l:'Israel',c:'#1e4fd6'}};
+  const O=[['Somalia (FGS)',.5,.97,-1],['Houthis',.06,.62,-1],['Türkiye',.94,.62,-1],['Ethiopia',.2,.93,1],['USA',.5,.08,0],['Egypt / AU',.8,.93,-1]];
+  const E=[['SL','IL','SL-IL'],['SL','UAE','SL-UAE'],['UAE','IL','UAE-IL']];
+  let s='';
+  for(const [a,b,k] of E){const x=v[k],w=2+Math.abs(x)/9,c=x>=0?'#5eead4':'#fb923c',A=N[a],B=N[b];
+    s+=`<line x1="${A.x}" y1="${A.y}" x2="${B.x}" y2="${B.y}" stroke="${c}" stroke-width="${w}" stroke-linecap="round" opacity=".85" ${x<0?'stroke-dasharray="6 6"':''}/>`;
+    const mx=(A.x+B.x)/2,my=(A.y+B.y)/2+(k==='UAE-IL'?-12:0);
+    s+=`<rect x="${mx-24}" y="${my-13}" width="48" height="26" rx="13" fill="#0b2a3a" stroke="${c}"/><text x="${mx}" y="${my+5}" text-anchor="middle" fill="#e8f2f5" font-size="13" font-weight="600">${x>0?'+':''}${x}</text>`;}
+  for(const [l,px,py,t] of O){const x=W*px,y=H*py,c=t<0?'#fb923c':t>0?'#5eead4':'#cbd5e1';
+    if(sm&&l==='Egypt / AU')continue;
+    s+=`<g opacity=".9"><circle cx="${x}" cy="${y}" r="4" fill="${c}"/><text x="${x}" y="${y-9}" text-anchor="middle" fill="#9fb6be" font-size="${sm?11:12}">${l}</text></g>`;}
+  for(const k in N){const n=N[k];
+    s+=`<circle cx="${n.x}" cy="${n.y+3}" r="${R}" fill="#000" opacity=".25"/><circle cx="${n.x}" cy="${n.y}" r="${R}" fill="${n.c}" stroke="#e8f2f5" stroke-width="2"/><text x="${n.x}" y="${n.y+5}" text-anchor="middle" fill="#fff" font-weight="700" font-size="${sm?12:14}">${k}</text><text x="${n.x}" y="${n.y+R+18}" text-anchor="middle" fill="#e8f2f5" font-size="13">${n.l}</text>`;}
+  net.innerHTML=s;
+}
+const roN=new ResizeObserver(()=>drawNet());roN.observe(net);
+
+/* ---------- simulator ---------- */
+const DRV=[
+ ['il','Israeli engagement push','Embassy, visits, investment, security cooperation',70],
+ ['uae','UAE strategic appetite in Berbera','Port, airfield and base build-out',75],
+ ['us','US openness to recognition','Pressure in Congress, policy review',35],
+ ['fgs','Mogadishu and allies\' counter-pressure','Somalia, Türkiye, Egypt, Saudi Arabia, AU, Arab League',65],
+ ['hou','Red Sea / Houthi threat level','Attacks on shipping, threats to Somaliland',55],
+ ['eth','Ethiopia sea-access push','Revival of the 2024 MoU',40],
+ ['cost','Backlash cost (Arab/Muslim opinion)','Domestic and Gulf costs of being seen with Israel',55],
+ ['coh','Somaliland internal cohesion','Stability in the east and Awdal; elite consensus',60]];
+const PRE={'Current trend':{},'US recognises track':{us:85,il:80,fgs:55,eth:55},'Backlash and freeze':{cost:85,fgs:85,il:45,uae:55,us:20},'Red Sea escalation':{hou:90,il:85,uae:85,cost:65},'Mogadishu–Abu Dhabi thaw':{fgs:40,uae:55,cost:65,us:25}};
+const st=Object.fromEntries(DRV.map(d=>[d[0],d[3]]));
+$('#drivers').innerHTML=DRV.map(([k,l,h])=>`<div class="drv"><label for="d-${k}">${l}<output id="o-${k}">${st[k]}</output></label><small>${h}</small><input type="range" id="d-${k}" min="0" max="100" step="5" value="${st[k]}"></div>`).join('');
+$('#presets').innerHTML=Object.keys(PRE).map((p,i)=>`<button aria-pressed="${i===0}" data-p="${esc(p)}">${p}</button>`).join('');
+$('#presets').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  const p={...Object.fromEntries(DRV.map(d=>[d[0],d[3]])),...PRE[b.dataset.p]};
+  for(const k in p){st[k]=p[k];$('#d-'+k).value=p[k];$('#o-'+k).textContent=p[k];}
+  document.querySelectorAll('#presets button').forEach(x=>x.setAttribute('aria-pressed',x===b));run();});
+$('#drivers').addEventListener('input',e=>{const k=e.target.id.slice(2);st[k]=+e.target.value;$('#o-'+k).textContent=e.target.value;
+  document.querySelectorAll('#presets button').forEach(x=>x.setAttribute('aria-pressed','false'));clearTimeout(run.t);run.t=setTimeout(run,120);});
+$('#hz').addEventListener('change',run);$('#run').addEventListener('click',run);
+
+const sig=x=>1/(1+Math.exp(-x));
+const OUT=[['uaeR','UAE formally recognises Somaliland','var(--uae)'],['usR','United States recognises Somaliland','#475569'],['othR','At least one more state recognises','var(--sl)'],['ilMil','Israeli military or intelligence presence confirmed','var(--il)'],['strike','Houthi strike on Somaliland territory','var(--neg)'],['down','Somaliland–Israel ties downgraded','var(--neg)'],['thaw','Somalia–UAE ties restored','var(--pos)']];
+const EQ=s=>({
+ usR:sig(-7.2+.05*s.us+.008*s.il-.012*s.fgs),
+ uaeR:(f)=>sig(-7.4+.03*s.uae+.012*s.us+.006*s.il-.03*s.cost-.012*s.fgs+(f.usR?2.2:0)+(f.othR?.6:0)-(f.thaw?1.8:0)),
+ othR:(f)=>sig(-6.6+.018*s.us+.02*s.eth+.008*s.uae-.016*s.fgs+(f.usR?2.0:0)+(f.uaeR?1.2:0)),
+ ilMil:(f)=>sig(-7.6+.035*s.il+.022*s.hou+.012*s.uae-.012*s.cost),
+ strike:(f)=>sig(-8.4+.045*s.hou+(f.ilMil?1.4:0)+(f.uaeR?.4:0)),
+ down:(f)=>sig(-7.2+.03*s.cost+.02*s.fgs-.03*s.coh-.01*s.il+(f.strike?1:0)),
+ thaw:(f)=>sig(-5.6-.035*s.fgs+.02*s.cost+.006*(100-s.uae)-(f.uaeR?3:0))});
+$('#eqs').textContent=`logit p = intercept + Σ weight × driver (0–100); conditional boosts once an event has happened
+US recognises      = −7.2 + .05·US + .008·IL − .012·FGS
+UAE recognises     = −7.4 + .03·UAE + .012·US + .006·IL − .03·Cost − .012·FGS  (+2.2 if US recognised, +.6 if another state did, −1.8 after a Somalia–UAE thaw)
+Another recognises = −6.6 + .018·US + .02·ETH + .008·UAE − .016·FGS  (+2.0 if US, +1.2 if UAE)
+Israeli presence   = −7.6 + .035·IL + .022·Houthi + .012·UAE − .012·Cost
+Houthi strike      = −8.4 + .045·Houthi  (+1.4 if Israeli presence confirmed, +.4 if UAE recognised)
+Ties downgraded    = −7.2 + .03·Cost + .02·FGS − .03·Cohesion − .01·IL  (+1 after a strike)
+Somalia–UAE thaw   = −5.6 − .035·FGS + .02·Cost + .006·(100−UAE)  (−3 if UAE recognised)
+Index drift/month: SL–IL +.06·(IL−50) −.04·(Cost−50) ±4 noise; SL–UAE +.06·(UAE−50) ±4; UAE–IL +.03·(UAE+IL−100) −.03·(Cost−50) ±3.
+Jumps: recognition by UAE +25 SL–UAE, +8 UAE–IL; downgrade −35 SL–IL; strike +6 SL–IL (rally), −4 SL–UAE.`;
+
+function run(){
+  const T=+$('#hz').value,Nr=2000,s={...st},eq=EQ(s),cnt=Object.fromEntries(OUT.map(o=>[o[0],0]));
+  const start=indices(DATA.events).v,K=['SL-IL','SL-UAE','UAE-IL'];
+  const paths=Object.fromEntries(K.map(k=>[k,Array.from({length:T+1},()=>new Float32Array(Nr))]));
+  const g=()=>{let u=0,v=0;while(!u)u=Math.random();while(!v)v=Math.random();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v);};
+  for(let r=0;r<Nr;r++){
+    const f={},x={...start};
+    K.forEach(k=>paths[k][0][r]=x[k]);
+    for(let t=1;t<=T;t++){
+      const fire=k=>{if(!f[k]){const p=typeof eq[k]==='function'?eq[k](f):eq[k];if(Math.random()<p){f[k]=t;return true;}}return false;};
+      fire('usR');if(fire('uaeR')){x['SL-UAE']+=25;x['UAE-IL']+=8;}fire('othR');fire('ilMil');
+      if(fire('strike')){x['SL-IL']+=6;x['SL-UAE']-=4;}if(fire('down'))x['SL-IL']-=35;fire('thaw');
+      x['SL-IL']+=.06*(s.il-50)-.04*(s.cost-50)+4*g();
+      x['SL-UAE']+=.06*(s.uae-50)-(f.thaw?.8:0)+4*g();
+      x['UAE-IL']+=.03*(s.uae+s.il-100)-.03*(s.cost-50)+3*g();
+      K.forEach(k=>{x[k]=Math.max(-100,Math.min(100,x[k]));paths[k][t][r]=x[k];});
+    }
+    for(const k in f)cnt[k]++;
+  }
+  $('#outTitle').textContent=`Chance within ${T} months`;
+  $('#out').innerHTML=OUT.map(([k,l,c])=>{const p=cnt[k]/Nr*100;return `<div class="bar" style="--c:${c}"><span class="t">${l}</span><b>${p<1&&p>0?'<1':Math.round(p)}%</b><div class="track"><div class="fill" style="width:${p}%"></div></div></div>`;}).join('');
+  const q=(a,p)=>{const b=Array.from(a).sort((m,n)=>m-n);return b[Math.floor(p*(b.length-1))];};
+  fan._d={T,K,s:K.map(k=>paths[k].map(a=>[q(a,.1),q(a,.5),q(a,.9)]))};drawFan();
+}
+const fan=$('#fan');
+function drawFan(){
+  const d=fan._d;if(!d)return;const W=fan.clientWidth,H=fan.clientHeight,L=W<520?30:40,Rm=10,Tp=10,B=26;
+  const X=t=>L+(W-L-Rm)*t/d.T,Y=v=>Tp+(H-Tp-B)*(100-v)/200,C=['var(--il)','var(--uae)','#8a6d1f'];
+  let s='';for(const v of [-100,-50,0,50,100]){s+=`<line x1="${L}" x2="${W-Rm}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)" ${v?'':'stroke-width="2"'}/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end" font-size="11" fill="var(--mute)">${v}</text>`;}
+  const step=d.T>24?6:W<520?6:3;for(let t=0;t<=d.T;t+=step)s+=`<text x="${X(t)}" y="${H-6}" text-anchor="middle" font-size="11" fill="var(--mute)">${t?('+'+t+'m'):'now'}</text>`;
+  d.s.forEach((q,i)=>{const up=q.map((v,t)=>`${X(t)},${Y(v[2])}`).join(' '),dn=q.map((v,t)=>`${X(t)},${Y(v[0])}`).reverse().join(' ');
+    s+=`<polygon points="${up} ${dn}" fill="${C[i]}" opacity=".13"/><polyline points="${q.map((v,t)=>`${X(t)},${Y(v[1])}`).join(' ')}" fill="none" stroke="${C[i]}" stroke-width="2.5"/>`;});
+  fan.innerHTML=s;
+}
+const roF=new ResizeObserver(()=>drawFan());roF.observe(fan);
+
+/* ---------- timeline ---------- */
+function list(){
+  const q=$('#q').value.trim().toLowerCase(),fd=$('#fd').value,ft=$('#ft').value;
+  const ev=DATA.events.filter(e=>(!q||(e.title+' '+e.source).toLowerCase().includes(q))&&(!fd||(e.dyads||[]).includes(fd))&&(!ft||(e.types||[]).includes(ft)));
+  $('#count').textContent=`${ev.length} of ${DATA.events.length} events`;
+  $('#list').innerHTML=ev.length?ev.slice(0,300).map(e=>{const sc=+e.score||0;
+    return `<article class="ev"><time datetime="${esc(e.date)}">${esc(new Date(e.date+'T12:00:00').toLocaleDateString(undefined,{day:'numeric',month:'short',year:'numeric'}))}</time>
+    <div><h4><a href="${esc(/^https?:/.test(e.url)?e.url:'#')}" rel="noopener" target="_blank">${esc(e.title)}</a></h4>
+    <div class="tags"><span class="mute">${esc(e.source)}</span>${(e.dyads||[]).map(d=>`<span class="tag d" style="--c:${(DY[d]||DY.TRI).c}">${esc((DY[d]||{n:d}).n)}</span>`).join('')}${(e.types||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join('')}${(e.others||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div></div>
+    <div class="sc ${sc>0?'p':sc<0?'n':''}">${sc>0?'+':''}${sc}</div></article>`;}).join(''):'<p class="mute">No events match. Clear the search or filters.</p>';
+}
+['q','fd','ft'].forEach(i=>$('#'+i).addEventListener('input',list));
+$('#load').addEventListener('click',()=>{try{const j=JSON.parse($('#paste').value);if(!Array.isArray(j.events))throw new Error('needs an "events" array');
+  DATA={updated:new Date().toISOString(),events:j.events.map(e=>({...e,dyads:e.dyads||[],types:e.types||[],score:+e.score||0})).sort((a,b)=>b.date.localeCompare(a.date))};
+  $('#perr').textContent='Loaded '+DATA.events.length+' events.';refresh();}catch(err){$('#perr').textContent='Could not read it: '+err.message;}});
+
+function refresh(){header();list();run();}
+refresh();
+fetch('data/events.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&Array.isArray(j.events)&&j.events.length){DATA=j;refresh();}}).catch(()=>{});
+}
+</script>
+</body>
+</html>

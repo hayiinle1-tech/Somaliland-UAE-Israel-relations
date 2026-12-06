@@ -1,0 +1,469 @@
+{
+ "updated": "2026-12-06T17:00:00+00:00",
+ "events": [
+  {
+   "id": "seed-2026-12-03",
+   "date": "2026-12-03",
+   "title": "Israel still the only UN member to recognise Somaliland; maritime-security cooperation discussed",
+   "source": "Kaab TV",
+   "url": "https://en.kaabtv.com/somaliland-israel-ties-deepen-amid-regional-tensions/",
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "diplomatic",
+    "military"
+   ],
+   "score": 3,
+   "others": [
+    "Houthis"
+   ],
+   "origin": "curated",
+   "actors": [
+    "IL",
+    "SL"
+   ]
+  },
+  {
+   "id": "seed-2026-11-20",
+   "date": "2026-11-20",
+   "title": "NYT investigation details UAE military infrastructure in Somaliland and Puntland",
+   "source": "Times of Israel blogs",
+   "url": "https://blogs.timesofisrael.com/from-berbera-to-washington-military-reality-behind-somalilands-strategic-rise/",
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "military"
+   ],
+   "score": 1,
+   "others": [
+    "USA"
+   ],
+   "origin": "curated",
+   "actors": [
+    "SL",
+    "UAE"
+   ]
+  },
+  {
+   "id": "seed-2026-11-19",
+   "date": "2026-11-19",
+   "title": "Mogadishu orders UAE ambassador out within 72h; Abu Dhabi says embassy closed since January",
+   "source": "Times of Israel blogs",
+   "url": "https://blogs.timesofisrael.com/mogadishu-escalates-against-the-uae-as-somaliland-widens-its-partnerships/",
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "condemnation",
+    "diplomatic",
+    "external-pressure"
+   ],
+   "score": 0,
+   "others": [
+    "Somalia(FGS)"
+   ],
+   "origin": "curated",
+   "actors": [
+    "SL",
+    "UAE"
+   ]
+  },
+  {
+   "id": "seed-2026-11-17",
+   "date": "2026-11-17",
+   "title": "Somalia's president accuses UAE of major role in Israel's recognition of Somaliland",
+   "source": "Dawan",
+   "url": "https://www.dawan.africa/news/uae-played-major-role-in-israels-recognition-of-somaliland-somalias-president-says",
+   "dyads": [
+    "TRI"
+   ],
+   "types": [
+    "condemnation",
+    "recognition",
+    "external-pressure"
+   ],
+   "score": 0,
+   "others": [
+    "Somalia(FGS)"
+   ],
+   "origin": "curated",
+   "actors": [
+    "IL",
+    "SL",
+    "UAE"
+   ]
+  },
+  {
+   "id": "seed-2026-07-06",
+   "date": "2026-07-06",
+   "title": "Le Monde: UAE developing military infrastructure at Berbera airport that could serve US and Israeli interests",
+   "source": "The New Arab",
+   "url": "https://www.newarab.com/news/uae-quietly-building-military-base-somaliland",
+   "dyads": [
+    "TRI",
+    "SL-UAE"
+   ],
+   "types": [
+    "military"
+   ],
+   "score": 2,
+   "others": [
+    "USA"
+   ],
+   "origin": "curated",
+   "actors": [
+    "IL",
+    "SL",
+    "UAE"
+   ]
+  },
+  {
+   "id": "seed-2026-06-15",
+   "date": "2026-06-15",
+   "title": "Somaliland opens embassy to Israel in Jerusalem",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Israel%E2%80%93Somaliland_relations",
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "diplomatic"
+   ],
+   "score": 6,
+   "others": [],
+   "origin": "curated",
+   "actors": [
+    "IL",
+    "SL"
+   ]
+  },
+  {
+   "id": "seed-2026-05-21",
+   "date": "2026-05-21",
+   "title": "Emirati official's remarks spark talk of UAE recognising Somaliland",
+   "source": "The New Arab",
+   "url": "https://www.newarab.com/news/will-uae-follow-israels-footsteps-and-recognise-somaliland",
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 3,
+   "others": [],
+   "origin": "curated",
+   "actors": [
+    "SL",
+    "UAE"
+   ]
+  },
+  {
+   "id": "seed-2026-04-15",
+   "date": "2026-04-15",
+   "title": "Israel appoints Michael Lotem as ambassador to Somaliland",
+   "source": "Alhurra",
+   "url": "https://alhurra.com/en/21052",
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "diplomatic"
+   ],
+   "score": 5,
+   "others": [],
+   "origin": "curated",
+   "actors": [
+    "IL",
+    "SL"
+   ]
+  },
+  {
+   "id": "seed-2026-02-15",
+   "date": "2026-02-15",
+   "title": "Somaliland appoints first ambassador to Israel (Mohamed Hagi)",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Israel%E2%80%93Somaliland_relations",
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "diplomatic"
+   ],
+   "score": 5,
+   "others": [],
+   "origin": "curated",
+   "actors": [
+    "IL",
+    "SL"
+   ]
+  },
+  {
+   "id": "seed-2026-01-12",
+   "date": "2026-01-12",
+   "title": "Somalia cancels all agreements with UAE; Somaliland rejects the ruling for its own deals and calls UAE a trusted friend",
+   "source": "Dawn / AFP",
+   "url": "https://www.dawn.com/news/1966668",
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "condemnation",
+    "economic",
+    "external-pressure"
+   ],
+   "score": 2,
+   "others": [
+    "Somalia(FGS)"
+   ],
+   "origin": "curated",
+   "actors": [
+    "SL",
+    "UAE"
+   ]
+  },
+  {
+   "id": "seed-2026-01-08",
+   "date": "2026-01-08",
+   "title": "Yemeni STC leader al-Zubaidi reportedly transits Berbera en route to UAE",
+   "source": "AP / Yahoo",
+   "url": "https://www.yahoo.com/news/articles/somalia-cancels-agreements-uae-over-175326944.html",
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "military"
+   ],
+   "score": 1,
+   "others": [
+    "Saudi"
+   ],
+   "origin": "curated",
+   "actors": [
+    "SL",
+    "UAE"
+   ]
+  },
+  {
+   "id": "seed-2026-01-06",
+   "date": "2026-01-06",
+   "title": "Israeli FM Gideon Sa'ar visits Hargeisa, meets President Abdullahi",
+   "source": "Middle East Eye",
+   "url": "https://www.middleeasteye.net/news/somaliland-leader-says-israeli-firm-could-be-granted-port-access",
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "diplomatic"
+   ],
+   "score": 5,
+   "others": [],
+   "origin": "curated",
+   "actors": [
+    "IL",
+    "SL"
+   ]
+  },
+  {
+   "id": "seed-2025-12-28",
+   "date": "2025-12-28",
+   "title": "Houthis threaten Somaliland after recognition",
+   "source": "AP / Yahoo",
+   "url": "https://www.yahoo.com/news/articles/israels-recognition-breakaway-somaliland-brings-155718603.html",
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "threat"
+   ],
+   "score": -6,
+   "others": [
+    "Houthis"
+   ],
+   "origin": "curated",
+   "actors": [
+    "IL",
+    "SL"
+   ]
+  },
+  {
+   "id": "seed-2025-12-27",
+   "date": "2025-12-27",
+   "title": "Somalia, African Union, Egypt reject Israel's recognition of Somaliland",
+   "source": "PBS / AP",
+   "url": "https://www.pbs.org/newshour/world/african-regional-bodies-reject-somalilands-recognition-as-independent-nation-by-israel",
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "condemnation",
+    "external-pressure"
+   ],
+   "score": 0,
+   "others": [
+    "Somalia(FGS)",
+    "AU/IGAD",
+    "Egypt"
+   ],
+   "origin": "curated",
+   "actors": [
+    "IL",
+    "SL"
+   ]
+  },
+  {
+   "id": "seed-2025-12-26",
+   "date": "2025-12-26",
+   "title": "Israel recognises Somaliland; joint declaration signed; Somaliland states intent to join Abraham Accords",
+   "source": "Al Jazeera",
+   "url": "https://aljazeera.com/news/2025/12/26/israel-becomes-first-country-to-recognise-somaliland",
+   "dyads": [
+    "SL-IL",
+    "TRI"
+   ],
+   "types": [
+    "recognition",
+    "diplomatic"
+   ],
+   "score": 9,
+   "others": [],
+   "origin": "curated",
+   "actors": [
+    "IL",
+    "SL",
+    "UAE"
+   ]
+  },
+  {
+   "id": "seed-2025-10-15",
+   "date": "2025-10-15",
+   "title": "Satellite imagery later shows excavation and works at Berbera airport (Oct 2025–Mar 2026)",
+   "source": "Jerusalem Post / Le Monde",
+   "url": "https://jpost.com/middle-east/article-915630",
+   "dyads": [
+    "SL-UAE",
+    "TRI"
+   ],
+   "types": [
+    "military"
+   ],
+   "score": 3,
+   "others": [],
+   "origin": "curated",
+   "actors": [
+    "IL",
+    "SL",
+    "UAE"
+   ]
+  },
+  {
+   "id": "seed-2024-01-01",
+   "date": "2024-01-01",
+   "title": "Ethiopia–Somaliland MoU on sea access, with UAE backing",
+   "source": "Times of Israel blogs",
+   "url": "https://blogs.timesofisrael.com/across-the-red-sea-the-uae-somaliland-strategic-convergence/",
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "economic",
+    "recognition"
+   ],
+   "score": 4,
+   "others": [
+    "Ethiopia",
+    "Somalia(FGS)"
+   ],
+   "origin": "curated",
+   "actors": [
+    "SL",
+    "UAE"
+   ]
+  },
+  {
+   "id": "seed-2020-08-13",
+   "date": "2020-08-13",
+   "title": "Israel–UAE normalisation (Abraham Accords) announced; Somaliland voices support",
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Israel%E2%80%93Somaliland_relations",
+   "dyads": [
+    "UAE-IL",
+    "SL-IL"
+   ],
+   "types": [
+    "recognition",
+    "diplomatic"
+   ],
+   "score": 7,
+   "others": [],
+   "origin": "curated",
+   "actors": [
+    "IL",
+    "SL",
+    "UAE"
+   ]
+  },
+  {
+   "id": "seed-2019-06-01",
+   "date": "2019-06-01",
+   "title": "Berbera base plan revised; airport redirected toward civilian use",
+   "source": "Alhurra",
+   "url": "https://alhurra.com/en/21052",
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "military",
+    "economic"
+   ],
+   "score": -1,
+   "others": [],
+   "origin": "curated",
+   "actors": [
+    "SL",
+    "UAE"
+   ]
+  },
+  {
+   "id": "seed-2017-02-12",
+   "date": "2017-02-12",
+   "title": "Somaliland accepts UAE bid for a military base at Berbera; airport use for military purposes",
+   "source": "The New Arab",
+   "url": "https://www.newarab.com/news/uae-quietly-building-military-base-somaliland",
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "military"
+   ],
+   "score": 6,
+   "others": [],
+   "origin": "curated",
+   "actors": [
+    "SL",
+    "UAE"
+   ]
+  },
+  {
+   "id": "seed-2016-09-05",
+   "date": "2016-09-05",
+   "title": "DP World wins 30-year concession to run Berbera port",
+   "source": "AP / Yahoo",
+   "url": "https://www.yahoo.com/news/articles/somalia-cancels-agreements-uae-over-175326944.html",
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "economic"
+   ],
+   "score": 6,
+   "others": [],
+   "origin": "curated",
+   "actors": [
+    "SL",
+    "UAE"
+   ]
+  }
+ ]
+}
