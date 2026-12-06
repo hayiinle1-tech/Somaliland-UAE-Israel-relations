@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:47:32+00:00",
+ "updated": "2026-12-06T18:20:08+00:00",
  "events": [
   {
    "id": "9e7d9176ffa6",
@@ -2732,6 +2732,25 @@
    "others": [
     "Egypt"
    ],
+   "dyads": [
+    "SL-only"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "27e2505f2c9d",
+   "date": "2026-09-25",
+   "title": "Somaliland President Accuses Türkiye of Lobbying Africa Against Recognition - Dawan Africa",
+   "source": "Dawan Africa",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUmxVZXdvd095bm5iMVBfSjN5ZkY5TWZsUkR2amNORGdFSWVBTDR5MUl3eFhxNFdNeEM3VkdialFCRi1VOGZBUmZRclJNaG1GNUVhUlNzYXVjUXFXLW00M2QzOTdhZTVzSWZJOUVPeXA1bHExMzQ5ZlRpT21ja0JWQmxnVXZRR0dzSk80ZVRsc05QUS00SE9tOGFjWnNfOG81ckM5U2g3bjE?oc=5",
+   "actors": [
+    "SL"
+   ],
+   "others": [],
    "dyads": [
     "SL-only"
    ],
@@ -6891,6 +6910,32 @@
    ],
    "types": [
     "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "dfabadfe37c6",
+   "date": "2026-02-07",
+   "title": "A New Red Sea Axis: Israel, India, UAE, Ethiopia Converge in Somaliland - Vocal",
+   "source": "Vocal",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMVFlekRIUFlBOTRjUVZfUldJNVNHdGoyRFluMDhaVUFMRGZiWDItNmRhYWFXVGtLQnRrdUJYQ0FQdkZQbWp3N0taUFRuSDBNc25TSXlscmhCSzdsOWlmTy0zQ1hwRnV6NnRKREFTRGJENEJyTFVtZWFQNERGenlYakxKdW5zQzAtR2Y2TTB5Y3hZSWx4aVNWcXV3cjg?oc=5",
+   "actors": [
+    "SL",
+    "UAE",
+    "IL"
+   ],
+   "others": [
+    "Ethiopia"
+   ],
+   "dyads": [
+    "SL-UAE",
+    "SL-IL",
+    "UAE-IL",
+    "TRI"
+   ],
+   "types": [
+    "other"
    ],
    "score": 0,
    "origin": "scraped"
