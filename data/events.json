@@ -1,6 +1,118 @@
 {
- "updated": "2026-12-06T18:20:08+00:00",
+ "updated": "2026-12-07T15:21:31+00:00",
  "events": [
+  {
+   "id": "e67dba3b1cb2",
+   "date": "2026-12-07",
+   "title": "Türkiye’s Hakan Fidan calls Israel’s Somaliland recognition ‘unacceptable’ - The Africa Report",
+   "source": "The Africa Report",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcGk1NzNGN2hCUDVNT0c2MXlxNmdGSE5GT3F3UXZYVjlwRWpMcW1RQU5Db3pOdm1NS1Y4Y2pSQld5anNqVVQwdFByckdOTEdkdG10YzNlUDhvQnZBWFF0TkhzNmZaZ3VZRmRRSXpsV3h6TnQ1UDFCZndwZ1N5OUkxQkpfekVrN3M1UUtrZlJtc1JISGNRSDFEamFxWHJKSVBxZmk3eGZZUWhBckE4bE9N?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition",
+    "economic"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "7c849cc88616",
+   "date": "2026-12-07",
+   "title": "Somalia reiterates rejection of Israel’s recognition of Somaliland at Doha Forum - Hiiraan Online",
+   "source": "Hiiraan Online",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZlF4MFVIcVU5RVI1NDFpRDNucXNCcG1Ld2pFVFZ0LVRlY2dxOVQzREhvQ0l5WU1ha1gyanpvR0d5aldoaHg1bHhnbEJ1MkJwdlRvbVBYMTFKNkRKOHhOMUVKLUl1eGpDWVZmY3pHTHl2cExNZ1pLdEZYOGNTWTd0QmFyWFhQbUZnZkthRWxpejlyTnphTFAzQzlEUHpEemN4T0cyX3VCNnpPNnV0TVdmd09kVGtFTEdIQVJDVDNxV2t6WDJGVGppblVR?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition",
+    "condemnation"
+   ],
+   "score": -2,
+   "origin": "scraped"
+  },
+  {
+   "id": "82bcc3e7dd6a",
+   "date": "2026-12-07",
+   "title": "Somalia's Deputy PM Rejects Israel's Somaliland Recognition at Doha Forum, Calls for International Mechanism - FTL Somalia",
+   "source": "FTL Somalia",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTmZYM0VQS3lGQ1VNUEU1eFhLT1BIbzNJa0ZINWhjWG92c3hXYzNZSExlLUNfSFRneU5uS0hnTEVHdkMtUEhpMnJxTm0zMUs3X1d1c3I5elUxdlU0NkwzZThuaXpHSUdUWVBodl9KOWtmbExPU1cyeXhUUEQ5cm9CUkhETFlHWnA5OEJWUklfbDVveHdpejRydHk2SXV6SGUxRkxTXzFuRGwtaWZBcWJpelRrQ0hZSFgxVVFlaDl4akNWYktzZDBrXw?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition",
+    "condemnation"
+   ],
+   "score": -2,
+   "origin": "scraped"
+  },
+  {
+   "id": "fdcdf07675bb",
+   "date": "2026-12-07",
+   "title": "UAE instructed Colombian mercenaries and RSF fighters in Sudan, says Human Rights Watch",
+   "source": "middleeasteye.net",
+   "url": "https://www.middleeasteye.net/news/uae-instructed-colombian-mercenaries-and-rsf-fighters-sudan-says-human-rights-watch",
+   "actors": [
+    "SL",
+    "UAE",
+    "IL"
+   ],
+   "others": [
+    "Ethiopia",
+    "USA"
+   ],
+   "dyads": [
+    "SL-UAE",
+    "SL-IL",
+    "UAE-IL",
+    "TRI"
+   ],
+   "types": [
+    "recognition",
+    "military",
+    "economic"
+   ],
+   "score": 2,
+   "origin": "scraped"
+  },
+  {
+   "id": "2416802e276a",
+   "date": "2026-12-07",
+   "title": "Iran considers change to nuclear doctrine, Israel nears new government and Abu Dhabi hosts global gatherings",
+   "source": "thenationalnews.com",
+   "url": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/07/iran-considers-change-to-nuclear-doctrine-israel-nears-new-government-and-abu-dhabi-hosts-global-gatherings/",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
   {
    "id": "9e7d9176ffa6",
    "date": "2026-12-06",
@@ -60,6 +172,26 @@
    "types": [
     "recognition",
     "condemnation"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "3a4758124916",
+   "date": "2026-12-06",
+   "title": "From Rafah to Hargeisa: Somaliland and the New Geopolitics of Peacekeeping - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU2hQMmVuRlNsUFJWMVAySjN4cG5iYl85SjNlWVdKaVZGOXpoc05PbDVpaG1tOGxjc0ZzeVp6Q3JoaXlRWEVwMzNHa0w5ZjR1UHh4b0hPbkZ1MkFQcFhZdXZRX0k3VUl2WDAyeXFvREY4U25PS2pDVlpsRXdNeVFHTUZLNlBqRWdaOTVoVEtvdWhFellEdlFCc1VPOVZmSTRZMWVub2I1bnZoZw?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
    ],
    "score": 0,
    "origin": "scraped"
@@ -657,6 +789,27 @@
    ],
    "types": [
     "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "d8f7de63417d",
+   "date": "2026-11-21",
+   "title": "Somaliland ambassador says Berbera port could become trade hub linking Israel with East Africa - All Israel News",
+   "source": "All Israel News",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYUhUdGRvTF82aEY5WjF3S2VwUHJzLW1kdzUwZ0dwNU1KSjdGUlRrd2pzVmdOMFVUZFZpYW1LOEtCWHRqQWQzZkNOS0wtQWREejlIazVlRXJMQUpFSTQyNVdhMGV3N1lNV2pNMzFhT3JtQk8xZFRiVEh5czdCejgwc19tazV6WENSMDJlR2RrcnVaUkhsZjNCMzdIU05aM1NwbFRMNEdFRXlUcmZIdVlpOUFtQ2FOSExXcWtFcg?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "diplomatic",
+    "economic"
    ],
    "score": 0,
    "origin": "scraped"
@@ -1515,6 +1668,28 @@
    ],
    "types": [
     "diplomatic",
+    "condemnation"
+   ],
+   "score": -2,
+   "origin": "scraped"
+  },
+  {
+   "id": "a2a4c17840ae",
+   "date": "2026-11-03",
+   "title": "Somalia Rejects Israel’s Purported Appointment of Ambassador in Hargeisa - Somali National News Agency",
+   "source": "Somali National News Agency",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUElkQjNEblRRNUFWNDRvS3NZZ3hrVnRSZjlwSWtDQnFqX2FfVGZ2RkJPb1ZLSzllZ21NbkR6eWNxX0FHZktxc2JDamh0SXU2OUxpalRUZC1KMUlpOUdnUk5wZjZYTUdWQjM4SFR4T1BuR3NKMDVIN3Z0T0VZSmxhekliQjRyMWt4b0dwd1czdnFkQUFkTW4ybDNpZXAxQ0EycWdxRHB1VFRwc1M0?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "diplomatic",
+    "economic",
     "condemnation"
    ],
    "score": -2,
@@ -3011,6 +3186,28 @@
    "origin": "scraped"
   },
   {
+   "id": "1845ca5d125a",
+   "date": "2026-09-18",
+   "title": "Israel Alliance Remains Central to Somaliland’s Washington Strategy Despite Diplomatic Stumbles - FTL Somalia",
+   "source": "FTL Somalia",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ3J6VmN1cDNjd3pjbkNxM1dQd1gyUFlZNkJ3Zmw3RHdOMl9BcERVY0F6VG92S1pYZ3I1Ry1IYU9fcUZ3UFZZMzk4SzIxNmc1LUFPRXdnYlpOcXh6SllYZWUtVHd6MHh2SVBRMHIzWUhTV29jTE1lQ0xnQ1RYbXpJaHVrNXZpOVNqUFJGUmVVRjJzTXItMTZCQ3RnVGFVVGpCd1VNeFpfNHZkTVpqdDdWa1dUWDNvWGplY0I4VmhWdw?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [
+    "USA"
+   ],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "06172b9a965a",
    "date": "2026-09-17",
    "title": "To Stop the Houthis, Recognize Somaliland and South Arabia - Middle East Forum",
@@ -3237,6 +3434,26 @@
    ],
    "types": [
     "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "32f4f2744196",
+   "date": "2026-09-10",
+   "title": "DP World urged to reconsider Berbera deal - Port Strategy",
+   "source": "Port Strategy",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaHVwMDN1dXpSRnBoY2J3R01IcUtjVHRuZFltWFV2Ty1GUVIxZnZHbHpCbmRzR0VIaGFIbVJVVllwcmM0N1VVa2FNN0R4UnEzRzZqYlI5U2d6RzJ3eGVtVHQ3bV9IRXVTdE9HcC15aUhta2QtZzdhRDNYcXN2bU5vSHZNdFpaZ2JvdjQ4?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "economic"
    ],
    "score": 0,
    "origin": "scraped"
@@ -4171,6 +4388,26 @@
     "condemnation"
    ],
    "score": -2,
+   "origin": "scraped"
+  },
+  {
+   "id": "006527a94ae4",
+   "date": "2026-07-22",
+   "title": "Somaliland releases musician detained over Jerusalem song - Hiiraan Online",
+   "source": "Hiiraan Online",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVGpwTUJJTmllQlkwUjNFcGFod3l5enNqbE5pN2ZtaDVNLUUtOUVzMVY4bEZyWk1Sb0ZvV3M5NmxkSmp6MFhRYS1WY2pxUXNCSmQzbmJLUmt0STZZemVNaXZPQVNyRXYyZWpLVGh3enZTLXpmdDhRNURTeUdvVElGWlk4VmNKY0RmeElPN25rVDNOcjdBeEtYUW1FU0xfUjRNVnJsNlY5a1Q3OTYy?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
    "origin": "scraped"
   },
   {
@@ -6502,6 +6739,26 @@
    "origin": "scraped"
   },
   {
+   "id": "ce4ac0e7e75f",
+   "date": "2026-03-02",
+   "title": "News: Somaliland's Israel deal could put Berbera port at risk - Addis Standard",
+   "source": "Addis Standard",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTFo4NnpnQmFTNnpOYjJtaF9oMGotQ2hSeGdqR09RNzE5ejRRM0pvcTB0ZWRqTEdCM0lKMFk2enhmZkFtR3VzRW8tOWdUcW93NElucEJzTmRoRlA4aEprb0tfaTVXRUlOM0o2NFZ4MUpTRGlsalRrN2MwbWhjcHgwMnRRVWJ0WDVC?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "economic"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "19a4f46b99b4",
    "date": "2026-03-01",
    "title": "Djibouti president warns Israeli base in Somaliland would threaten regional stability - Somali Guardian",
@@ -7896,6 +8153,27 @@
    "origin": "scraped"
   },
   {
+   "id": "89444398e8de",
+   "date": "2026-01-12",
+   "title": "Somaliland imposes sweeping security measures after Israel’s recognition - Somali Guardian",
+   "source": "Somali Guardian",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNVQwaXNZZE8xS1JTRFhSWGpmelhRSjFoZERybUFEMzJjRzRocFJhMXpwLWVtN3dLRVpZQnlKWU1XVFBXRXdoRE0xTC1HSmZhdGhySnJ5c2gwbThZNzc3ZEpfS0NvbXhVZ3pqU1NUVXhiU3BTNGVkTVZjWEJfTGxsVlFYOGwwVEdqb2FOMnFUdi1TSjBMVjFCaXpTOUgzZFo2SE1jdncxTElpQkRnc1B4RDFBOTZHb1hYOUdHWFBB?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition",
+    "military"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "2f9d19887c91",
    "date": "2026-01-09",
    "title": "Somaliland recognition: Israel’s foothold in the Horn of Africa - Al Jazeera",
@@ -8212,6 +8490,26 @@
    ],
    "types": [
     "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "a9446d06105a",
+   "date": "2026-01-07",
+   "title": "Revealed: How Israel’s FM discreetly reached Hargeisa - Somalia Today",
+   "source": "Somalia Today",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa0haa2dCZ3VCa3RCcjZCaFg4anJ5Z3lOcG40dGNLOFFKU2t2Y3FwQmpuamRES2xMMUI4c1JRc2xOcnMtX0N5TTI2THY2WmwxTk00N1hEZW9EQ2pjeGNkdVBSb2kzdzF6TkZVQmQwemh1YUg5M2dzMzVCeG45aTZ3ZjI0M2NlYzJaZ1NZQzh3WmtVQjkzM1Qtaw?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
    ],
    "score": 0,
    "origin": "scraped"
