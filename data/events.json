@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-07T15:21:31+00:00",
+ "updated": "2026-12-08T15:30:38+00:00",
  "events": [
+  {
+   "id": "9fd99cf9c602",
+   "date": "2026-12-08",
+   "title": "Could Turkey's Russian S-400 missile systems offer Saudi Arabia a defensive lifeline?",
+   "source": "middleeasteye.net",
+   "url": "https://www.middleeasteye.net/news/could-turkey-russian-s-400-missile-systems-offer-saudi-arabia-defensive-lifeline",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [
+    "Houthis",
+    "USA",
+    "Turkey",
+    "Saudi"
+   ],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "diplomatic",
+    "military",
+    "economic",
+    "condemnation",
+    "threat",
+    "external-pressure"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
   {
    "id": "e67dba3b1cb2",
    "date": "2026-12-07",
@@ -114,6 +144,35 @@
    "origin": "scraped"
   },
   {
+   "id": "e72d8520cf55",
+   "date": "2026-12-07",
+   "title": "BCG promotes Saudi Arabia as alternative to UAE with pay rises and new hiring: Report",
+   "source": "middleeasteye.net",
+   "url": "https://www.middleeasteye.net/news/bcg-promotes-saudi-arabia-alternative-uae-pay-rises-and-new-hiring-report",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [
+    "Houthis",
+    "USA",
+    "Turkey",
+    "Saudi"
+   ],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "military",
+    "economic",
+    "condemnation",
+    "threat",
+    "external-pressure"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "9e7d9176ffa6",
    "date": "2026-12-06",
    "title": "Somali deputy PM reiterates rejection of Israel's recognition of breakaway Somaliland - TRT Afrika",
@@ -194,6 +253,28 @@
     "other"
    ],
    "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "d1c9cbd357f7",
+   "date": "2026-12-06",
+   "title": "Somali deputy prime minister reiterates rejection of Israel’s recognition of breakaway Somaliland - Middle East Monitor",
+   "source": "Middle East Monitor",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcmpsc3cwM3M5TEJVTjNFTmp6LTg2VUJlTXdZQm9iWDFHRm90OVRxOGE5NnNpdllaZi0zdlpaRG5QSk1GWFUzQmJwQ3ViTFZ0XzZyemgya2hwZHpqYzljRFFGaWJnc280cU9ZMXFuQ3JPbm9IRWlrT25vNXB1Q0IxeGM4bUQ1T0Y0VjZpRWhJRmdwY0E1OG81WGpvQUpFU1h5bk1nR3lpMmJ0NEtYd1dkeGlkLUJ3VEtpQVJoemZkbnJXcWxXeGQ4bTRCc01tTnBqTkFRNVVFc9IB3AFBVV95cUxNWjVOUTdNMWJEa1pWQ3FRNmNhR1pLdVBmYWZYRlluM25VNHE2bGdKNHpJbkR1eTJFVVloaVJiNU9tbkdHNEJ1dXZNR25RbHlXQ0JCWjJQRUltc2N4YWF0bzAwRElBazl6c3ptTjNIcVdQbUNHeGpWbnpPbUpPWkRldUh0bXh3cVZKVFRkTm1zaTZDUnBTcGpFekNWcVZ5MmRXR18yeVR1VG9Ob1gzaVFKS0s5VjJxckllQ3VEeUpCb01MdmZDejhJSjFXSkMtcmRwdHh4UVFNMEZaWG1W?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition",
+    "diplomatic",
+    "condemnation"
+   ],
+   "score": -2,
    "origin": "scraped"
   },
   {
@@ -624,6 +705,26 @@
    "origin": "scraped"
   },
   {
+   "id": "b88ee2e62fd8",
+   "date": "2026-11-25",
+   "title": "Somaliland’s Maryan Jama champions Israel ties despite threats - The Jerusalem Post",
+   "source": "The Jerusalem Post",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OMmgteTFxb2hORVhJSjRzRERSWWxSXzAzclZTRnF6R05IeW9yNm1NeGpzbUo2Q09lLXZDbmtEZnM5OHlFMHdnNjRYY2hsR0pBdEdQN1lYbUs?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "threat"
+   ],
+   "score": -4,
+   "origin": "scraped"
+  },
+  {
    "id": "adea305f6cf1",
    "date": "2026-11-23",
    "title": "DP World oo billowday ballaarinta Dekedda Berbera iyo Somaliland oo digniin u diray DF - Garowe Online",
@@ -812,6 +913,30 @@
     "economic"
    ],
    "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "6c2d009d9926",
+   "date": "2026-11-21",
+   "title": "#Daily_Brief: NYT investigation finds #UAE transformed #Berbera, #Bosaso airports into military bases, with #US exploring access The investigation also identified evidence suggesting Berbera has become an Emirati logistics hub. Satellite imagery showed cargo aircraft arriving from UAE military bases, pickup trucks stored beneath aircraft shelters and vehicles loaded onto transport trucks, which the investigators assessed were likely destined for conflict zones in #Sudan or #Ethiopia. https://addisstandard.com/short-news/ - Facebook",
+   "source": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNT2VRdmlwcHFXWDU2NlA5aVZtY0J5S0hTTVFnVlRYcUhEWkNfN295MlA4aDdTdGtoSWJWLWpaNkdqYkk4bHBmYnE1eVBoZW5yOE1Tc01XQ1M4Ti10UFZwZmpYR0Zjd1VMWWpUM1lXNnB4b0dadXRMZlkzYk1IZFQ3VmRObnU1dlF3aUtnOVJQNWp3WjdmZVVUNjVZQnBxcTVVbFhwclZCOVVlY1FMMGZSVDY0bEhHRDBZOElLVFQwRE5QNGFTdV9xYUVtV0VySTdNdzZUVmJXV0NLUDAwUHpJ?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [
+    "Ethiopia",
+    "USA"
+   ],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "military",
+    "economic"
+   ],
+   "score": 2,
    "origin": "scraped"
   },
   {
@@ -2228,6 +2353,33 @@
    "origin": "scraped"
   },
   {
+   "id": "ebdebe2dd473",
+   "date": "2026-10-19",
+   "title": "News: #Ethiopia warns #Somaliland recognition could strengthen Al-Shabaab, Somaliland officials push back Addis Abeba — Ethiopia has warned that recognizing Somaliland could undermine regional counterterrorism efforts and strengthen #Al_Shabaab, while Somaliland officials have rejected the security concerns, arguing that recognition would instead enhance regional stability and advance Ethiopia’s economic and strategic interests. Speaking to i24NEWS’ Middle East Now, Ethiopia’s ambassador to Israel, Tesfaye Yetaye Anteneh, said recognition could prompt Somalia to demand the withdrawal of Ethiopian troops deployed in the country as part of regional counterterrorism operations. Link in the comments section - Facebook",
+   "source": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTmlJbkp6MnJsaFE0aTd1a3pKRldlendCUzRRNUM2bHd3djVKbXRyY1BfN2dxRUloZjF1TlppeENLcXRLbFBYYXJubC1VSUZhVDFLY2FZTm56OENhUjhrNTgzRGdSUXlHZ2JuVlJLWmF2dGZGZ1VZWjJsRU9NY1QtcXNvX0FYYTI4OEl5NjV6VzE0Y0tYQ21XUmkxeUt6YVJ6ZUlDYm1pemlDN25DVnE1anpoamMtNlNFWUNwN0ozVE1rbWpnU1lzRU1vdUpEUnNqMW9ia1JzQ3FQNVd1QkRv?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [
+    "Ethiopia"
+   ],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition",
+    "diplomatic",
+    "military",
+    "economic",
+    "condemnation",
+    "threat"
+   ],
+   "score": -2,
+   "origin": "scraped"
+  },
+  {
    "id": "c322d51ee8d5",
    "date": "2026-10-16",
    "title": "The Letter From Hargeisa: Egal’s 1995 Appeal to Israel - The Times of Israel",
@@ -2336,6 +2488,26 @@
    "origin": "scraped"
   },
   {
+   "id": "0aa8805d8de3",
+   "date": "2026-10-12",
+   "title": "Somaliland and the New Regional Containment Battle - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaTVlSG55N2R2d2JjLUg5cTZBM0xFZ3V5Unlza1o5SVE5QUVKS243alhESEdvaEtFeTVuRlJha2hzd3pNeEYwVGpJNzJxOWlyRXlJb2RKcVM2RUpnSU5yNkdELVZqOEVzbkU5Z3VHTjRpUlE1UmFaajV5Qm9meDRVb3dFUzcwYkdMZ3ZN?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "3aa5fc545ce8",
    "date": "2026-10-09",
    "title": "Somaliland leader says he wants Israeli military presence amid growing regional threats - Ynetnews",
@@ -2427,6 +2599,46 @@
    "title": "Somalia accuses UAE of encouraging Somaliland secession - Somalia Today",
    "source": "Somalia Today",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdUl4UkxYMktqWDhYQjdlQ0NkSmRKdXVBNjU2V1BNT0hxU0N3b3RvLUkzazNCOHQxUkpCbTdKSkQ3c1MtMTRXREx2RmZiRzFKMWNhYUtyR1BzZDQyR3dVVjRVMTZFRnY0ZW50VWFjOThsY25QcFBWNE9QVWFxeEVTaUdWVjVvbWlsd3c0UUVSZUVrUVcwQ28wYm1sZGRnc3JNdmRN?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "fdf350ef1342",
+   "date": "2026-10-06",
+   "title": "Israeli Construction Firms Explore Somaliland Infrastructure Despite Settlement Construction History - FTL Somalia",
+   "source": "FTL Somalia",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQX1BBNnpUVmhqaGFMS3NkaFVMSzN4bnZOVEdwWDlsd3hRODlXRXA5d2UyYkUydFh5MEtGSHJEa2kzbGkwcjI1TjFPd20xSUZXQUJHN1d5YlFmR2NKRURxVWFJRG00cndTa2J3VkJ6a3p5S2NtTjNqVVNYbS1SX1hyQzFZX0FmcDZzdlljZ0UtTkhMSUtHRWxNQlhOX2pSUTRhLUU1cG12ZlNDdWtUejdFcC1tdzJhN2tsWW1vSER4MW4yUQ?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "27769f386ead",
+   "date": "2026-10-06",
+   "title": "Somali President Accuses UAE of Encouraging “Somaliland” to Secede - أفريكا نيوز",
+   "source": "أفريكا نيوز",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMW9ReDl4OGJWRUZPNHpHSjcyelZiekk1OU1QcXdIRWFFNFRUMjdGLTI3ZmhVc3hvRGRSX3A2Ym0wZDhET2ZBQnhMVGVSNER1OWtGQzgycGk4WktqSUVxN0lVdWw3d3N0V19kbmtGVDZ1VnQwREhlUzFJZDczeVd0YmVpUE81MGE0LTQ4X3Z5N2dlNzZwWlU1U21PdlJrQ2JoNExFSnpQbkhXZUhXVU1YMG1R?oc=5",
    "actors": [
     "SL",
     "UAE"
@@ -3292,6 +3504,26 @@
    "origin": "scraped"
   },
   {
+   "id": "69b45fa046cc",
+   "date": "2026-09-14",
+   "title": "Somaliland Chose Taiwan and Israel: The Case for Trust and a Wider Partnership - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUWFEMEFva0V6T3RQVzFhS3NuUzVncTJHYTh6UFlaZVZpZTdzaE10bGg1dmpzMVJ3elpsenpqQ2lSRzUxRDM4QjVMMU5mdlhtZXVZcjlMdkt2bWtsSURIVWVuRDd0WWNCU1BKUHMySi1JSWRpYmFzS01BTFI1Sy1UVWRzNHlWUWdna0E3aGlVMU9Ldkc3WngzaWJfVUxnbkVFdy1SMWZJeDRfNF9GNm5B?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 2,
+   "origin": "scraped"
+  },
+  {
    "id": "ebbd489e348f",
    "date": "2026-09-13",
    "title": "Black Pro-Israel Group, IBSI Champions Somaliland Recognition at Washington Event with Cirro - FTL Somalia",
@@ -3541,6 +3773,27 @@
    "origin": "scraped"
   },
   {
+   "id": "567564de4882",
+   "date": "2026-09-07",
+   "title": "Somaliland president in Washington seeking US ties and recognition of breakaway region - Region - World - Ahram Online",
+   "source": "Ahram Online",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zSW1KUF9hb1dXdU93Q0xKeE9XN1BOcGhLYjR0UnlYYXI3QXBnMW1selBuc0ZPdmxhQmk0OEQ2ZW1jQ2FWZkxOQzVtMXk4VDhzNTBZa1VjSlI?oc=5",
+   "actors": [
+    "SL"
+   ],
+   "others": [
+    "USA"
+   ],
+   "dyads": [
+    "SL-only"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "533c8d2ea772",
    "date": "2026-09-06",
    "title": "Israel Issues Level 4 Travel Warning for Somaliland, Citing Terror Threat - Somali News today Live - FTL Somalia",
@@ -3728,6 +3981,26 @@
     "diplomatic"
    ],
    "score": 1,
+   "origin": "scraped"
+  },
+  {
+   "id": "13052f61e164",
+   "date": "2026-09-01",
+   "title": "UAE Business: SolitAir expands African network with Nigeria, Somaliland routes - Gulf Daily News (Bahrain)",
+   "source": "Gulf Daily News (Bahrain)",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOGFSWnVlcTZNc0Vkcy16NGliLWtRSGVzQ1JnYVVKVlp6TndfVHdadnd1UDhRdDdJRmI1NXByOGxyeUZQSFZONWlLNkN6LXFwMnpxUWdtMklPWDN0dXlVLTF3VmJUUkNZLXVheHZ1TFVWdlRuOGI4cUlKUUd3NnAxY01pak1nd2dxak5Ib0kwZExzSXpKOXpSeHdyWnhpc1IzMVNaWGEzOFZHZw?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
    "origin": "scraped"
   },
   {
@@ -4281,6 +4554,28 @@
    "origin": "scraped"
   },
   {
+   "id": "ad98a2dff9ed",
+   "date": "2026-08-01",
+   "title": "Saudi-led coalition says STC’s al-Zubaidi fled to UAE via Somaliland - Shabelle Media Network",
+   "source": "Shabelle Media Network",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUzZfX2lFOEZMUjBfS3NidzhiaHVKQzZHQVJCUzdQU3dSdWVHQ2N1ZW1mcWNZa04zWnhXd3lETWZFQ29DMzRvNHVMTzRNMzRhTXBlb0ZFYkFjbzQ0THloVVVLZmpvNTBpMmg4RVotVkZTZ2Y2dVcyODRJcnZnblJDZkZkZWZWQ0puSU5EU1FWcm90R2hSbzcxUVpn?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [
+    "Saudi"
+   ],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "economic"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "3f1a83753b59",
    "date": "2026-07-31",
    "title": "Mogadishu Counters Israel-UAE Campaign to Secure International Recognition for Somaliland - FTL Somalia",
@@ -4764,6 +5059,32 @@
    "origin": "scraped"
   },
   {
+   "id": "28c3c29cb3dc",
+   "date": "2026-06-27",
+   "title": "Somaliland President Signals Growing Ties with the US, UAE and Israel - Capital Newspaper",
+   "source": "Capital Newspaper",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMUg1bUhReDNUc1pCRkhjMVN3bG5jT0s4UWdDMzMzTVRBZXQyY09KUnpHVXlUcFdPMGhHblBfcUU2QVBEeUM5RmZ6ZmpHcnliNzBPN1g0TXpOanhrd1I4QXBlZFFtaDBwYlNwVmJpNGtBZ21yRjQ5Smd3cnpsQTAyeTQ2Q0RSWGxFVERNamhNMW8yYjJfOUdXWUN5dkh5TzNtTUhjbW1WeC15NkU4?oc=5",
+   "actors": [
+    "SL",
+    "UAE",
+    "IL"
+   ],
+   "others": [
+    "USA"
+   ],
+   "dyads": [
+    "SL-UAE",
+    "SL-IL",
+    "UAE-IL",
+    "TRI"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 2,
+   "origin": "scraped"
+  },
+  {
    "id": "8640033d7e68",
    "date": "2026-06-26",
    "title": "Hargeisa offers Israel a Red Sea base - Africa Confidential",
@@ -5097,6 +5418,52 @@
    "title": "Somaliland president says direct Hargeisa-Tel Aviv flights to begin soon - Hiiraan Online",
    "source": "Hiiraan Online",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdzZ0Vm41Vm9DZG1WTFlQUVBpTWNwQ3J3ZG0yR1pReVlDWDZuWHJmTEVWaEdqZzlOTmtFamFYb0xRNDVuMk1IZXdrNTJXTk4xVTJQdEI2b2M5NDBkazNBYjJRc3h1SFZDS29tblJvYnpXTGtZU1VXZWdsZlBLNHg5WDZULVZyYmRLTmhxNUdhaHNXS3dOdmpGWXdkV1kxT1Zpdm1DcjNEckg4Z2NiV2MwM2RSRy1QZ3hYck12dEZjQQ?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "6c2f0f57b6a9",
+   "date": "2026-06-19",
+   "title": "Somaliland President Says Cooperation With The United States, UAE, And Israel Is Expanding - THEJ.CA",
+   "source": "THEJ.CA",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORG9kZFFxc2JTM0dpR1hKZlljSEJqMWd3SDc2OEFmcWVJZWVVTUpHM2lpTngtX2N2V3VEenlWZFZuRkhOdW5OZ19odzU4d2huaC1HbWc1b2lDZW51WVZiSV96RkRaelo5TE5XeGgtbUpaVkJud3hyYWpRb0dYOExkTm1zVFVuNlBuU2R2dGFOc3EzZUxUWXVKejFYaGdYdUZSaHAyQk1JM256Y0R5TzVFaWtnRlZyTmM?oc=5",
+   "actors": [
+    "SL",
+    "UAE",
+    "IL"
+   ],
+   "others": [
+    "USA"
+   ],
+   "dyads": [
+    "SL-UAE",
+    "SL-IL",
+    "UAE-IL",
+    "TRI"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 2,
+   "origin": "scraped"
+  },
+  {
+   "id": "6ed5a073168e",
+   "date": "2026-06-19",
+   "title": "Direct Hargeisa–Tel Aviv Flights Expected Soon - FTL Somalia",
+   "source": "FTL Somalia",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VeEg0WV9ja1J1ZmVsMWx1NWloM2FPLWlULU01RzdMVFI1TWdvUUdya1I3aWszQk5ibU1ERFJnZ1lDTWdIc2psTWduZ05VQm45bWJReFVjbzRabTJnZG94eGVHUWxiN1V5TVpVekw3bEpoeVRpWlpJQTdR?oc=5",
    "actors": [
     "SL",
     "IL"
@@ -5466,6 +5833,26 @@
     "economic"
    ],
    "score": 2,
+   "origin": "scraped"
+  },
+  {
+   "id": "820edb2237ac",
+   "date": "2026-06-05",
+   "title": "Somaliland, DP World expand Berbera Port, unveil new terminal - Daily Nation",
+   "source": "Daily Nation",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZWZMV2RKZWw4dklmRm56MElTYUUxZXNEcGJMSmw0amZyWjA3ZUNvMENlTzY0bTJ4UFI1Z205ZE5PbUJiTG9EcnhhNmU4Ync1Z0JHUHREczZQR1ZhRVJxOThnVGgzSk1VVGxxeWlvYk5UVlhjcnUwNjMzTjRqd1dJcDV0SzF1T0FBX3BGazdvSTlzMkhHWmtORl9rd09kQ1VIcEZvbjNRMnNuVlE?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "economic"
+   ],
+   "score": 0,
    "origin": "scraped"
   },
   {
@@ -8026,6 +8413,25 @@
    "origin": "scraped"
   },
   {
+   "id": "3d6c60718fe8",
+   "date": "2026-01-13",
+   "title": "Somaliland’s New Moment: Recognition, Risk, and the Red Sea - The Media Line",
+   "source": "The Media Line",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVTlqc3hTMDdib3BIQ2RjQldHLTNNZG4ydVBIN3M0QU5xRmxXd0JHMXJ0MmZ6ZV9WVHJWWFl2b3M5R0lKM2Y0cHZ3MnpUWkdTUzVsWi1YdkhJdm90bjJ2T0JGOU5RYWZ4WEJBdGVjXzV4blJUa3kxUm1SUzJZek5uSEV1MEJWTDZnVWVsY1EwUVB1TE0xR0pqS2tXS0NwdVNnOWc?oc=5",
+   "actors": [
+    "SL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-only"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "seed-2026-01-12",
    "date": "2026-01-12",
    "title": "Somalia cancels all agreements with UAE; Somaliland rejects the ruling for its own deals and calls UAE a trusted friend",
@@ -8406,6 +8812,46 @@
     "military"
    ],
    "score": 1,
+   "origin": "scraped"
+  },
+  {
+   "id": "a494f8d582e1",
+   "date": "2026-01-08",
+   "title": "Somaliland could host Israeli military base, says official - Middle East Eye",
+   "source": "Middle East Eye",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ0FUMVZBaWhCS2ZvUnNsMFNiSk5VMUJCc3dEMTg2THZvdmQ3dXFOZlNCZnhURlNWbHB2VkdCa3VQSDR2M3llMnNXRDdFM0FMR3M3MDN2NEFucUw5cmhGLTBsOWdQM1JBUm5samhFdFRqbWlBMHNObzRLOHZka2hTcXBGWlB2bGQyLTJCQVY4S201U3MyQjM4?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "military"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "1176cf45afe0",
+   "date": "2026-01-08",
+   "title": "Top Somaliland official defends Israel ties amid Arab backlash - Al Jazeera",
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSS02Vml2ZnlJRWRqT2NfeG8wSFFQYnBCWjZab05mWTNreE1vQ01xQkZfQi0wanRnYzBjMnV0U1JwTjNvUWU3OVZWUkpYeHM2cjhXLWloOF80TTl5S19rWWRXYXJtVXhkNDFWcG5Henh6MjQwS3ZBNktTMk9OdUliYVltMFpaNVBpMG84akQ1dHFWNGVrTnl1Y05wMUVnam1NazBvddIBqgFBVV95cUxOTVpFVGZHWGd6UWYxV1BWRzB3WWR4WS0tbGk4Z0QybzhRZEgyOU5WbnhfbzR3VU9lWEh2UEM4VkpsdkdlSUpobjV0cDdxNGdvT3YyZTAtMW01QnpvSmdsYUZaQ2w0N0lIMWFuUzhDeVNIQXEtcTRMVVBEcmt6MFBlZURrckUxeWVWaldVLV9lbnNGSUEtaFhtakhxYWtHR1FTX3J2VmtzS1JGdw?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
    "origin": "scraped"
   },
   {
@@ -9485,6 +9931,26 @@
     "condemnation"
    ],
    "score": -2,
+   "origin": "scraped"
+  },
+  {
+   "id": "bf1acb8ec4b8",
+   "date": "2025-12-27",
+   "title": "Israel-Somaliland ties raise alarm over Horn of Africa stability - The Arab Weekly",
+   "source": "The Arab Weekly",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZG1iM2t1c0RuQmtmN2kxMU5HVnBMeWtKLXFTaWxrUHZBbkdsel9YLTV3VlBSNFZRR3RVejdKMEZPS0UzUVlHMGVtbEN4b3hkNmRyWF85Z2plUVBuLTNJajFydHpZWGdxUU9iTW9BaGJmSjYxY2Zmb0FqTHFaQ0lyLVV0MHJYZEVNREN3c0laemg?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
    "origin": "scraped"
   },
   {
