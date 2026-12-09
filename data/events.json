@@ -1,6 +1,59 @@
 {
- "updated": "2026-12-08T15:30:38+00:00",
+ "updated": "2026-12-09T17:55:59+00:00",
  "events": [
+  {
+   "id": "ec98bb1c7668",
+   "date": "2026-12-09",
+   "title": "Turkey nears deal to sell Russian S-400s as it eyes US F-35 jets",
+   "source": "middleeasteye.net",
+   "url": "https://www.middleeasteye.net/news/turkey-nears-deal-sell-russian-s-400s-it-eyes-us-f-35-jets",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [
+    "USA",
+    "Turkey",
+    "Saudi"
+   ],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "diplomatic",
+    "military",
+    "economic",
+    "condemnation",
+    "threat",
+    "external-pressure"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "512b8fff9121",
+   "date": "2026-12-09",
+   "title": "Belgium investigating flights allegedly used by UK to deliver military supplies to Israel",
+   "source": "middleeasteye.net",
+   "url": "https://www.middleeasteye.net/news/belgium-investigating-flights-allegedly-used-uk-military-supplies-israel",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "diplomatic",
+    "military",
+    "economic",
+    "condemnation",
+    "threat"
+   ],
+   "score": -7,
+   "origin": "scraped"
+  },
   {
    "id": "9fd99cf9c602",
    "date": "2026-12-08",
@@ -27,6 +80,26 @@
     "condemnation",
     "threat",
     "external-pressure"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "02f10201594e",
+   "date": "2026-12-08",
+   "title": "Somaliland won Jerusalem but lost its Westminster platform - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUl8xQkRpaDVzbHFRVmQtMW1KUmhtLUNGWHZ1dktHNnVvZ1IyTEpTUHMwY1lRb24zNXVoUUNUVE9XTmNWSkpBWkJBM0ZVU2pnZDl3Um16SFViOEh2RXRMUW9mSEE3SXg1OFlMZi1mamRibm1XVDllSzdZNmtjdU5yY2JSbFIyV2ctSldPV2VYV3FYVXZnYkE?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
    ],
    "score": 0,
    "origin": "scraped"
@@ -598,6 +671,26 @@
     "condemnation"
    ],
    "score": -2,
+   "origin": "scraped"
+  },
+  {
+   "id": "fcbffb398668",
+   "date": "2026-11-27",
+   "title": "Somaliland trauma doctors visit Israel to learn from its emergency medical response system - Ynetnews",
+   "source": "Ynetnews",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kOEJQUjJrSDdlUU9qNmpqLTlZOGgzM214WXRZVExueEJoOWZ1d2JzNktzc3FVTTFpQnZJOVBvV3M0a3lQckVxOVlweGdNejZFcWxKcmtKSWd4Z2FSa0VqaC1KY0RKeU5OWXc?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "diplomatic"
+   ],
+   "score": 1,
    "origin": "scraped"
   },
   {
@@ -2423,6 +2516,28 @@
    "origin": "scraped"
   },
   {
+   "id": "b95b8efc57be",
+   "date": "2026-10-15",
+   "title": "Celebrations in Somaliland after Trump calls it ‘totally different country’ from Somalia - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSEN2dVBtdXJ1ZlV6Y1hhQnRyLXdJcDg0UFJaNkpER0ZnN0FOZ2dwdHk1c0FmVGxfeE00bWJWOUZzN3g0MEJoOU5hNTlTNEY5SGoxQWVSZ0RFc3hma1BQR2pST0J2ZjBObzFHbXNwSG9HMDNZN2dMbEhwLU01Q1BsX1R6YXN0RG9OYWpwMEs0R1ZMUzJGa1BKWndCRnJ2a3Y5dWt1SnlvMjVLNjJnRG5pM25Qc3ZjZTFy0gG-AUFVX3lxTFBMSU9FSnJGRHZ0QzhBRkpuTGU2OUNReko5bVctRThRVFVvODdTbHJLZnV2SWhGczRVNTlidkRHMVZNNFk2aURSUGNVeU9IRjh4YlhJdUEtcHh3N29JZ2FUclVHc0I0WndXWE9Bc3UtZ09WZHltQzRjTHpTb25ITXhiVlZwQlNwV2Y1ZGxuM2xtSUIzRXFpaGxldnVHdnM3amR5SF9zci1CbV9qdjlQNWc3dy1rUGhmMTZZaTYzVVE?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [
+    "USA"
+   ],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "b1867d179f13",
    "date": "2026-10-13",
    "title": "Somaliland’s Recognition: A Historic Opportunity For President Trump - The Times of Israel",
@@ -2460,6 +2575,27 @@
    ],
    "dyads": [
     "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "88b2309c2a21",
+   "date": "2026-10-13",
+   "title": "Trump calls Somaliland a ‘totally different country’, raising recognition hopes - Geeska",
+   "source": "Geeska",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY2k3UHJKY0dUWXhRdFM5OFc1UFZlUVZ6YlI3STNnb0pZOW8wRnI2WGpLZV9lWC10WDduaTdQaHhZRHhhTFJWdmtZTUhRd0ZFUU9DbzRBN3lTVGtRS3NuUk5tSVpoMDVEaV96cW9oakhCeFdEYUE5V1RMWHBLR0xJVGtjeWRnYWpwQkttVkV5M0Y5MXVZQS1rMUZES2pvb3dpSGc?oc=5",
+   "actors": [
+    "SL"
+   ],
+   "others": [
+    "USA"
+   ],
+   "dyads": [
+    "SL-only"
    ],
    "types": [
     "recognition"
@@ -3359,6 +3495,28 @@
    "origin": "scraped"
   },
   {
+   "id": "85c3fdc7b154",
+   "date": "2026-09-20",
+   "title": "Israel Alliance and Black Church Outreach: Does Somaliland's Washington Path Lead to Recognition? - FTL Somalia",
+   "source": "FTL Somalia",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUlExdnYzakxYaXBUaWNJck9ZR25zR3Y4WVZHNk5vUFpDXzR2R3p1UkdFQUFPMkJEZDdYOEQzaGFJTFFNNXhPS3k1YTJGMmUwZUtVZzd6NXUyRkY4R0xfWk5KQTd2SURxVWp0TUtMRUdjZHdXakpFT0pFSkJZRTFwTTVJdTVQWWFXNlpEeGhhc0ZLQlM1MkJmRTdabkJBMVhzcU91SzN6SmFyOHV5OFgxR3VOMEdoZm5SRlE?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [
+    "USA"
+   ],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "a7f882593e01",
    "date": "2026-09-19",
    "title": "Berbera: From Ancient Port to A Geopolitical Hot Spot - The Times of Israel",
@@ -3833,6 +3991,26 @@
     "recognition"
    ],
    "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "139f193e899a",
+   "date": "2026-09-06",
+   "title": "Israel Issues Level 4 Travel Warning for Somaliland, Citing Terror Threat - FTL Somalia",
+   "source": "FTL Somalia",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUEQ3OFhFX1haamNRaFJIR3lCa3JPLTVkaEpQN1N3Mmo2YkJtY2Vfc1ZBX01ONzladWkxQUoxOWViVWJaTjIyX1g3aGhJVzBaSWpqTTlWbHNqa0dMNFFTLVg2WkU1ZUFLQUdrbEZMRXp3aUV0ajZfNFhDci1TUkpjZnZUdndXLTEyU3R1LUdjTTdMd3hTTHRDMm5fRDJwSTFDVFE?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "threat"
+   ],
+   "score": -4,
    "origin": "scraped"
   },
   {
@@ -5987,6 +6165,25 @@
    "origin": "scraped"
   },
   {
+   "id": "be5e82a5d01b",
+   "date": "2026-05-24",
+   "title": "Somaliland asks Britain for formal recognition of its independence - صوت الإمارات",
+   "source": "صوت الإمارات",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa2dvZmVfSzVmU2tUNG5hSC1fZUNHY1U5dWM1dVFNcEhMeFVyUlo2X1BfNE42TnNLSno5Y3pLMk1KQTBOMkpvY25NLVRHY0dQaUdoemJLajJCMFYzQ2VVT2h2dWh3czhXckNxdFR0SDJ3c0E4YzVnZjRTZTVBcFhYU01FWmhiNElKX2dRWFpEbURsb0ZKQjhXS1lKcGRZMnRMZktmcTJFRy14WTlZSm90UFk1NEt3NllFNnc?oc=5",
+   "actors": [
+    "SL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-only"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "b24fbe7030de",
    "date": "2026-05-22",
    "title": "Houthis warn against Somaliland-Israel normalisation, threaten continued fighting - Middle East Monitor",
@@ -7796,6 +7993,28 @@
    "origin": "scraped"
   },
   {
+   "id": "b8a11bcf6f5b",
+   "date": "2026-01-24",
+   "title": "Saudi TV Exposes Alleged UAE Construction of Israeli-Capable Runway on Yemen’s Mayun Island, Raising Stakes in Red Sea Power Struggle - Defence Security Asia",
+   "source": "Defence Security Asia",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLWFoakpNVzBmZmxYbTR3TUpHLVpyZDR6Y0RkaG1KWmtHWmVtVkZINkZzT3JfaHJBdGotQV9vQnNJMjBGODFwSXh3WlgzQS1obWZZRWNLb2xPSUpqWmN1YTNuamdJLUd5WGZPZG00T0JFNGx3WnJ5UVp1UGpoYXhxdlBDalhxTzJ3OVZMVkNSMlZ6dU1QTW9iRVpxcw?oc=5",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [
+    "Saudi"
+   ],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "military"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "97d138b7cab4",
    "date": "2026-01-23",
    "title": "Closing the Red Sea Gap: Somaliland–Israel Alliance, the Bab el-Mandeb Corridor - The Times of Israel",
@@ -9022,6 +9241,26 @@
    "origin": "scraped"
   },
   {
+   "id": "d16fef08ec32",
+   "date": "2026-01-06",
+   "title": "Israeli foreign minister in Somaliland: 'Unlike Palestine, it's not a virtual state' - Middle East Eye",
+   "source": "Middle East Eye",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcHZBMlJMU2tJdkRKR0c5U3owcEpfenAtZ2t0VTVwbnFqczVzdXNidG5vRkpQYmdfUjJwX0w4eHh6Smpsel9yZThaVGJZZjFNZXFRYkMzZUFKcU02bDhRQm04UEpZdWVkblBvSWFhMHVybFJydEk0QTRIeWF0ZW5VYzNMSWJTSHZDN2dQdGFLN1JpTUFDaEE?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "diplomatic"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "3fd67a37a0dd",
    "date": "2026-01-05",
    "title": "No, the UAE didn't 'just recognize' Somaliland. What the passport story actually shows - المنصة | ما رواه الناس",
@@ -9954,6 +10193,28 @@
    "origin": "scraped"
   },
   {
+   "id": "ce3288f1cf98",
+   "date": "2025-12-27",
+   "title": "Trump holds back on Somaliland recognition: ‘Everything is under study’ despite Netanyahu’s push - MEAWW News",
+   "source": "MEAWW News",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU2lvaW1QR19tMGQtRE9WNS1pVWdJN2ZGZ2wwUmlmM2lQQWg5X1Z2X2N3QWY1ckNsQ2ZsazQ0OFBULUtEWUR1N1ZpQkxfd2syYW5CM2llcUhweTV2V0JiaG9XMmo3MW5YVkVSY1R2UXFxUFV0Q0J3ODlxVGVuQlNLbWE1cjRoZWlsVVBsd3JvdDkydklVYjhKVlBJZi1zN2hHNVRKMWRqN3c1Y183TGlCd2pfSFVPQQ?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [
+    "USA"
+   ],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "seed-2025-12-26",
    "date": "2025-12-26",
    "title": "Israel recognises Somaliland; joint declaration signed; Somaliland states intent to join Abraham Accords",
@@ -10036,6 +10297,46 @@
     "recognition"
    ],
    "score": 2,
+   "origin": "scraped"
+  },
+  {
+   "id": "100ef9c6bd6e",
+   "date": "2025-12-26",
+   "title": "Israel’s Recognition of Somaliland: Strategic Calculus and Geopolitical Consequences - Robert Lansing Institute",
+   "source": "Robert Lansing Institute",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMFdWVnY3MUR0SUFoUXVJQm5zUGpZbmpWZGFMNDNVdjZESXM0TElubGo1WG5UNmYtVHJKek9ZQ0w5bFY4akYxTkktSTlfSmRXNTZnZ3Z2Q01XWElHN3dSdmUzUzV3SHcyOUJGbngwX3FLYWhjUnJuQzBCYUpWM2NpSDd1STJnTXdOcVdEMGxveF83ME5BcTdjOXhtT0o1Y3ZvNnVCbXNfdmt2X1JPX2JqVDFBNEo1dm9kallNVVRJU2k?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "822da14d7d21",
+   "date": "2025-11-11",
+   "title": "DP World launches new Jebel Ali – Berbera Shipping route - American Journal of Transportation",
+   "source": "American Journal of Transportation",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNelpwdHNvNlZhZkN5SllDa19IRE8tM0ZMOGdjZks1YkZTaFdVU1lMa0o5Z1c5aXlvUkptejlJWF9JRGlfaHlfWVhsZjNtcVZZWm5OUmk4ZGRZV0tua05XdkwyMXFGeG8tMjJXRVNUaDYxR1FWREdBWkdJajFESElZc1dPRHhYaXc?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "economic"
+   ],
+   "score": 0,
    "origin": "scraped"
   },
   {
