@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-09T17:55:59+00:00",
+ "updated": "2026-12-10T19:42:52+00:00",
  "events": [
+  {
+   "id": "986484e0f0cb",
+   "date": "2026-12-10",
+   "title": "Hancock’s HLDCF Message: A Somaliland Partnership Without Recognition - FTL Somalia",
+   "source": "FTL Somalia",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRmVKVzU2NHhkMFQ3Qi1YZWZlYWh0ZFFwWkdjSW1zLWpNU0RabWtTQnRDZWdmcm4yeWVzak4tc3hsZ2ZCOW5laXp6Vzlab1J3YmVybm12T2V3RWk1eHBfZ2NGUmdZQkE3RzBRWWJnVzE3YmxJY0l6SG1MMDQyUjVibU51QzloVERtRXZlUEdXVzFqcHczUGc?oc=5",
+   "actors": [
+    "SL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-only"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 2,
+   "origin": "scraped"
+  },
+  {
+   "id": "ecebb1baa64d",
+   "date": "2026-12-10",
+   "title": "Saudi Arabia's $1 trillion US investment pledge clashes with war and liquidity crunch",
+   "source": "middleeasteye.net",
+   "url": "https://www.middleeasteye.net/news/saudi-arabia-1-trillion-us-investment-pledge-clashes-with-war-liquidity-crunch",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [
+    "Houthis",
+    "USA",
+    "Saudi"
+   ],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "recognition",
+    "diplomatic",
+    "military",
+    "economic",
+    "condemnation",
+    "threat",
+    "external-pressure"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
   {
    "id": "ec98bb1c7668",
    "date": "2026-12-09",
@@ -52,6 +101,26 @@
     "threat"
    ],
    "score": -7,
+   "origin": "scraped"
+  },
+  {
+   "id": "8579a1fc267d",
+   "date": "2026-12-09",
+   "title": "China Is Changing America’s Strategic Equation in Somaliland - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeFM4TmkyYUtYbjNMOUF0R2ZSZjhGNXFLaVhHRi1UMDV0aFgxeXl3R1hQbVpfVW5VSVJQa3FQeGJxYndvcHVFQUhJRmFGTEZTR1RucmU3SklJa3E5SjdtWDhXblhHQ0ZzVTVxa2lmT1BmaS1UalQ5c2ZnN3VnYW5wUmZsSXVwT0NPLTJNQjdIZ0VSUnFWd2dN?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
    "origin": "scraped"
   },
   {
@@ -348,6 +417,25 @@
     "condemnation"
    ],
    "score": -2,
+   "origin": "scraped"
+  },
+  {
+   "id": "20c0e43eff5e",
+   "date": "2026-12-06",
+   "title": "Maternal Lineage Shift in Somaliland Citizenship Law Raises Questions About Identity and Recognition - FTL Somalia",
+   "source": "FTL Somalia",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbVZZRDJkZ1BzOWxobS1JQ3FabV9VTmtNaW9IQ3BwanBKYlh5a2VVUEROY2cwcDJFMElaLXdnVU8taEhkWmZ1WVpULXJHVjVjOXk2TXp6cTRfVG1XNFlNNkprdUNiVVJIeTVrYzdaNFJ1ajFTSHoxX0VWSV9nTGlIc01TOTNDRFZ4djNYSG5hM3FhMzFVSU1WQjNoeFJpcXV1Mkx3c1JValZ1SGpqNWRUY2pIM3MxSTlUSGtwVmhnM2Fndw?oc=5",
+   "actors": [
+    "SL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-only"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
    "origin": "scraped"
   },
   {
@@ -2299,6 +2387,26 @@
    "origin": "scraped"
   },
   {
+   "id": "180c2d4f0128",
+   "date": "2026-10-24",
+   "title": "China and Djibouti Send Clear Message to Israel Over Somaliland Recognition - Garowe Online",
+   "source": "Garowe Online",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNc19VNGxIVkMwTjJ5VDlzMGJoNUYtVVYzU1dUUGFZMm5ydEV4VTBiSkh3UmtrV2FIV0dkWmFILUdDWVBRTzVfSGdRaEJtcTZSTk91MmctMk5ueW55UWhrNjRUSXFhd3NoQ2ctZzZheTJyX3JGT0JDLU9HMVIxbU5UM2hqRDVFdGhSOGpsTGg3M2VLWEZFUC1GdmhNZ19yWHR1TTZncnM1VU9ZNkotUE1EcjdscEpCLU1WNU5VcQ?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "5cf14250bb63",
    "date": "2026-10-23",
    "title": "China, Djibouti oppose recognition of Somaliland, back Somalia - Anadolu Ajansı",
@@ -3284,6 +3392,25 @@
    "origin": "scraped"
   },
   {
+   "id": "53cae21e280b",
+   "date": "2026-09-25",
+   "title": "Somaliland officials rally outside UN headquarters for international recognition - Hiiraan Online",
+   "source": "Hiiraan Online",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMjRpYWNMdTBQQ2U2X0pYMm1nTUVaMXBIWHJoRVZ0RXFSeVRzUUF2SExOUXBHaUcyeGRtQnQxdUlVei0wTkFvTWlLU2R2OWp2QXJzWERSZ2h2UWFnSWkzNkV5Q2diVVlBUlpYb09LSFVBX0lyaTdHeWpzTmViVFBqU3JhT1QyWjJGY1dzaWZBQTV4VUROUkw3MTlQSjVfWTlGblBfZXpHc05OY0dXRXRnT0RLbUh0dGtwTEVYWWczaFRmNTZrRHVQNm9kcEUtZ1V0?oc=5",
+   "actors": [
+    "SL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-only"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "42039b747d74",
    "date": "2026-09-23",
    "title": "Somaliland delegation eyes Israeli military presence, mutual defense ties - The Jerusalem Post",
@@ -4011,6 +4138,27 @@
     "threat"
    ],
    "score": -4,
+   "origin": "scraped"
+  },
+  {
+   "id": "55e460ac62ee",
+   "date": "2026-09-06",
+   "title": "President Irro arrives in Washington as Somaliland seeks stronger ties and recognition - Hiiraan Online",
+   "source": "Hiiraan Online",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVUx0VnFYbVhtS2R6NUF3ZE1fZnFWR3E1ZHZaNFNRUnZyRmdPSU1FRnRaQ1VmWG9IMmFKLXlYWTRWMFg3ZVBTalN6WVR2aXRzcGdOTWJONnNFQWxqcjAzWmUxQU1yOUgtV3F1MFN0eHZSdWh5TkUwOUFZaFptdm10VmJiSjctdmNFRFZ0a2ZaNDJKajZva3VwMUEydDVqaU4tTkJGcmdLbnc5dXVEMm40VzZndl83ZVgybXZjVDVBajZyUE9UVUhaSEZTUlpsT1FiVmRN?oc=5",
+   "actors": [
+    "SL"
+   ],
+   "others": [
+    "USA"
+   ],
+   "dyads": [
+    "SL-only"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
    "origin": "scraped"
   },
   {
@@ -5860,6 +6008,26 @@
    "origin": "scraped"
   },
   {
+   "id": "30b44326e83f",
+   "date": "2026-06-11",
+   "title": "Somaliland and Israeli Influence on the Eastern Coast of Africa - Sudan Horizon",
+   "source": "Sudan Horizon",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY3psZEZYSXdFM2I2SjdDWHNwaV9rMzlDSlBhOGZNcGpnZkJhNEJ3SVBmeXhqUnJPRjBxYngyQVFtamlfaXlNSUc0MEw4QlhPdTdaMUI2UVRnSkZUdTlRU0FuckJqZHhCcUxicVN3QVhpT3B0ZVZOckdoRmFYV1VCc05QRUxLZE5pa1UyMjRJNE92TEE?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "880a9e72fa9a",
    "date": "2026-06-06",
    "title": "Somaliland’s Top Diplomat Talks Recognition, Port Deal, And Investment - The Reporter Ethiopia",
@@ -6714,6 +6882,27 @@
     "diplomatic"
    ],
    "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "ae396b31f183",
+   "date": "2026-04-24",
+   "title": "Somaliland rejects claims of Israeli bases, Gaza resettlement - The Current",
+   "source": "The Current",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWXVnLTM1UFNVVlNEMzgyamxFOGtNY2xqSmc0bjlPTTdKMWl2QzBNLTl0R2g5eVR5dm1rMmJ5UDQxRzB2b1IzWWRKOW5BU1RjWGQ3bmc3ckxBNGFkOVJjVFg0Ry16aEFqeC1JYnc4WVBtT01lOGZHRUlJTHVjQUlJTDdqTG00TmIzdmZv?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "military",
+    "condemnation"
+   ],
+   "score": -2,
    "origin": "scraped"
   },
   {
@@ -8651,6 +8840,26 @@
    "origin": "scraped"
   },
   {
+   "id": "ec757efff513",
+   "date": "2026-01-13",
+   "title": "UAE wanted to support Israel’s war on Gaza, leaked document show - The Siasat Daily",
+   "source": "The Siasat Daily",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaEFSa2lfM3NZMUNoYkNjTzlINng2U1Z6TnNjLW9fS1BFZXM3SkVFbTlQZ2l6SWhVdC03VERSSzlPVGlBeWxPWmhOSVFKNVQxbkdmSmo1Wkw2NVI3NU5seEFMNjRyUmcya01UZ2hmYnhDUmQ1R2hYanE2M1pSWHQ2cE5ONFFzTVZBUEFtdTdsMWcwRUEySkpkTGlR0gGfAUFVX3lxTFAzN3Z0RDlvNHVlOXZGYnVPV3ZtWjJJcy0xYnVoY0tBa3lxb3NNc2tSWm1VV0FZRFNGVExvRmVEZ243MDU2aUszNDA0RWhCR04wTzY0elZ4TExLUHJlNmgxS0o2b3pNYjZjS2FtWVVZMDk4dy1wYlNvZ1lyTFNrMW8wNHVUWWR5aGNaV0dTeTdjQ3FVZUZQbE5Rc3JxSUE5Zw?oc=5",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "economic"
+   ],
+   "score": 2,
+   "origin": "scraped"
+  },
+  {
    "id": "seed-2026-01-12",
    "date": "2026-01-12",
    "title": "Somalia cancels all agreements with UAE; Somaliland rejects the ruling for its own deals and calls UAE a trusted friend",
@@ -10210,6 +10419,27 @@
    ],
    "types": [
     "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "b75ba975a70b",
+   "date": "2025-12-27",
+   "title": "21 mostly Muslim countries sign statement condemning Israel's recognition of Somaliland; Abraham Accords nations abstain - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTGQ5YWhEdmJJa1RybGh0dl9wX3I4d0xJWm14UjhlQnVkdmFmWDlHenlrNUN6bjhDNkhxdHhmX28taU81cjZobmROQUlWRF94OTRRc2NwdXlOYTF5T1R1VF9rMHYxWDk4ZzQtVWVsYVRGdWEzTy1POWdiNFJHTkdGSVNZNWtTVUlsVXBYYmdFT01aRzhCcGc4VVBpaHNzN1hqSlJOc0Fkd1RWb0FmWGxPRGNzSVRPbmJJYm1uanVVTW02bHVoSGFRdThwZHY3MnlhNGZ3OE1KMEd3QXpyaXZrRVZWdXpOY1JsZVVJX2ljUEoxVmNxc3lv?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition",
+    "condemnation"
    ],
    "score": 0,
    "origin": "scraped"
