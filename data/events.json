@@ -1,6 +1,164 @@
 {
- "updated": "2026-12-10T19:42:52+00:00",
+ "updated": "2026-12-11T20:53:10+00:00",
  "events": [
+  {
+   "id": "4f6c1f9c4f0f",
+   "date": "2026-12-11",
+   "title": "What Would Persuade Washington to Recognize Somaliland? - Lawfare",
+   "source": "Lawfare",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeDdJQ0dIMGlBWWlfalVtOVZMSVdCSU5weGQzUnc1WnVOWTVQVFcyNVNlYzc4U2FLRm5hYTl5alVibGI5WUJ2ZlNfTG9hUUs1NGc4ZkRVVWpza0J3REI4TVdfQWcycXlPbXBwU081QW9oTGYzbWRfbE91WTZXWGxVR0lGLUZiN2pia0JRWUhwYWxCWGtVakE?oc=5",
+   "actors": [
+    "SL"
+   ],
+   "others": [
+    "USA"
+   ],
+   "dyads": [
+    "SL-only"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 2,
+   "origin": "scraped"
+  },
+  {
+   "id": "074ebfca6a8a",
+   "date": "2026-12-11",
+   "title": "The Blogs: Dear Yair Lapid: A Message from Somaliland - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZUUxrVko2RENubG9mOUtSWS10T1dCRUNabUlNb1FRVV95YlU3T1FCT3V4LV8zaFdEZFp2TDlOOXdIUFU5SmlmalNUNHQ5OG9yWjBMSTV4MFpyRTJIUkxSY0o0d242ZDktT0J3TDF5UFNpYlBITlVQSEhhM2p1cmM?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "a087219c7177",
+   "date": "2026-12-11",
+   "title": "Somaliland’s Engagement with Taiwan While Seeking United States Recognition - horn review",
+   "source": "horn review",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSnR2WFZUS21UOFgweDh1a2h0My1MdUF4ZkphMmp5M2tTNE1WdHlETUVXcU95YVZJNjctYkk1eFBfS3ZrNWtYU1F6OTlkY0Z5azVjd2pYS1dGRDdGV0JLYkxxZFI1azhabG05NzFobkw4RmZLSDdXZ3FZYVYycUkzWmNrel95QmFEaGxlaVcwTGN0R0dnd194M3JnTlVYSWl1RGZMZW5SS3dWX0w5cnc?oc=5",
+   "actors": [
+    "SL"
+   ],
+   "others": [
+    "USA"
+   ],
+   "dyads": [
+    "SL-only"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "5aa81fdb23e0",
+   "date": "2026-12-11",
+   "title": "UK prepared to block UAE’s Lana Nusseibeh over Manchester City and Sudan",
+   "source": "middleeasteye.net",
+   "url": "https://www.middleeasteye.net/news/uk-prepared-block-uae-lana-nusseibeh-over-manchester-city-sudan-war",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [
+    "USA"
+   ],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "recognition",
+    "diplomatic",
+    "military",
+    "economic",
+    "condemnation"
+   ],
+   "score": 3,
+   "origin": "scraped"
+  },
+  {
+   "id": "4a07139a52ba",
+   "date": "2026-12-11",
+   "title": "War, far right wins and more hell for Palestinians. Goodbye to a dismal 2026",
+   "source": "middleeasteye.net",
+   "url": "https://www.middleeasteye.net/opinion/war-far-right-victories-and-more-hell-palestinians-goodbye-dismal-2026",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [
+    "Houthis",
+    "USA",
+    "Turkey",
+    "Saudi"
+   ],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "diplomatic",
+    "military",
+    "economic",
+    "condemnation",
+    "threat",
+    "external-pressure"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "8d525f5cddc6",
+   "date": "2026-12-11",
+   "title": "Eisenkot becomes new Israeli PM, gold prices set to fall and Meta launches Muse AI agent in UAE",
+   "source": "thenationalnews.com",
+   "url": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/11/eisenkot-becomes-new-israeli-pm-gold-prices-set-to-fall-and-meta-launches-muse-ai-agent-in-uae/",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "4ac2b0a59ff5",
+   "date": "2026-12-11",
+   "title": "Sheikh Abdullah bin Zayed invites new Israeli Foreign Minister Yair Lapid to visit UAE",
+   "source": "thenationalnews.com",
+   "url": "https://www.thenationalnews.com/news/uae/2026/12/11/sheikh-abdullah-bin-zayed-invites-new-israeli-foreign-minister-yair-lapid-to-visit-uae/",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "diplomatic"
+   ],
+   "score": 1,
+   "origin": "scraped"
+  },
   {
    "id": "986484e0f0cb",
    "date": "2026-12-10",
@@ -171,6 +329,27 @@
     "other"
    ],
    "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "df2f49eb8a49",
+   "date": "2026-12-08",
+   "title": "Iran Condemns Israel’s Ambassador to Somaliland - FTL Somalia",
+   "source": "FTL Somalia",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ocWFKbWZVQzlXX0Nfa0tZbERYcl81Z2Rpb2s5U2x2UTlxLWNTRWg4ckd0cXBGYTZzXzBQbUtKaDRzamxsRm1Hd2NpRjFXY3FpcExrUS0tc3prem1zUGZMemNzUW5zSUpucGVDUl8wUTNMdEt0V3hXVUh3?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "diplomatic",
+    "condemnation"
+   ],
+   "score": -2,
    "origin": "scraped"
   },
   {
@@ -436,6 +615,48 @@
     "recognition"
    ],
    "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "079c01f50666",
+   "date": "2026-12-06",
+   "title": "Somalia reiterates rejection of Israel's recognition of breakaway Somaliland - Garowe Online",
+   "source": "Garowe Online",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaThLcUpSempmTEZNQk14OFh6SjRHMUFzX0F6aVVqS1ZYSWhwVE5wN1J4ZDZJRDZweXVUNXVhcTNLaEpYOEFjODNvUEg5SXdaNXFEOG5FVUtaMjdRTk5SRHNOZEI3QTByY0szSUVZNDgzTDhaQnVxT0lrQ3BqMmtaRmFybndJNlJpM245NHJjOEJHR2MwemxUZ0phdTdqcFdlVkF0RlQ3RXFWdEZ0aXJwRmdFdHEwbXl1a19uOU0tSGk?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition",
+    "condemnation"
+   ],
+   "score": -2,
+   "origin": "scraped"
+  },
+  {
+   "id": "c7aad6a30d54",
+   "date": "2026-12-06",
+   "title": "Somalia Condemns Israel’s Hargeisa Embassy, Calls Move “Null and Void” - FTL Somalia",
+   "source": "FTL Somalia",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVW9YWWtCWG9JTnY3OHl5Vjl1WnRFa2RhOHlYQi1rbmVpUjBhd1RoQkFNRUtWQXp1dFhHYVhFV0ZjNl9UYW91M3FhRGNzTV95ZGdXcTZ4LXN2SkxWeGFWcThGa0tYbUhuc0dOWFN5QWN3a3VqY1NfSTF5S0RUV3JycXcwYWtxNVp0SHhYdUgtT3NwTmVE?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "diplomatic",
+    "condemnation"
+   ],
+   "score": -2,
    "origin": "scraped"
   },
   {
@@ -716,6 +937,26 @@
    ],
    "types": [
     "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "fecbcc3c1eca",
+   "date": "2026-11-29",
+   "title": "Beyond Djibouti: South Korea Begins to Examine Berbera’s Potential - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc2JJaTY0OV80WndlTHNKV3hGRG1faWFpRW9mNVhpNnFITkhsc3hlbUhnMGFkQWlYbFNvQjN6bHQwMEREZVNDUVdPeGNPU1ltWHNiRUtvcXBLeVcwWnJEbzRrSFlBN3ZrRGxMRjMtWEFRb1dRa1o3WFF2dk5KeWN3dTZjMXBWRGl3RVhNOEdxU1A2RHpObGVDTVJGMWRrQQ?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
    ],
    "score": 0,
    "origin": "scraped"
@@ -1187,6 +1428,26 @@
     "other"
    ],
    "score": 2,
+   "origin": "scraped"
+  },
+  {
+   "id": "51015149275f",
+   "date": "2026-11-20",
+   "title": "Somaliland attacks the Somali president and reaffirms its commitment to a strategic partnership with the UAE - صوت الإمارات",
+   "source": "صوت الإمارات",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVDlVcU56SFdrTTFYblRGYWNQN0RxTHo5MHIxTURDVGxGdFhJeU0teUN5VWRocmVXNGd6cHYycU5UVDh2bm9VVzFjNmo3ZjRPbWVrMnMwV1M1alNOemtNMktYVzFlMW42dG5DVUl0UkxUR1RaNFJzS2g0MmMyR3FjUWloVDlVT0FObjhVcXMzYnd2d1N2X090REY5a0dEdXpxOFpyeTZmbFBXbjJCekxhSHVETzJiMzlLazZBRjZSZ2lFRXU4UFJ0N055aE11VTAtMXc3eW56Q0FIYmVzQWNfWFoybFF2cEV2Wk5Ta18zNEhkSWthMXdN?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "threat"
+   ],
+   "score": -2,
    "origin": "scraped"
   },
   {
@@ -2303,6 +2564,26 @@
    ],
    "types": [
     "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "26840e7d02d7",
+   "date": "2026-11-01",
+   "title": "Israel’s first ambassador to Somaliland presents credentials in Hargeisa - teletext.ie",
+   "source": "teletext.ie",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNanBsZGI5Y3J0Q1JuT21CbXJJWk4ydWEyTXI4bkUzM3lEdkliTk9jaHI1dlNLY2ZCZDFIdG00anZ2Q1BiLXhyMmdscXk3blNjSkxaYWxENVhWMENjV3VFX1gzaHBJbWppQzNKX3hsazlSZklhNTYzdHFqV3FNVW1YTURvdGFOMUZVLWxpMlV1Sl9TbUxzT1dhRXFIUzItQ1ltQzg5Ug?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "diplomatic"
    ],
    "score": 0,
    "origin": "scraped"
@@ -6681,6 +6962,26 @@
    "origin": "scraped"
   },
   {
+   "id": "4a3cada1a914",
+   "date": "2026-05-16",
+   "title": "Somaliland Leader Visits UAE Amid Somalia-Abu Dhabi Tensions - FTL Somalia",
+   "source": "FTL Somalia",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNR0dkaFFoSzZ2LWNtV1dta0s3cWRhYVAzdGJmamhtS09yUGFRYWxVTnZMN0sxVjhBQW01ZGRrTVB3d2pXWDZVNVdnOEMxd1B2QW1FQnpFU1dFTURJLXJUU3ZHV0dEejc3Z0ptYnZtQVIxWllTd0Z1NHhyeXB1RFpzcUp2OEJ5eGlLNmZqVQ?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "diplomatic"
+   ],
+   "score": 1,
+   "origin": "scraped"
+  },
+  {
    "id": "a919497a763a",
    "date": "2026-05-15",
    "title": "Why India's Israel-UAE Bet Looks Risky - Rediff.com",
@@ -6981,6 +7282,26 @@
    ],
    "types": [
     "recognition",
+    "diplomatic"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "30fdf35607fe",
+   "date": "2026-04-15",
+   "title": "Israel appoints first ambassador to Somaliland - Al Jazeera",
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZHFXOC0zTDUzNFlGa0NydUtNOWxpZjdLM0NLalNNNTNiajFJbmZvNTJ4U0pTVkR3SXVLZTZGS2Qza2N6LXIzMjNjZmJLUjhlRjdSc041V3VjcVJNMm1NM1pZMlVkNzQ0QlJEOGFDT0pkbnBGUDl0dHFMemZWN0tIdHh1MVJCYUwwUHg5Z0pQOXTSAZYBQVVfeXFMTnMyYy16aVh4emJxWTBLZENlMTA1d05QekdVaExMZGdLOHVGazVJNjUxb2dLQXkwMTFUYnphejRxYm1aUTVVNXR5bVFzbDh1ci1xR0U4WDJtRGxqc09NUzZ1a1pfS2FCbWNCVFl2cFVWVUN1OW15UmJINXh3QW1NR2VNM3UxRnI3dTNrM0txdVhFc1VfT2Zn?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
     "diplomatic"
    ],
    "score": 0,
@@ -8117,6 +8438,27 @@
    ],
    "types": [
     "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "8fdc1012b672",
+   "date": "2026-01-28",
+   "title": "Israel Recognizing Somaliland Could Lead to IDF Base There - Defense Mirror",
+   "source": "Defense Mirror",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWGZYY1kteWo1QnJZTGptSEp2dHJfMm5aM0o0Y0I1NWkwQ0dlZFBveGNFcXpKNm5zUHlEUGxQbVBWSzhoUFl6eS1lOFd2TC1KTW9ZWkk5RUFrclpXbjNEeVVDVG1vRlBEd1pVRWRpdmswVFF1Sk5yMXVOMU00VUxRQW1Mdk0xQnBPdTBoZWotbC1STS1BTldJZHh5RQ?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition",
+    "military"
    ],
    "score": 0,
    "origin": "scraped"
@@ -9280,6 +9622,29 @@
     "other"
    ],
    "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "4877a3504232",
+   "date": "2026-01-08",
+   "title": "Israel Recognizes Somaliland; Us Isis Strikes In Nigeria; Jnim Attacks Us Gold Mine In Mali: Africa File, January 8, 2026 - Critical Threats",
+   "source": "Critical Threats",
+   "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQSmNqcmZpX2RTenpEQTQ5SXowbVl3TGplQUtaTkFvUW81V3VjaThDbHhTVWR0dkJHV3Q4NU1xQVE0ckNzS3F5bWZCQkkzVHhmQ1VRTUNfTkNfc3hzd2ZyV3p3QmNPLWxmS21KRmlTLVFPZFpXUjNmZnk3anhNeU1JcmpnZ1V0R1pET0RvaTV2U1J1X1F3X3Vsc19BS2lCb2lYMkktXzFZVjhNeDhaZmROVDVBcS1zc1RGaUdCejFLSGJzM2pUSGxXQzhhSjhHX2RnOE5YTGpNV3cxcXh1aktlbjY2Yzh5WGtnOUlDdGhtbkZpY1JlYmVOeUMwZlBvNVlXX0tFYk81WWVSRjZrQVlJWFpveFRIMXdIOHl2ZDZubExlc1NScHd1eDRVWVFKZTQteWpUVHBOSzFaVm9yaDNjeHd3eklub2l0aFVBM1czVXU3QQ?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [
+    "USA"
+   ],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition",
+    "threat"
+   ],
+   "score": -2,
    "origin": "scraped"
   },
   {
