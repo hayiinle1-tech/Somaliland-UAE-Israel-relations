@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:53:10+00:00",
+ "updated": "2026-12-12T19:40:12+00:00",
  "events": [
   {
    "id": "4f6c1f9c4f0f",
@@ -660,6 +660,27 @@
    "origin": "scraped"
   },
   {
+   "id": "03ce132f76ea",
+   "date": "2026-12-06",
+   "title": "Somalia reaffirms rejection of Israel's Somaliland recognition at Doha Forum - Türkiye Today",
+   "source": "Türkiye Today",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOXNEU3A2dWY1UzZlZHNlNFZpMUQwSG8tWk9adXhmWTZaNTZZZ24wcUdGYUw5elhPOWYxTDJMTmNFY05GVkkxWmF1Rmd5Qk84R0FRaDE0Y0FTb0JQcTRVdy14dy1pYXNKTklHYmtUZFNpVlJ3UlJRUHNPZF9aTkZjN293MXNFZDlhU01leXhyT3RqSFZvbkItNFZTV0hCSGM3RC05MTJlRU5NNXVOdmtSV0s2Z3V0UUNkWEE?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition",
+    "condemnation"
+   ],
+   "score": -2,
+   "origin": "scraped"
+  },
+  {
    "id": "ebd4f0f996cb",
    "date": "2026-12-05",
    "title": "Somali deputy prime minister reiterates rejection of Israel's recognition of breakaway Somaliland - Anadolu Ajansı",
@@ -939,6 +960,26 @@
     "recognition"
    ],
    "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "f74d42d7777a",
+   "date": "2026-11-30",
+   "title": "Israel and Somaliland: Strategic Partnership Without Military Entrapment - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTFZxWlVHbVRNRVI2NmFUal9RSFVDdTlLSm9JZU12WkRBWWtha1hockFTU3NrZENiTHdtT0E2VGx2NFJVZmRHaVNpMFRPZXhCTHdTZDBPNEVxYlNxZUxNYlpfRFM0Y0tlY3paSVNwbDBtMnllQzF2S29NUFZSWElteTRMbW0yaHI4azFEQTVYNFlsbzRhYWtxMGNXVWpWd0xJZ3JpVm9KWQ?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "military"
+   ],
+   "score": 2,
    "origin": "scraped"
   },
   {
@@ -3793,6 +3834,29 @@
    "origin": "scraped"
   },
   {
+   "id": "dfbf5a7dd695",
+   "date": "2026-09-23",
+   "title": "Somaliland delegation eyes Israeli military presence to strengthen cooperation against Houthis - The Jerusalem Post",
+   "source": "The Jerusalem Post",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zVzEzSWxQeEExbDFjb2xIS1plOVZIODV5aXpSS1I3MWdVNDFMeFRNaXU4aUFTSXRmcTFlYjR5ajhPc0dlVzFiX2F6SW1hX3dyV0FGQV9uVU1oeGlO?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [
+    "Houthis"
+   ],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "diplomatic",
+    "military"
+   ],
+   "score": 2,
+   "origin": "scraped"
+  },
+  {
    "id": "fe471ad28141",
    "date": "2026-09-22",
    "title": "Somaliland president hopes for security cooperation with Israel by end of year - JNS",
@@ -4867,6 +4931,26 @@
    ],
    "types": [
     "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "1d8939d0b916",
+   "date": "2026-08-16",
+   "title": "From Nairobi to Bab-El-Mandeb: Somaliland and the Emerging Counter-Alignment. - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbXZlVnBJWXRRMU14LXRGUTVHRDJaVzJJQndzeVVObjRjRlFZUXNLX2NIWmpaMDBqcHJoWEMzZlFaaXhqdk43d3RzT3NudGxyZ0FKdUtFZUxZcEptX1haNHIwRTdPbE1ZNXlqTGlldjRMcHpXb3M5SGloZGZ2LWxMRUZkX2FSa24yTFAyR29sTUs0b0JmUW91NTA2SkhCS0N5cnFTY01wZndyZXc3?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
    ],
    "score": 0,
    "origin": "scraped"
@@ -6759,6 +6843,26 @@
    "origin": "scraped"
   },
   {
+   "id": "1aa6f0ac06f1",
+   "date": "2026-05-20",
+   "title": "Somaliland to join countries recognising Jerusalem as Israel’s capital - Geeska",
+   "source": "Geeska",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcm9zZWlXelU4Q08tZUVWOHVUc3ctc1NsZ3ZYTTZXVGtRcldOWjI0VFQ4ZnhReENpSlNZRG1XeE93cXdVZWQ3VHgxbDB3X3BYMU14OHp4X1B0Zk50OGdKejgyelRIeTIwZVlqRW1iRW42N0RPY3lSN3drWjVxREZvYmJTOEZfcmoyZ3RYZ2YzSi1EWVE?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "489515b28dff",
    "date": "2026-05-19",
    "title": "Somaliland recognises Jerusalem as capital of Israel and will open an embassy - Middle East Eye",
@@ -6957,6 +7061,28 @@
    ],
    "types": [
     "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "db2ee55d7e3e",
+   "date": "2026-05-17",
+   "title": "Israel’s deputy ambassador to Ethiopia praises Somaliland for “Fighting Terrorism” - Geeska",
+   "source": "Geeska",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWWtNeUVPbktZNTQyM2JZelZnaVVhdlJDVWE4SGRBMV9nVkR6cTRFVVFmU1dkZ0NJVWF6VDRpaWxnOWpxRHJKRFZRbnBOeHZoTnpQYjd0bVpCODg4MEhqVWs5RFdVbmhrVTZZaFBfY2ZDVW8tWUxCVVlGT1p2dXFKY2xuU0lKZFNEUjNPdjc4NHpJZU9MZlY2UXZfNDg3RzQ?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [
+    "Ethiopia"
+   ],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "diplomatic"
    ],
    "score": 0,
    "origin": "scraped"
@@ -8135,6 +8261,27 @@
     "other"
    ],
    "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "b842d06afd08",
+   "date": "2026-02-19",
+   "title": "Somalia/Somaliland • Inside the security talks between Hargeisa and Tel Aviv - 19/02/2026 - Africa Intelligence",
+   "source": "Africa Intelligence",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNR2dmMWNzOTVsb1NoOFpSMXZGdHZBU3ZSa0tNM3pLeUhoWlptOVdwS1BZYnUwRloyb2x1SG40ZnFnQ1FwR0czaVRIUDUyMm9NQmdSRXd5Z1kwS001dUtJejJPcHBxUk9lVTNzZnJPQmtvWjNRZmY0VHpFMVhNU1d6NS0tTS1OZUhPSFhBNXlwcVZWSjczU0IydjJLdVBGQzZ5QnlzazZUUjJ2N01aVzNyeVp6UjZpc2xqQXo4eWI2M3p4OHREc0xMNFlyRmdTbUpfVW1yV2gzZHhhdUE?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "diplomatic",
+    "military"
+   ],
+   "score": 1,
    "origin": "scraped"
   },
   {
@@ -9751,6 +9898,26 @@
     "other"
    ],
    "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "95f405f31f43",
+   "date": "2026-01-07",
+   "title": "Israel Opens Diplomatic Chapter With Somaliland in Landmark Visit - Kurdistan24",
+   "source": "Kurdistan24",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbTZUWTJXSzlUcFhXM0tYN3djOGtybGE5aHlGTzQxaHhLOE9TaG1RQnBDaGFnU2tfOVFMME84WDFmVnptQTZwQlBiVmF1RUZLRWpUWGliaGluRE85aUpWcDBBdGpzeEx5ZWhvejdfdmF0YmxHZUVVcm82UGdnMEZ5WFN4dS00R1JSWTlSZUZheEx3V0U3aU94em12djZyaWw3cWdvbTR5R2FoeVhZanc?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "diplomatic"
+   ],
+   "score": 1,
    "origin": "scraped"
   },
   {
