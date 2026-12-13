@@ -1,6 +1,49 @@
 {
- "updated": "2026-12-12T19:40:12+00:00",
+ "updated": "2026-12-13T19:05:44+00:00",
  "events": [
+  {
+   "id": "d157fc947da5",
+   "date": "2026-12-13",
+   "title": "Somali president defends naming Israel, UAE as sovereignty violators, warns others could follow - Anadolu Ajansı",
+   "source": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYW85ZFVXR3p0WTFZYXRXSFJTVkIwdkdHNU9WTFNIcG03SUhkZzBLVFJidEdRdEh3eG9VS052TTBPeEhRR3ExQk4wOHc0VmFGNk9jWE1ZWkNJNk5lTEotd3NkY1BUNkJWS05zZGg5WlNXZjJZcTQ4MGFaTjVwZGVsOXBSTGZKLTcyOU53bG50SjB6U1BhVXdqbGJEd1lNQWwtS1BPVDJ0REl6QXJjRUMtYVpkTVdLWl8yZzVlTjF3RHZ4QmJLaVFVRw?oc=5",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "recognition",
+    "condemnation",
+    "threat"
+   ],
+   "score": -2,
+   "origin": "scraped"
+  },
+  {
+   "id": "847ef5bb7016",
+   "date": "2026-12-13",
+   "title": "Inside Somaliland’s Push for U.S. Recognition Under Trump - National Review",
+   "source": "National Review",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTDl3OFNhbUdfcnFkd3VGekljTlBPUVBKZU9GM3QyYmFPRUkwZGRIZ2Vad0xxczNTR3RXcHk2NkZBT1oxeFpDRzNUSkFsY3BjZFBHZE1uTV9KS3BYU1dsX3FuUjZOR3plWmlHN3dGQldCSGJrWklFdWFCdWppQkIzZ0YyY2lWNUlET19DOG5HZERzcXBQc1RJSTJ3?oc=5",
+   "actors": [
+    "SL"
+   ],
+   "others": [
+    "USA"
+   ],
+   "dyads": [
+    "SL-only"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
   {
    "id": "4f6c1f9c4f0f",
    "date": "2026-12-11",
@@ -3583,6 +3626,26 @@
    "origin": "scraped"
   },
   {
+   "id": "ed96e0925a62",
+   "date": "2026-10-01",
+   "title": "The Red Sea Shift: When Others Begin Telling Somaliland’s Story - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSkR4cVJRdHQ4ZXdsWG02aUNQY2ZuVE5FMG5aZ3pCdmtOWUhXaXlVdW5xdzUwaWhsQ0gtSEtlUXluTjVqaDdKRnpoMWZCZHhfVWlIajFELXhoR3luU0c5MVZjZEdDSkNIYUwwVWd2d1RHemhEYjA3NWM2em5hTldyUmFJT1FYMVFvWHMwTUljRlBrSDVxbllLT1ZB?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "870ccffe4d4a",
    "date": "2026-09-29",
    "title": "Netanyahu’s secret Abu Dhabi meetings reportedly included Saudi Arabia, Qatar, and Morocco - L'Orient Today",
@@ -5206,6 +5269,28 @@
    "origin": "scraped"
   },
   {
+   "id": "90ea6bcbc0f1",
+   "date": "2026-08-04",
+   "title": "#Op_ed: #Somaliland–#Israel Political Cooperation: Analyzing threats, sustainability of strategic partnership After a three-decade-long pursuit of international recognition, Somaliland received sovereign recognition from Israel in December 2025, triggering widespread public celebrations. However, the decision to open Somaliland’s embassy in #Jerusalem has sparked significant political and ideological divisions, writes Mohamed Awil Hashi. He notes that “This political division in Somaliland posed by the embassy in Jerusalem will threaten the sustainability of Israel-Somaliland cooperation.” He argues that religious sensitivities, limited public communication, and inadequate political inclusion remain major challenges to the partnership. To sustain the relationship, the author recommends that the Somaliland government engage key stakeholders and promote greater public understanding rather than pursuing an exclusive approach to foreign policy. Click the link in the comment section - Facebook",
+   "source": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYmtIWlBDTVRmUENPYVAxUEkyZUNrRTQ4MS03WXo2MjVlZDJDUmU0ZEwyU21EdFZHLXp6QmYycDh3LXZxVXVSWWNSeHRXNDdRcloxdUYwQzg4LVVHZzlNWjlpZ1RMdllfWHYwdjNod0JaYWtEeHQ2ZTlBYnN1SERHWlVwdTQ4QXkwQnZucnIwdFVESUNQVWEwM0d4eU1USXhDNUtORVFWVFU2VFZYclRScjZWNnJVRm9mdjNTRlBNOWRSSmN4YVVSbk1oQWxSc19kTVJGV2FHblpGZUhUVHVz?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition",
+    "diplomatic",
+    "threat"
+   ],
+   "score": -2,
+   "origin": "scraped"
+  },
+  {
    "id": "48b503904102",
    "date": "2026-08-03",
    "title": "Whilst the World Debates Somaliland’s Recognition, Its Girls Remain Invisible - African Arguments",
@@ -6628,6 +6713,26 @@
    ],
    "types": [
     "economic"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "45e6ea479eeb",
+   "date": "2026-05-28",
+   "title": "Somaliland president accuses Somalia, Djibouti of interference after Israel dispute - Hiiraan Online",
+   "source": "Hiiraan Online",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZjNSam1XUFBveXozMXBOMm5RWGhXdFdEaUwxRTRsOVpxbjJ0MmZWTkFQUHNrbXYxMlJWakd0cnp0UDhDN05INEVqc0NnV2hYMlJPZkhGNS0wTTZQY2VjdEZEUWpEMk96bVNyVnhxQkFwYTRuZGdNTUFNWjN0TU5Idm1jZzM3UEc1dDU1ZkNpNWN1RkFOSzA4cWdmMXhxbWpCODhMeXZleV9aR0ZCTmpPdkFiWFRWY2RhZW04dGlvY3FrT28tX1o4c0prZkZQQQ?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
    ],
    "score": 0,
    "origin": "scraped"
@@ -8327,6 +8432,26 @@
    ]
   },
   {
+   "id": "6111d3f95eeb",
+   "date": "2026-02-15",
+   "title": "Recognition at a cost: Somaliland and Israel in the Red Sea moment - Geeska",
+   "source": "Geeska",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUWxHX0RSTWxLUHZkRGwzZnZoNzd4RDg4eEF2U1hBN0N2SERDR0RpRHVWSG9LVE90VkNjTnVxVVVNZUE2QzlzVG1jSDBYY3JfSmNTaW9YalRYaVpaWnlSWWpEakd3WU1leEhvdDZJUVIyMFlkTlFYYS1LM1I4X1FTNExXbWZZQQ?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "c2040b917efd",
    "date": "2026-02-12",
    "title": "Red Sea crisis: What do Israel and the UAE want from Somaliland? - Middle East Eye",
@@ -10002,6 +10127,28 @@
    "origin": "scraped"
   },
   {
+   "id": "cae94d79b8e7",
+   "date": "2026-01-06",
+   "title": "#Israeli FM Sa'ar arrives in #Somaliland on first official visit Israeli Foreign Minister Gideon Sa’ar arrived this morning in #Hargeisa, the capital of Somaliland, on the first official visit since Israel recognized Somaliland’s sovereignty, a Somaliland diplomatic source told i24NEWS. During his visit, Sa’ar is expected to meet with Somaliland President Abdirahman Mohamed Abdullahi. The two are scheduled to hold a joint press conference at the presidential palace later today, the source added. The diplomatic source said the visit aims to advance meaningful political and strategic cooperation between Israel and Somaliland. The Israeli Foreign Ministry has not issued any comment on the trip. This visit marks the first high-level Israeli delegation to Somaliland since the recognition of its independence and signals an effort to strengthen bilateral relations. Details of the discussions and any agreements remain unconfirmed. https://www.i24news.tv/en/news/israel/diplomacy/artc-israe - Facebook",
+   "source": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSUxTT0ZsVU9Wb2hjc0F4Q25uQldYZTZQR3NXSFdKejJhOG1GallENDA2TXMtQXBzbEpLSUJuZElCaEdDTS1IS05XV3lOZ3FEblVFSHdhRmgxNWxzYUpzVkdmcjlyX3JiTmpSajlXZ0M0UldOc1ZzNW9PQi1aQURXVVoxYk9IUG1xQ21FaVI4cVBCNzA0R2xld1FsUVRnZWEwN0NwQ3dXa2ZtTFNjcmdqYkpneDc3aXk2YlNqUHA1MTUyRm95YVdpdmUtVENuaFJBNl9HZllwNTRmWmZrZl9n?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition",
+    "diplomatic",
+    "economic"
+   ],
+   "score": 3,
+   "origin": "scraped"
+  },
+  {
    "id": "3fd67a37a0dd",
    "date": "2026-01-05",
    "title": "No, the UAE didn't 'just recognize' Somaliland. What the passport story actually shows - المنصة | ما رواه الناس",
@@ -10977,6 +11124,30 @@
    "origin": "scraped"
   },
   {
+   "id": "a47874d8933a",
+   "date": "2025-12-27",
+   "title": "Somalia and African Union condemn Israel's recognition of Somaliland - Le Monde.fr",
+   "source": "Le Monde.fr",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTnlXbjh3N0R5bmZKS0duSGJDbFg4Tjc5WkRDX21qcmFCVURndFZLOEg5alJkMGkxTnNfZTBnNHZXZHNVT0hZQ3FDVl9wV1JiTXN3WUdzUGxuaW9nNXpETDFmTEZNYUJUaFNOWGJhLU4zLXBNS3JDcjAyZXlIdzZXNTRqRjdMVXhaOHc2dklCRHZsUHpRdlBScWpfaTh6RnNMUjZ6dXhwOWpyWGdWZXFRUDl3QVJWd0laQWhNQ1BzazR3NWtKd2w1ZXFUakNpZjVnREMzenlFNm5ZZw?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [
+    "AU/IGAD"
+   ],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition",
+    "condemnation",
+    "external-pressure"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "seed-2025-12-26",
    "date": "2025-12-26",
    "title": "Israel recognises Somaliland; joint declaration signed; Somaliland states intent to join Abraham Accords",
@@ -11079,6 +11250,26 @@
     "recognition"
    ],
    "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "b502b5a1362b",
+   "date": "2025-12-26",
+   "title": "Israel Becomes the First Nation to Recognize Somaliland - The New York Times",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUExTM0IwMjFyUm45V1RwbFVBUzY4QmptWlpscVRzM1NjaEFrdGdzSkhqdUxDOW9jNWNxWEVfajFacmU3Sld5XzltMV9rRVgzdGhsc1ZkV3R4WnM5ZXFjTzRoNWJXbEU5ZmpxajZhcExSaE9IWmNpMDVYMjBkVHJ0Vm5PR2s1T3BFejgzaw?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 2,
    "origin": "scraped"
   },
   {
