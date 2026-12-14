@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-13T19:05:44+00:00",
+ "updated": "2026-12-14T20:53:51+00:00",
  "events": [
+  {
+   "id": "b7bb3eaf1af1",
+   "date": "2026-12-14",
+   "title": "Somali president defends naming Israel and UAE over alleged violations of sovereignty - Hiiraan Online",
+   "source": "Hiiraan Online",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSFFsd2FPdEgtbTZ0eEo2TjRidHJEbFZNckwtcGV5ZGJ1aklheEpvbW9MeGQ5UGcxaFFXcnJ6cjJYb2pFX2lUcWhINXN6Qk1OOW1kSDNTZkpxUGJHTHBXeVg1bmFia0hhbGxWcnYtemJpQnFvMXRXLTh3UnNuOVRCWlF2QzVHd2lpcnZ6ZVUtLXVkeEtrVXhpc3N0NWdXcGg0bXZQdTVBVGRRTmFkdjB4WnY1RGpDMVlmTVVuc3BkT1hKdzJxRzQyVWRtVFd5MlRTMmc?oc=5",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "recognition",
+    "condemnation"
+   ],
+   "score": -2,
+   "origin": "scraped"
+  },
+  {
+   "id": "2df91c2f1a15",
+   "date": "2026-12-14",
+   "title": "Somali president defends naming Israel, UAE as sovereignty violators | Africa News - Yeni Safak English",
+   "source": "Yeni Safak English",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQTk4c25jQXpIeHZIdkE0YVBWRHdsV05Cak5kczRkcU01SGh6b0thZDlVdHVtcDFMaWdOTmZMb2sxcUhFR1E4anMyMWMtMU91dl9DU0xoTEEwWWRFSS0wbThVR3c2UlUxWDk2NkRKV05iVm1UNnZIblVPZ1V1UVhZWTB4Y25uZXd6SmRnc1R6V1VNNXdwcEExQTFPbnYxV1hMY1M2T3NXTkpzUQ?oc=5",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "recognition",
+    "condemnation"
+   ],
+   "score": -2,
+   "origin": "scraped"
+  },
   {
    "id": "d157fc947da5",
    "date": "2026-12-13",
@@ -42,6 +84,27 @@
     "recognition"
    ],
    "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "a4b2947a73bd",
+   "date": "2026-12-13",
+   "title": "Somali president accuses Israel, UAE of violating sovereignty - Anadolu Ajansı",
+   "source": "Anadolu Ajansı",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWXg1aUZDRUFSTkx3TlRxQTB1TVkxOEx6Z0Y0aVBIcXhIMFB6b2VVV3g3SGttd3owWWlYenlWMlpzZnpDdy1CMU1Jd04yU041Qkk3MEU5d1hpWU5aNjVqalBuYXViOTRlS0EteXVKVDl3aFBzLUJnRzZoZTNhU2cyNjctVHIzb0tFaGpPdDJRTjJ3QlJtaGMtLU9nUjZLY1JUS0h5ZWhZTnR4MFNuTWpSQWJGb21neTZUTEdERlZ3VWQ0Z2FlZUU4bEFlaFFHQQ?oc=5",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "recognition",
+    "condemnation"
+   ],
+   "score": -2,
    "origin": "scraped"
   },
   {
@@ -2673,6 +2736,26 @@
    "origin": "scraped"
   },
   {
+   "id": "fa0fe21d8342",
+   "date": "2026-11-01",
+   "title": "Israel’s first ambassador presents credentials in Somaliland as ties deepen - Geeska",
+   "source": "Geeska",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcV9sQTlrVkVEQVpRR095QnI0MVdpSGEwLUIwNDk0OVh5YXEtZ1hSUzYtM1NPZEVZLTdISUpBak5YTDNNNjhnQ0hGUkw5d2FUVVpoZWVuY2M3bjBvWlN4eGJna2NZeU52OWt4aXRvY0JFNXU0NEViZnU0WW5wWVhVQ1FHa3Q1YWQ0ZmExSUt5UkQxeVRZd2ZTQzVR?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "diplomatic"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "23564b2978f6",
    "date": "2026-10-31",
    "title": "Israel Comes to Hargeisa as Somaliland Opponents Close Ranks - The Times of Israel",
@@ -3313,6 +3396,26 @@
    "title": "Hargeisa Wants Israel to Shield It From Turkish Drones and Warplanes - Somali News today Live - FTL Somalia",
    "source": "FTL Somalia",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPczMyUUV0emFRVlAyczdzYWt0Mm1fSF8zOTRKZG9yMmxXT2IyWWMzRWlQSmt3b0FrYzBpbDBpZjlFNmJXdUttTmJIdmtBY05rcEx1eGxKT1dqeVVFT25kRmVLMjJPYVliNFdqTjB0U29lSm1lZUxHcTRJc0d1R1hyYUtoYlhnS25MN0k1VHJaS1lVSGFrRXU2VTJZTkI?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "military"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "f628be962262",
+   "date": "2026-10-05",
+   "title": "Hargeisa Wants Israel to Shield It From Turkish Drones and Warplanes - FTL Somalia",
+   "source": "FTL Somalia",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS3ByLWlHQW5ETzdsaVFuMFFRWUhhUUJqTmZvWWgwSzZma2ZfVExXYTZSa1FUSmZJYzM1V2thV3ZSd0JZb1lxeEIwSDRQLWlGaFNVS2s1Y1VlaGZWME9kRHppaUxISHVKMzBPa1ZlN1lTUVUwTlFlUlBEUVZQSFhHbTdGZDBWOTF1SE9OcV8tLUVNbHhIbmVv?oc=5",
    "actors": [
     "SL",
     "IL"
@@ -4005,6 +4108,27 @@
     "recognition"
    ],
    "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "a65ee136732c",
+   "date": "2026-09-21",
+   "title": "Bab al-Mandeb Choke Point: Why Washington must recognize Somaliland, anchor at Berbera - Addis Standard",
+   "source": "Addis Standard",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYkktN0ppSmk2ZTJQSm92aUEySXc5N2pOemNJUUtYUXJNSjY5R0FRTF9QRThuSTBjQTJSc0RqTjVHMEtpX2MwNUdfdS1tUTJrdnRvRFd2cXI3azRneFhKNDBqLUhnSGd3UHRMbVZCNm5iX05PcV8xTktlbTdIRVR0WEZ2anpqOHlZTjQ3dFFXeS13MHRua211QmpiVGVXRWFkVHZoMktYQ1B6T0lDQ2FVZw?oc=5",
+   "actors": [
+    "SL"
+   ],
+   "others": [
+    "USA"
+   ],
+   "dyads": [
+    "SL-only"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 2,
    "origin": "scraped"
   },
   {
@@ -5063,6 +5187,26 @@
    "origin": "scraped"
   },
   {
+   "id": "ab3eaad5b7f6",
+   "date": "2026-08-13",
+   "title": "Recognition at what price? Somaliland’s soft power after Israel’s recognition - Geeska",
+   "source": "Geeska",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNElvRjhUcWQwQU9aT2hFNzBrUWdqNnB3Y1JFX3RQb3NOLU1sSnRZM29IdW9iYy0xVVphbWRaZDBtNHZ0UUdZUzBRYndkZHE0M1NoQkptaHpLdVFjcGcyNlFLN05GUndGTF9SaHp2TjR2WVJkbUdtblZ2QlZrRC1WWnFzbzNjU2ZGQTJJczlXYUhvOHRxRjFLYXdCN3JSQQ?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "303b168d52d3",
    "date": "2026-08-12",
    "title": "Israel Somaliland Recognition: Two Conflict Zones Collide in the MENA - Geopolitical Monitor",
@@ -5507,6 +5651,26 @@
    "title": "Why Rahm Emanuel has got Netanyahu’s Somaliland strategy all wrong - JNS",
    "source": "JNS",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVmdtRWUxWklUaXJYN0l6alFSaXl2SU9YTnp3MnFFZkQ0U2Yzcl9teDJDT0RHWFAyOHdPSjRTMlFQNldGM3NHeGNFbE1ad3NKdXVPVTBBeU5UaFZGTVNPTllBQUJuSEFQWDJoZnZyMGJCYjRFa0hubnRmR3FoZWctTkdlSllUV2pyUXBFOW5jbVBKdlJUZHRMR2NldzUxYU5QOEp1cGVlSk9vTTVWclpaZDQ3SzZRZFE?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "bf9ab83ff8f0",
+   "date": "2026-07-15",
+   "title": "“Israel Loses Europe and America, Gains Somaliland” | Palestine This Week - Middle East Monitor",
+   "source": "Middle East Monitor",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNmJaOGFKMl9vbjh3aTlScU5ha2JNcHZNcFY0S0pYR2lIRTE2SUdCdWRrSUhjbm1XM2NXcHRoWTZyejA5ZXhfS25KZ2MxZXVXVDhlOEt4QmJSWkRQRm1Fb3lNTFZzdFRodkZJSk51R1ZPbTlhWERlRTFSTHRYUzNtanA2Zm1BYXFNR0RXRTJlOG16WWhLRUNJSFNtQmtaekhMM2xVOGtXQ0E1bnpYM2NzSS1R0gG3AUFVX3lxTE9NSHdRMTJlOWE2X0xTd0h5M21NSkQwQVB1cU9NdmZEMktSN1hUMHJwLVVYcnQ0TUNBWTFZZlZ3QlVhaFJ5RnJOTElPdXhicHZLSE1ybVVfNV95SEplTG1VMWMzYjJISjU0RjJtRXhOay1VWkNIQTZiSGQ4RnpRVUNGSm1lcm5hN1VwbEtWMDNMVk55VlJiRDFsUDFKaGEwRDhVZ0MzQUhScEl5VzNOVlV1VmtSZW9lcw?oc=5",
    "actors": [
     "SL",
     "IL"
@@ -8564,6 +8728,26 @@
    "origin": "scraped"
   },
   {
+   "id": "ecb4bc3ea617",
+   "date": "2026-02-07",
+   "title": "Somaliland leader says Israeli firm could be granted port access - Middle East Eye",
+   "source": "Middle East Eye",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNamstcjJQNGl6NWVGenQzZFNVemZIMFBvcHVEalhBS3JJTHFJbWpiSlZiczdCQUdwRDZnMHRCRkRxUnpHNTI2dURtanZuRy1DbS1tcjVUVU1vRDV4c3NiSjRvd1M2UjRob3ZPRFBVYnRjUG0tdE1TVDlEZWxQM29pSnl6VlhFYlhEdG5vRFUzR0hzVmUzQXNCMlBiSDJoQTA0?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "economic"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "0b393805fdf3",
    "date": "2026-02-06",
    "title": "A new Red Sea axis: Israel, India, UAE, Ethiopia converge in Somaliland - thecradle.co",
@@ -10046,6 +10230,30 @@
    "origin": "scraped"
   },
   {
+   "id": "635a18cff110",
+   "date": "2026-01-07",
+   "title": "Somaliland's emerging alliances: Deepening ties with Israel and the UAE - Middle East Online",
+   "source": "Middle East Online",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeDRoS0xfSWJqbGtWalhlY1hrNDd4VHRtbG5tTWhCTlVHX084ZE1lTjJkRmR2Ym5oX2tkU3d6ampXX05ZNWtPRjNGdXJCejhJQjNkOHBOeUNCNXZFUDNpZmM4YXhyVHJfYVMxeC1YT09XdFloOWZEYWUxYTQwQmJFbVZsWUYwTTZyQmdXZ3VhdW0wTXJhbWdKcXM1R3VMcUU?oc=5",
+   "actors": [
+    "SL",
+    "UAE",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE",
+    "SL-IL",
+    "UAE-IL",
+    "TRI"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "seed-2026-01-06",
    "date": "2026-01-06",
    "title": "Israeli FM Gideon Sa'ar visits Hargeisa, meets President Abdullahi",
@@ -10146,6 +10354,26 @@
     "economic"
    ],
    "score": 3,
+   "origin": "scraped"
+  },
+  {
+   "id": "0c0b223800c6",
+   "date": "2026-01-06",
+   "title": "How Israel's Somaliland gambit will reshape Red Sea geopolitics - The New Arab",
+   "source": "The New Arab",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYlhFSkxrTzZURkxwT25kSnVrZGFsTFJfUGpzZ1JRVDU5d3hsX3VwQXpndkRrajU5RXRtajRyUXp0dkctMENHdUNTWGNaQ0dOVEFSSkx2MUNROVpHSHhfWmtSd3VBOWlfSGJlRkFYM2JhZnBxYTB0SlNKQVBiU0NEeXhHWDhIb0xPMVdUd3lFZWVZYXRZSE5DQVlqRdIBoAFBVV95cUxQdm9iV1EweFh3ekYtTTZtcVE0ekxuX1laTHMzWjRuMG9UOFF5bWQ1OHlpOW91cVlBdXNDS0ZTeE16bU9tZ0tuYUhWeFJjRVJmZWZIMUppSjV3NjAwVDJubHhxUk5WMFBoNnV3V01FVWZWVW1rYnhxNndmdTNGVXdYR0toZ3RQTy1sc2s2VnhnRjhUOExYZmdUZkU3VzZjYVpR?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
    "origin": "scraped"
   },
   {
