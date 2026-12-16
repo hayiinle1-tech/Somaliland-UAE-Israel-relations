@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-16T00:23:06+00:00",
+ "updated": "2026-12-16T15:24:44+00:00",
  "events": [
+  {
+   "id": "0e57fd20814e",
+   "date": "2026-12-16",
+   "title": "Is Berbera Really All Israel Wants from Somaliland? - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQenJlZ1VLRi1VVjU2elpHMmtwYlJxQ0U4VWx4MkRFMWZLMmJwYUhJSmQ0R2xyMk84c2s1a1RUS295eG1NWHJfdEhrQlhxaldkMkNtZklmd0ZReko0bU5NVWtxUkhfU2N0NUVvYXlLOWdKYnl6M0hMQndjWVF4TUNGaTRWdU1aYTViVWpv?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "6c31e919285c",
+   "date": "2026-12-16",
+   "title": "Daily_Brief: #Somaliland designates December 26 as public holiday to mark #Israeli recognition - Addis Standard",
+   "source": "Addis Standard",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aSFpZZG9SVlIxcG5YZ1pfS01ycURseE4zdjY1MzZrMm1GcERobXZMb0pYcF9UUFhCUW5wblM1ZjloU0lyWXdJU240aFJUVHhzS1E?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 2,
+   "origin": "scraped"
+  },
   {
    "id": "b7bb3eaf1af1",
    "date": "2026-12-14",
@@ -1049,6 +1089,26 @@
    "origin": "scraped"
   },
   {
+   "id": "be18d1e687a8",
+   "date": "2026-12-01",
+   "title": "Somaliland’s Army Makeover - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xdnY5THgzWlJ6SzF6b3dLY21rRkhMRnpHa0NWcHpHOUNVWEh5S0pJNjdCXzdBcVNZXzBlX2hOa1dxYnVlM3E3cTNxWnI4eGRrOUNRb2E1RFp2QmNiSjZib2N1WHpjajV0eWc?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "d956feb47356",
    "date": "2026-11-30",
    "title": "UK: Somaliland parliamentary group dissolves after ties to Israel and far-right revealed - Middle East Eye",
@@ -1326,6 +1386,28 @@
    "others": [],
    "dyads": [
     "SL-UAE"
+   ],
+   "types": [
+    "economic"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "3abcf78f8f6e",
+   "date": "2026-11-22",
+   "title": "Don’t put Somaliland’s Saudi livestock trade at risk - Israel & Jewish News - JNS",
+   "source": "JNS",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdU1NS05iRDlQQ05vU1FEVUlQaDZpZThsUkVaQ3M0VkJCZ3FobllrM0lGal9zOVVuS2l0aGJkeWZDS2ZkQ2tBT3RZWVNWM3p1emp3dXZ2cW9VbXR0NjA3aDR1dGxMdmtkSktCRWdacWdRT2tWblpBSF9WSGpabk9GOUNIV1JENnJuQWtqRDVYdk5kVFo5?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [
+    "Saudi"
+   ],
+   "dyads": [
+    "SL-IL"
    ],
    "types": [
     "economic"
@@ -3382,6 +3464,26 @@
    "others": [],
    "dyads": [
     "SL-UAE"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "d7f713027adf",
+   "date": "2026-10-07",
+   "title": "Berbera: Turning Red Sea Rivalry into Somaliland’s Strategic Power - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNWVOdU1JczN2elV1Y2NyNEFIT0hBeWthZGVrU2JqeXVZbEh3bXJoTkNKbEZSdmlIOGdDNjJTQzd4eXNuSi01ZWExbGd0TUpZV1BsSDdDUGxiOUVSeWw3ZktyQVh1OVg5X29pRHhYZ1JaUTFBdFNBTlJxbUhOa01zNUNpaUJXb2NyaUxGOGZ6WjNsSWQ5Z2dJZGdINk9xUQ?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
    ],
    "types": [
     "other"
@@ -6546,6 +6648,26 @@
    "origin": "scraped"
   },
   {
+   "id": "52ab7ea99b83",
+   "date": "2026-06-18",
+   "title": "Somalia warns Israel against meddling in Somaliland - Al Jazeera",
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTkh6TUQxRE9fM2VGbjZ3cExXVm45NnI1b0d1d0I4cTY2aWRZUDhwWEZFVDkyN29xbGEyZDhPQVVsMHNlejNHcXhEc2ZOWklIVXVDb0ZoNWhKa3A1ODQ5Rl9nc0FmMXk5REJ0TEZvVHdMVDEzdFQyRGE2T0V0dEtTTTlFMFUxNXlIRGRLSHFrQ0EzS3lVSWkxQW1iaGtRcHRQbTM3MNIBqgFBVV95cUxQdnFvemZZazdWYTRicVB5bVlQdnpZZDZFUVNFQklabWJhbDFVLWxWTWN6VEhyc3VpUThqd2VOU3U0WnlMcmpMVjFBVmFVTzc0b0lCS3JXTnItRDdkQnZ3T1BQRFMtYkdiZ3IzbXdrX2JfR2oxUk1DTy1ZaUd0a1JXMjBVc2xkLTNZbkY4SFhwa3licnVWYVNzYUJiNDNzblRHbzUxSzB2dlFFUQ?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "threat"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "a73377ec7102",
    "date": "2026-06-17",
    "title": "Somaliland receiving Israeli military training but not in talks for base, minister says - Reuters",
@@ -6607,6 +6729,87 @@
    "origin": "scraped"
   },
   {
+   "id": "126f1f83e7c7",
+   "date": "2026-06-17",
+   "title": "Israel says secretly cooperating with Somaliland for years - Arab News",
+   "source": "Arab News",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORjJNMjdxbEE3eDBzay1iTkxoNUZENVlwYW5lNTBkU3FRWmw4VmsxVHBhaUlXUVl5bHVQT0lwX3ZZQXFyRkRRUmd5LV9fMzEtWjF2U2R5Yk82Nlhkc0ZnTFczV3BlZjAwWXEyRkFmTklMOWwzY0tTejBpbVQxdFpXWG1MQ2VwY29XVktOMmFlLU1kYjFyRkxubnZpeFJ6c3VzeHFuOVRR?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 2,
+   "origin": "scraped"
+  },
+  {
+   "id": "f90c79c8c3af",
+   "date": "2026-06-17",
+   "title": "Somaliland President Abdullahi visits Israel for first time since recognition - The Jerusalem Post",
+   "source": "The Jerusalem Post",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41ZDZNT2NqeVhTYmNDMWRPdUFwb09ONjJyM3ZBdHAzZlZwWjBselVZeEg3aElpRTVMOTB5ZF96UlI3NDV3Z3ZneXlFMEw4ZVV0T1JWd005T1BKaHpJ?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition",
+    "diplomatic"
+   ],
+   "score": 1,
+   "origin": "scraped"
+  },
+  {
+   "id": "d710176c39c5",
+   "date": "2026-06-17",
+   "title": "Israel to assist Somaliland in developing its water sector - The Jerusalem Post",
+   "source": "The Jerusalem Post",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTnhqemVUT0YxZFFjT1F5MVJTQmZQSmZaYXd1RjRPZE1tZnAwWTgyQ184VW9Ub3kxdmdjWW1iSzRpVWdXR2h2UjEwSkJEZUxTMWRlTXZ4UWg4R1d0U3lIWHR5bjZ3LW9kU2NMaDFjZmNTQThtUTRQeTIxajM5TXlLSnozbWowU3dVYjZYUVVyZw?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "d936575e40cb",
+   "date": "2026-06-17",
+   "title": "Somaliland president meets children undergoing heart treatment in Israel - JNS",
+   "source": "JNS",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeXdteHVJR2d3Y25XYm9rUDdmTTZuS00zOTBYaWF4NDAyVHBGa21mVWl2VDlJUWljNUhqSmhJVjE5U1BrSWZvSEZST1ZITjlHajlVOVUtU3BkVVZ4NlIwLUtFdHFEMEk4SGRoNlhJb0pwZjV6TnpxUExFRmxwVm50eDdjeEZyRENGWUN3c21FdDBMSDB4RlV2UzlfdFhfb1I0dlUyVnFhSHNGM2pJM1Q4Q0lJQ2VEMlFM?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 1,
+   "origin": "scraped"
+  },
+  {
    "id": "9137ee0dadb1",
    "date": "2026-06-16",
    "title": "Somaliland opens Jerusalem embassy after Israel's recognition of its independence - BBC",
@@ -6646,6 +6849,46 @@
     "IL",
     "SL"
    ]
+  },
+  {
+   "id": "265aa0cf1519",
+   "date": "2026-06-15",
+   "title": "Visiting Somaliland president opens embassy in Jerusalem - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPU2tFOEZPOXl5eS13bDFuZHlnd21QZHllajRweWRBWTZHUEo0RERNOTN4eWpKaE02emdVYldqN1V3ZkdLOGt3d1dVUndKOTBmaTVmM2s2bEtOcDRjWk5IVVdrSVV1Y1JMU2ZPdVVxQUpWNFh1LWNBdHV5UzFfejR4SlBIR1JZYmdGeVl0WnJXX03SAZYBQVVfeXFMUDNnSEYwQkdMRVdNS3FxMWlSOTB1MG9OZ3lleDBrZXBtNmhORl9ZS3h5SkczVGthQy1RSFNBWGVybmJGVXVxNjUwV01DdEJuZzFydjFKRXJ2YkgxN3R2akJYMEZpUDhGMnBPVWl0UTFuVE50bG1YZVI2aGN0VmdHXzJ3U3lSaGF0OWNmLWxfUFNXSGh4a1dn?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "diplomatic"
+   ],
+   "score": 3,
+   "origin": "scraped"
+  },
+  {
+   "id": "e7a536413032",
+   "date": "2026-06-15",
+   "title": "Sa'ar confirms secret meeting with President of Somaliland prior to formal establishment of relations - i24NEWS",
+   "source": "i24NEWS",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPb2ZOeEQwVVNvQjF2LVNscWZ2cmtJRGJRckxIWFhwY0k4NW9sbUxodU40UHM0SG5CdThVYTMtLW5GNnh5ZEJmTVNXQWRrN2pBa1E4UndVUDZFQXBQR2JLVjNrdW9admxiLXAybUhvUzlWMWV3LWw5dFFET0cwTGZvX2RIYnZ6OFRXRFF1eUlqZmtjWlctbWU2TTlHdWd4TmxhaXRrNjF4RWdQbUNQSlVYUUsxVlVPb2FpaTRBWmpIY3h4UmdXcU1iaXlSMEZnUzVaVTJGQko0a0k0SXJPWVdrdGlKZnRhUDM0cnc?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 1,
+   "origin": "scraped"
   },
   {
    "id": "98de8753dcf3",
@@ -6726,6 +6969,86 @@
     "diplomatic"
    ],
    "score": 3,
+   "origin": "scraped"
+  },
+  {
+   "id": "d7a3386ab772",
+   "date": "2026-06-14",
+   "title": "Somaliland President Arrives In Israel For Historic First State Visit - i24NEWS",
+   "source": "i24NEWS",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaFhDNFFkVkRjckJDOGpIV0hJS2JJcE1MR3NHMFhhWTZxZGJxeWdmLXl5MXRmdW5kV2xPdkJHWHJNN1Y4VTBiZ0hHdVBPYWZiTWdkbVpDcmdLX3VwVkR1dGpiY1NDTjRoejhHTWk3cHA4UjhCMnl0dWV0NTh6RkxKTFBrZEt1Sm5tZEVUcUZsYU9ROHp1NjQyUmJ5TVV0VDEwWWJMTEc4QWJ5YkpJX1VBZXJPcGlsSjRYbDVmaFdoSQ?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "diplomatic"
+   ],
+   "score": 1,
+   "origin": "scraped"
+  },
+  {
+   "id": "576d2a78a102",
+   "date": "2026-06-14",
+   "title": "Somaliland does not take Israel's recognition and hospitality lightly, says country's president in Jerusalem - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWHpuNUliMXljNHNERmkxWG9uMl9GUTdGYmV4R2lzVzN5TUJ0LUJwcjljS1h6ZnRURmpFeGJwLWlSUElJUEdFWUE0TXkwZWFta2E4dVVlbmNuQld1alFVTVZfRmJuTVVOaFVLVlZvMGxoSHNnRGp3akJYRTk4MnpRRk1YaWlGM1kyUlM3ZzhjcmFNVmk3b3MwQ0Zyb1NGdlZmdldvelZaNlJnS1Z6emdLQTZnd0RWa0hsc2dzV0RFTFZjOHFWRElnOHVpQlhtNEI4WDFmWVhUeW4tTkJiSFJYek45TUMwZw?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "88deb52396a5",
+   "date": "2026-06-14",
+   "title": "Somaliland President Makes First-Ever State Visit to Israel Amid Plans for Jerusalem Embassy - The Media Line",
+   "source": "The Media Line",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWEtSTHpJQnZjOTJqZ01weWZsWF9venBSNThrUHRoUFdGQnpaZHpYUm52SEJTUFFtRlloeWIwTjJhbmFVLWtwT2hKX0hmeXY3bDI3VU8yMFRlOE5faTlnVmxJbkFWWjZnRmdreWRtUzVhbFNxdGxyVzNtMEpDMnlNVHE1d2lhODNINTUzOVdRUUF2a3hFX1FSZWJpcFM3dUNfQzJCQXlhd2hfQk11OFFDNTNrdHpjeXlBX0tnbGZ2S2NPSERrYlRz?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "diplomatic"
+   ],
+   "score": 1,
+   "origin": "scraped"
+  },
+  {
+   "id": "c57b57197916",
+   "date": "2026-06-14",
+   "title": "President Herzog Hosts the President of Somaliland on His First State Visit to Israel - בית הנשיא",
+   "source": "בית הנשיא",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaXpIV1hKckJwQWQwNjNJRVgzT20xQTNZeGtGRVdmdF9mVjFCc2d4UHBFMTF6aEw2RE15ak0wb0hibnBXYy1jeFNmQnVnYXl6WUpoTDRKUE8wUE1oVm9nQ2FsUzB0SUNPdlpkdUEzQUYyWFZRbnBQbDlXc0wxNTRTQllPNmFPX2VFZzVJNEExelRMZUlZTDdqWVZQSE9LTXZiMmVBRWpaazY1QjBkVVUwNE4yVHpTY0dTUFE?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "diplomatic"
+   ],
+   "score": 1,
    "origin": "scraped"
   },
   {
@@ -7199,6 +7522,28 @@
    "origin": "scraped"
   },
   {
+   "id": "640a578b4711",
+   "date": "2026-05-21",
+   "title": "Ambassador’s arrival in Israel shocks the Egypt-Eritrea axis against Somaliland - JNS",
+   "source": "JNS",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObkI4al9BUEJTSFRBOGlaeTU3bU1MSmY4U1pwWFBubDFJMjVWdDZ1Y19iZW9TZ2VjZDg2YjZCdkxxbEgzMC1NU2JicU0yVHl2b1BCQ2VxNngxYUtYMzlOOWlrdlVnbUZqOWpMV2NkejQwcTY0OURlUGR4em1FazBkdWdDc2hkeTZ6VFpVNThtcXNVcjBEaTJkRUwwVkVIUjdyek8ybExPbHU4ZU5HanlMWXFuWnZYUXNxc3ZRT3hSdWRiQ2lwTk9XRQ?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [
+    "Egypt"
+   ],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "diplomatic"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "0c02b46b529c",
    "date": "2026-05-20",
    "title": "Somaliland’s hopes and fears after recognition by Israel - Afrique XXI",
@@ -7401,6 +7746,26 @@
    "origin": "scraped"
   },
   {
+   "id": "295e5df05d81",
+   "date": "2026-05-19",
+   "title": "Israel, Somaliland, and the Politics of Strategic Recognition - orfonline.org",
+   "source": "orfonline.org",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVEMtNVl5SGRZVUlrdDU4djE2SV8zRlliLTJJWnUzSzB1VThkZjZ4THVJLXBjVTF4bnlJalZaVVV0bFRPcklTaWxaZDc4bllSZktucmpjVFMyYk1VZURoRWhJb1hCTW9jRDI0RTVKQ0NKNWc0YnNLVWduYkZtZGVZZnl1MUJsVEdfZUZwaXRoTmV4bzlNM20ydkllY3hnQ0E?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "6782471a9623",
    "date": "2026-05-18",
    "title": "Somaliland marks independence after Israel recognition as president plans visit - Ynetnews",
@@ -7457,6 +7822,26 @@
    ],
    "types": [
     "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "84a2480a9370",
+   "date": "2026-05-18",
+   "title": "Herzog Greets First Ambassador of Somaliland to Israel, Mohammed Hagi - The Media Line",
+   "source": "The Media Line",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMDFZLWVjYnFqb292dUdoZFJ1NmlNeFJXTjFBSHpOMjZNU1pMMTdYM0pzdkF3LVRPLXNwaEE0TVZWWXRDXy1NeXdqN2p5YkZfQzRKbG1zNnZERzVtN2l6elh5R2pXNHFPRDh4czh0b0FJRHIzWFR5U2xFc19NSnhHNjlpNG5ERWI4VGk4X3gtV1huX0Fpb1RNYVF2dHFreGl3VDZvYzZ4UQ?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "diplomatic"
    ],
    "score": 0,
    "origin": "scraped"
@@ -7685,6 +8070,28 @@
     "other"
    ],
    "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "2b0c7af6c40c",
+   "date": "2026-04-28",
+   "title": "The Houthi Threat to Israel and Somaliland—Characteristics and Policy Recommendations - www.inss.org.il",
+   "source": "www.inss.org.il",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwN0JnRktjUW15eUowRUtkVWxqTm41OWh2VmlRa3B1cl84YkYtWW10bjc1SVptcDY0RUFUemZ2d09qNHdZTEN2REhpMTZocHNfNTJMTjlHNzI4VXl3VHI3VE1iV3VoSnJ5NENEb2Fn?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [
+    "Houthis"
+   ],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "threat"
+   ],
+   "score": -4,
    "origin": "scraped"
   },
   {
@@ -8065,6 +8472,27 @@
    "origin": "scraped"
   },
   {
+   "id": "1fbeee42930c",
+   "date": "2026-03-12",
+   "title": "Somalia warns against any Israeli base plans on Somaliland - Al Jazeera",
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEFWXzhMWGtwcmJyMzdieXNGMS1YS005ZmFzOWEzeFlUR0FEOFRjZ1NTeWhDLTY5ZnNEN3JtT0E1VGRNWmxoT196QXNzWjVqbkQxS2hJM2RfV1hPVkd5TzRTRHFuSXZld2Z2ZGZpS0NiVGFTZTBYazBubk5kTjV5Z3FKbGQxeGItOUF6cnFqYmdPS3NNbEJLbFl1b1hmRVdr0gGmAUFVX3lxTFBHaTVOUXlJLWJ6R25UXzg4N1J6Wk9HSmxzUEdwR0lxRmZscGpPY0xxZXVNcEZnXy1Ma21qY0JWTldyMEJZLUJWMi1iT1ZMMjBpSW92WWZBTlNpZnowWGgzU3NHZEFsWFdFam9jbjBoNG4yNlVVR0VjdTg4LXBzbXJQNENSaTd0NmpURzJYSW5PMGthUFhqTEtwWlZtU1A5N0NkT2s3U2c?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "military",
+    "threat"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "bfccafb26b4c",
    "date": "2026-03-11",
    "title": "Israel to build base in Somaliland to target Houthis, says report - Middle East Eye",
@@ -8233,6 +8661,26 @@
    "origin": "scraped"
   },
   {
+   "id": "8ef812a04be4",
+   "date": "2026-03-04",
+   "title": "Somaliland’s Israel deal could put Berbera port at risk - Macau Business",
+   "source": "Macau Business",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUV9XU2RBYlY0MjgzNWFzNVVkQUFlR1FPOWhMMFdGT0FraDAtNWxuZTBoMVgzbWRuLUw2MzBtNVVxYXNxcHkzUmhsdEtrYkRGUVJjenZERzVHZklhdkU1NWV1LVVfNXY2N29RaUVsTklRYTU4QWd1QmpyVkxCemhGc3BPbWU5VktG?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "economic"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "b25d812680e0",
    "date": "2026-03-03",
    "title": "Somaliland's Israel deal could put Berbera port at risk - Hürriyet Daily News",
@@ -8375,6 +8823,66 @@
    "origin": "scraped"
   },
   {
+   "id": "6ebd7ba6b6a6",
+   "date": "2026-03-02",
+   "title": "Somaliland’s Israel deal could put Berbera port at risk - Digital Journal",
+   "source": "Digital Journal",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTjgtVlFUbGpVY3VWSVNjMVZpSGJGLW1abFNrNXNua1VUUnQxM2xYTGs5R1M2bkl6QXNBQnVwU0FZeXRBM0RsT2FzcUJIa1Bkb0hJSE12T1VPTXdDRXZINWpRYzVhd1BDY0ZUbDE3S194NktTektIdTZYWEtlR0J2SEJSd2FIdVdLQXFzSkZFZE9lb2F2dVRIeGhn?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "economic"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "a44fa71b3216",
+   "date": "2026-03-02",
+   "title": "Somaliland's Israel deal could put Berbera port at risk - Modern Ghana",
+   "source": "Modern Ghana",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRG15V2ZSbGw4SnBnRVpZN0lVc0dLcEw3bGtCcDdPeEp5MzVhWnlrMDJsVTJ2U1dCa1JiWWtwa0oxTmJxY1dic1piM2lNR3MtZ0hkLWF4NGlFeXg1ZE9qUEVzUzR2cUVXNFNJTXprUU5xX3dPOUlPaVlCcmwzMlA2TFMwUjFlVWxBeXQxRm4wYjY1Yy1VdnNZ0gGWAUFVX3lxTE5jelNRTDlMaDlWMFduXy01dHFmVjV2blpPdVp5ckliOV9LY3BWMjJfU1UxbkFNTmhqb3hsVDdzaHc0MFp5Nks1LVZjRTZSYXV2MkRMT2l4MS1MWXhMbFN1LTUxSGpoQkFvTG9LREVsRXNwbG9qb3RhQU5EVkVRZmJ0REpfOU80a2pOV2M1LWFWQlhyVDRYUQ?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "economic"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "5d7d49b5b3cb",
+   "date": "2026-03-02",
+   "title": "Somaliland’s Israel pact risks Berbera port amid regional tensions - Newswav",
+   "source": "Newswav",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOXpBY2NhYXdLVUM3b3hMa0lfcXh1NmFYR2U2eGN1NUFKUFZ3UVl6enNtanduSWUzZmlxdFpySnNhNTZuYnZHNHJhbkhsWmdWZXE3VnV2c0JuSUJIX3lDU0FfV1BIaVczNzNQQjR1QVozTnp6YVVXa2FGaTh2aVJFbTdVU29yZmM4TTJKcUFZU01USWwxbHdOaTFtUUpkSExHSXpvZk9QRWZLdXM?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "economic"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "19a4f46b99b4",
    "date": "2026-03-01",
    "title": "Djibouti president warns Israeli base in Somaliland would threaten regional stability - Somali Guardian",
@@ -8464,6 +8972,27 @@
     "threat"
    ],
    "score": -2,
+   "origin": "scraped"
+  },
+  {
+   "id": "98e4c222b210",
+   "date": "2026-02-27",
+   "title": "Djibouti Warns Israeli Base in Somaliland Threatens Horn of Africa Peace - Garowe Online",
+   "source": "Garowe Online",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYVRSTjc2TnQ4VDhWdTFLMEtqaGdBY0g1TzRMcVRTTHNZMkVCRzNyWnVsaHU3eUNwZUU0X2pRVzcwckI1RURWNXMxRXMyejZ1V1ZfN3RGODlscGJHcEcwR2hQdWVVQnNEejNCS01rdWxoSU9LanRpZ1ZST2x0SWhVZUxwSHBPWjI4VlE3QzU2S21HQjlzMTFvMEpSOWZtVmU4bHVXaWRJY2dRdWFGcDlqNGRwWFhUcUJR?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "military",
+    "threat"
+   ],
+   "score": -4,
    "origin": "scraped"
   },
   {
@@ -8789,6 +9318,28 @@
    "origin": "scraped"
   },
   {
+   "id": "bd04c74bba40",
+   "date": "2026-02-11",
+   "title": "Two Distinct Legal Regimes of State Recognition: Somaliland, Israel, and the African Union - Opinio Juris",
+   "source": "Opinio Juris",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNLUZ1Yi1Za1F5Z0Ffc1pfYXlreWhmQy1PS3ZWR1QxRks3WU4xSlR3elZHY0Z2UDFrc1FMWEJZOFdJMWs0ZklQeXN6dU9CLTJJMTBTdVNzLWV0UV8zSEpHTHd4dlQzZlBBdlFPc21UblFOcjFjMGpvVDFVcE1FQlJIZlNOR3JoaUNHNlFvYU5ZbHVkS1ZMb1BueEc4aXNWQUhGTGE4QS10WU03SlRsVlVGZXUwbm1waDhveUdIUkpLdTM?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [
+    "AU/IGAD"
+   ],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "a07705619b7f",
    "date": "2026-02-10",
    "title": "Somaliland president \"not ruling out\" Israeli port facility - Somalia Today",
@@ -9082,6 +9633,26 @@
    ],
    "types": [
     "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "8fb2f2c4180e",
+   "date": "2026-01-25",
+   "title": "Israel’s recognition of Somaliland: the strategic calculations at play - The Conversation",
+   "source": "The Conversation",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWnQtejJBSDZVcHl3OHZMSE15Q1JXV3pjd05MNldvNHV6cDUzZWlvaW4wc3JHdkV1Tno5d3BOclVOaWpnbllKYzlnV0dMUjdWaUY2dU9mVzRLM18wS2pCcHV0dU9YX2NOVU5XOTg1TEt2d3RqZmozQXlQWThxQWhHWVF1VVFoQmxMeE52a3BpYko5cDk3RTJOcHlZS2ViNlN0QThnY1ZR?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
    ],
    "score": 0,
    "origin": "scraped"
