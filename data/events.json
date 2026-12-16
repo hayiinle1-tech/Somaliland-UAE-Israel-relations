@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:53:51+00:00",
+ "updated": "2026-12-16T00:23:06+00:00",
  "events": [
   {
    "id": "b7bb3eaf1af1",
@@ -41,6 +41,26 @@
     "condemnation"
    ],
    "score": -2,
+   "origin": "scraped"
+  },
+  {
+   "id": "5ed4091823b8",
+   "date": "2026-12-14",
+   "title": "The Price of Recognition: Somaliland in America’s Great-Power Calculus - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQUVkbVNIQlA5MlNWZGxOUHVVU1p0SF9fb0Vra0toeEdXMnhXYktEWkw1MkpBUFBidE9OZDQyeHFFVVFLWUQ0aFgxajR0OVJOMlZLRGlPVXlPWkRmVnB5UEpJVlFZY1d1TGVqbGNDbFhZRDc4bWVBN2tjMC1IZ1c5UDg3bzJCTVBBN3p6MC1TQ2w2c0lyR2UxU1c5eEZJakJQRkNv?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
    "origin": "scraped"
   },
   {
@@ -1509,6 +1529,27 @@
    "origin": "scraped"
   },
   {
+   "id": "cda1407f5166",
+   "date": "2026-11-21",
+   "title": "NYT Investigation Reveals UAE Military Buildup at Airports in Berbera and Bosaso - Shabelle Media Network",
+   "source": "Shabelle Media Network",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU1RCaUQ2ZkN5STN3LUlXQnNNYmdkWU1sLTZoRmhBZHpNd2l6WnU5ZzZVWFF4TkFvekI2OXBldG1LZFhIeFFOSUxHMmJSaFh2ZlFyM1otWElQTUZYNVlicG1KeXdTdlRSRkJZWUlSTEJubS1KT3Y4emRjTzM3elQ0Snl4N0NOQ0JrcXlCaDVYVzNUcl9aSk9pS2ZSOG5SR0NMYjBGU2lid2FZeU0?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "military",
+    "economic"
+   ],
+   "score": 2,
+   "origin": "scraped"
+  },
+  {
    "id": "seed-2026-11-20",
    "date": "2026-11-20",
    "title": "NYT investigation details UAE military infrastructure in Somaliland and Puntland",
@@ -1727,6 +1768,30 @@
     "recognition"
    ],
    "score": 2,
+   "origin": "scraped"
+  },
+  {
+   "id": "c4db11ef4377",
+   "date": "2026-11-19",
+   "title": "Somalia expels UAE ambassador in Mogadishu amid Somaliland dispute - Türkiye Today",
+   "source": "Türkiye Today",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObk9lcm5IOEsyTkpqcU1yOUNRa2JNMUNtRGFPX3poLVJobXBiaVdjYkJUenRCUjJJaGdHMk5oQXJaX2JSM2NnT0RBX3NmZm9NdGNOR0xqWS04VkFNQzVKbjVZZkpGWEpZbzFyNktIQWhJQTJQM0lSWFcyMUhrRVFRRk5OdXZkaFF4UWplZGFXT1NUQUVodmNuRzdHWGZ2VmY4LTFnckQ0VEk3LTVSSmc?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [
+    "Somalia(FGS)"
+   ],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "diplomatic",
+    "condemnation",
+    "external-pressure"
+   ],
+   "score": 0,
    "origin": "scraped"
   },
   {
@@ -2111,6 +2176,26 @@
    "types": [
     "recognition",
     "diplomatic"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "8f3760dc656f",
+   "date": "2026-11-09",
+   "title": "From Abu Dhabi to Beledweyne: Sanbaloolshe Names Irro, Deni and Madobe in Opposition Alliance Claims - Horn Observer",
+   "source": "Horn Observer",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNVJ1M0RxR1hoUkNUclB0WV9nRFhodGJ0cU1sNElCaEJfRWFWMHdobXl0Qmxrd1VKWTZzZ01OaWJzZGVJa0ZLQ0RxT1N2Z0pxamlBNlFEYkVjRER1YXFCQ2NLWFdRMTVSdkN6QWk3enJwYmdoVFJ5M3M2Njg4bXNNZ3BWU2FpUkFRLWc3aFFvRHQ2RkNhYnB3VEtvRjUxX2NVQ2k4Z3RTcnlrRXp3WElPUW9ud2dKaDN6bWp1VEtqcXF6aWlPdHZfZXdoZE1wN0hNVnJF?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "other"
    ],
    "score": 0,
    "origin": "scraped"
@@ -3026,6 +3111,48 @@
     "threat"
    ],
    "score": -2,
+   "origin": "scraped"
+  },
+  {
+   "id": "61036fe9aad8",
+   "date": "2026-10-19",
+   "title": "Ethiopia's national security imperative: Alliance with Israel and Somaliland - The Jerusalem Post",
+   "source": "The Jerusalem Post",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9lZGpnejRUNlFETnJRZndzcFVBT1R1eUExMnJlRGpyMGpaRDNCREIyNllaSnV4d2Z3LVlmdy0wXy0wdllMdlNGaEhxdWs1SkpNWWF4SlU3Zw?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [
+    "Ethiopia"
+   ],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "military"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "c9219a4d8344",
+   "date": "2026-10-19",
+   "title": "Netanyahu map shows RSF 'friendly' to Israel and UAE, backing for separatist movements - Middle East Eye",
+   "source": "Middle East Eye",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZUpHRXNyclNObDdzanZuMXBtMm1JUnN3X3FUMnNlakNPY0l2YWJ2WE95bzFNYk9PdzkzSjNMY1RSWWZINnlVV1BIQ09sZnNzd3BKWjh3cW55TnRReVhvS094MU9DU2k1ZGpRWWhXdksxLUdmN0x0LXhrMm84WVpZNnFTdkthTWVLV2FRUUtSeVFMM2djUkZnNXpXZEloYW1yd2p6blNYcVpiWjFxV0NQSQ?oc=5",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
    "origin": "scraped"
   },
   {
@@ -10377,6 +10504,28 @@
    "origin": "scraped"
   },
   {
+   "id": "3243c72708c1",
+   "date": "2026-01-06",
+   "title": "From Syria to Somaliland: Turkey-Israel Competition Reshapes Region - Royal United Services Institute (RUSI)",
+   "source": "Royal United Services Institute (RUSI)",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWWduOUxmWEtFUFk1MDlJOThRMWRvZThGeW5BcjZMYlA5SHowVXcxRVVIZWdPOFdxRjlOQnpMa3pOZ2ZHQzQ2VG5mcVQyVHFqVVZtVGhCN2J4SXhZdjFEMzMtVW1HeWg1N0JGYzl4UGMtbkZnbDJuNDlBa0hsWGc5OERJOUt1dDlDakVuQUUzT0lGazhmYXlLM3MwcEYwbExFNktLclZQT3V6Z0JzcjZ4TDJGcndNbFpVb0YwZ09Ra3M0Zw?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [
+    "Turkey"
+   ],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "3fd67a37a0dd",
    "date": "2026-01-05",
    "title": "No, the UAE didn't 'just recognize' Somaliland. What the passport story actually shows - المنصة | ما رواه الناس",
@@ -10662,6 +10811,28 @@
    "origin": "scraped"
   },
   {
+   "id": "81edb76cd7fd",
+   "date": "2025-12-31",
+   "title": "News #Somaliland agreed to resettle Palestinians, host #Israeli base, join Abraham Accords for recognition, says #Somalia’s president Somalia’s president also told Al Jazeera that, according to Somali intelligence, Somaliland has accepted three Israeli conditions in exchange for Israeli recognition: the resettlement of #Palestinians, the establishment of an Israeli military base on the coast of the Gulf of Aden, and Somaliland joining the #Abraham Accords. Mohamud also said that Somalia has intelligence indicating there is already a certain level of Israeli presence in Somaliland, and Israeli recognition of the region is merely a normalisation of what was already happening covertly. Israel will resort to forcibly displacing Palestinians to Somalia, and its presence in the region is not for peace, the Somali leader added. Israel is also seeking to control strategically important waterways connecting vital seas of commercial and economic significance, namely the #Red_Sea, the Gulf an - Facebook",
+   "source": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPb25HZmx3cXNpeDNLT1pwNHJpR0c4NlFQVE5XZkNKTUpWLXBOYURHbEJTbW1rczdGcS1OZEdjaFFnNDJkNVNkSkVobVZmT0FNY2hJZDNGUU8xRk9qM2VJenRIM1dSRUxBSmJxZDVLejV4TkNYdDh3RklrX3k2WmF3dVV6MXZIdnVlUllxMmNYcXlReXFFc3lmZGxaQ2Q2ZU5NeXJsWmF4RDBnTkh3Ukt1b3h0R2o2N1V6cTBxUFhqVnkwZzd1YmFOdW9UQVNfV3ZLR0JNZjVnZGRURzhwWmxN?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition",
+    "military",
+    "economic"
+   ],
+   "score": 2,
+   "origin": "scraped"
+  },
+  {
    "id": "f15d1a339f1a",
    "date": "2025-12-30",
    "title": "Israel recognises Somaliland - The Economist",
@@ -10793,6 +10964,26 @@
    "title": "Somaliland: Why has Israel recognised the breakaway African state as independent? - BBC",
    "source": "BBC",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UQWw1TllnOVQwYXRMOS1VTzRQNFVUazdPeUNMazI5anM5Slp4OWdlNklDM0RLTF9fMktFVzV3Skt0WkJkdVNjZmNTR214TUViM0NNRl9OMG90UQ?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 2,
+   "origin": "scraped"
+  },
+  {
+   "id": "22ccd7e664c2",
+   "date": "2025-12-30",
+   "title": "Israel Recognises Somaliland: Why India Should Follow Suit - Middle East Forum",
+   "source": "Middle East Forum",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbTlrTWhBR0MzenNldkhKYi1QXzBocDFwdmFzZTJEWDdUUFBNMU9PalhYVG5qN1F4bkRCSlRUTERpYlQ1Nzd1R0RWYW5XZXIxdl9KbXl3cm9DVmg5X01VV1hKSUhsR25ucF9rUmNkUUdjNWR1S1RvTktvWDhBcXFzUVRxT2hFWDNqV1ZuT2kxSjFVM2JEWGZN?oc=5",
    "actors": [
     "SL",
     "IL"
