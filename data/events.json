@@ -1,6 +1,130 @@
 {
- "updated": "2026-12-16T15:24:44+00:00",
+ "updated": "2026-12-17T10:58:15+00:00",
  "events": [
+  {
+   "id": "1d76561a75df",
+   "date": "2026-12-17",
+   "title": "Beyond the Threats: Maryan Jama and Somaliland’s Emerging Public Diplomacy - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTGtwbU5fTUlENURNeWtPaXp3bWZKMGdoWnhFcGFwNnRORkVIS2tQZWt1VGZkODVET1JlQlROMXhjNWN5bHU4a3FNOE9reUN1SVZiNTE1eFVJbmRoYTl1Z1RTWmR5MWxJSXhSRjdoN2FvQjlZLW0wZEc3UG5yb243UGZlWmlJNXd3V1hKTmxfQWlNTUZxVklYakVTc0dFb3JmZzhPdTlLalI?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "threat"
+   ],
+   "score": -4,
+   "origin": "scraped"
+  },
+  {
+   "id": "68a3834f8f07",
+   "date": "2026-12-17",
+   "title": "Somalia: Irro receives UAE envoy, heads to UAE - Garowe Online",
+   "source": "Garowe Online",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPS05iLTZia05RNW52YW1wMzJBV242MVBFdW1LUm9oUWNneE5jcXNJQmxJX3lIWG1uYlo5Sm12RWw2Q0lRMkU5MTk5MlhKTUpfQ3VpVG5EWGI4eV9OdG9TTXctYVBQOUtXeEctNGlNVkJaOHJFcmNGbUlCT0ZwaWRFLWZ2ZmZEN09OOUZsamhLa25SRmM?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "4201b5b907a6",
+   "date": "2026-12-17",
+   "title": "Somaliland president receives new UAE representative, pledges stronger bilateral ties - Hiiraan Online",
+   "source": "Hiiraan Online",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeEpTRVVERUNNVWk1UFZQZ09ERDRDTmk2ZUtvZ0ZEQ1pVNXc3X0s1NGRLbHBuaTZ4RWRTanJQTDB4MXU2RzlnTHNpSE1NdlQzdURGSEM2b29TR0poMjhtTUpSRHhkcFdGTFUtM21hZ2FobklvYXZpbGlJdUg2RG5ZRHM0WDZxSFAwMlk2QUVyUFRNZGNMZmc2ckx6bGZua1htMWRoLTI0ZnZnZHFmS1VWbEl5SHkwSDhKZWM4TnRRWkJDUGt2UUxockZkellmc1ZFQmFrM0JR?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "0052f39dd3f1",
+   "date": "2026-12-17",
+   "title": "Cirro oo qaabilay wakiilka UAE, u baxay Imaaraadka - Garowe Online",
+   "source": "Garowe Online",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZkpZbzdoclZXZjZQaW9OWFo3UVBldVRTWW9fTDg3VkpzUUZWV1dtUmN4WjBGWmZZTGdrV2lEQVhhcENhOUk2RzZ2YzB6eTYxbjhHQldqcFZtbWNZZnh1VTJBbDV1Y0lSbVp5cGt0dnlKazZ2RzlLNkdTYWh1ZW9yc1lEbUdaMU1hRVE4SF9qQTFmV1BjUWpGMEp3?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "24838a227d53",
+   "date": "2026-12-17",
+   "title": "Somalia: Irro receives UAE envoy, heads to UAE",
+   "source": "garoweonline.com",
+   "url": "https://www.garoweonline.com/en/news/somalia/somalia-irro-receives-uae-envoy-heads-to-uae",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "diplomatic"
+   ],
+   "score": 1,
+   "origin": "scraped"
+  },
+  {
+   "id": "1d7fb70a366f",
+   "date": "2026-12-17",
+   "title": "Houthis attack Saudi power plant, Israel strikes UN base in Syria and Fifa delays Dubai awards event",
+   "source": "thenationalnews.com",
+   "url": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/17/houthis-attack-saudi-power-plant-israel-strikes-un-base-in-syria-and-fifa-delays-dubai-awards-event/",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [
+    "Houthis",
+    "Saudi"
+   ],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "military",
+    "threat"
+   ],
+   "score": -4,
+   "origin": "scraped"
+  },
   {
    "id": "0e57fd20814e",
    "date": "2026-12-16",
@@ -39,6 +163,68 @@
     "recognition"
    ],
    "score": 2,
+   "origin": "scraped"
+  },
+  {
+   "id": "8218a27b174a",
+   "date": "2026-12-16",
+   "title": "#Daily_Brief: #Somaliland designates December 26 as public holiday to mark #Israeli recognition President Abdirahman Mohamed Abdullahi, also known as Irro, presented the proposal during the cabinet’s 85th meeting in Hargeisa on December 16. The decision was approved without objections and brings the number of official public holidays in Somaliland to 13. https://addisstandard.com/short-news/ - Facebook",
+   "source": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZHY3STRZSk5MWlgxVzU2cFZRcWl6TDFiYmZvV2hFTzhHTnN4bzkwQ2pySnJ4Ykl0Y2Q2NUZNbTRKUWM5SW9ETVpGVkhiYVBxREJsbmxKdjRQZUtnWFB4NXZ1dVFET3lxaWVMeldzMHI3TU1BSzc4VmU4ZXFIVHFSRDktWC1qRGhORFVyUEJWNURzZDRjWklXYkp5WWtmNDM5NzZwVTNLQ296Y3hrNEFMUFZyWTB0RFA0MGNGX2Q1Ry04V2xyb3FJaks2UVFmdGhNTk40WlNmYUhOZjU4UkE?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 3,
+   "origin": "scraped"
+  },
+  {
+   "id": "45a3c8e0e795",
+   "date": "2026-12-16",
+   "title": "UAE Appoints New Representative to Somaliland Amid Mogadishu-Abu Dhabi Rift - Dawan Africa",
+   "source": "Dawan Africa",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcXltaVdETkFmUy1qeXpwWmZjWXZVbE9kNEFvUnVIcDBhRDRSanhUYnNuNXYxYzNQYnVrTE5nemJJQTRNYVZHMjVRMHBqZkJBZWxvLW9VempqQVVLU2lvbFU1MkJac3RVaUZ0TGVodC0zSnJXQkdlelQxWVZBaEJfT2NZUW1oMlpicG45TV9JQVl0OWJ3NW9UajdQTXBNM256RjZ3Uk81Tnk?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [
+    "Somalia(FGS)"
+   ],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "5b7b272a0278",
+   "date": "2026-12-16",
+   "title": "UAE Appoints New Representative to Somaliland - FTL Somalia",
+   "source": "FTL Somalia",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA4NTFFOXlDeUZYTHpTY2dDZEdvRXFKLWdyRnhvbktwVUtHQnlBT1lPMDFnQjRadVkzQ3Znem9hLUFGTVl4ekxqMFJIOTdpT2lNNi1iUmlxVUVUa0x5a2JGT18ybEVfVUFwS3Qwbk5BMV81YkhfRzdaYw?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
    "origin": "scraped"
   },
   {
@@ -1250,6 +1436,26 @@
    "origin": "scraped"
   },
   {
+   "id": "d8900a60ef82",
+   "date": "2026-11-27",
+   "title": "Somaliland UAE Diplomatic Dispute: President Visits Abu Dhabi - Wansom AI",
+   "source": "Wansom AI",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNc2xHZS1GMVVqODZrblEwMEVMX2sxaVBZdU1UY2w1N2VGNUJOSHg1NVAyOHB1akJ4azFlMWdMQ1oyZkx3X3FGUm1RWEtiVDd6dmpMc2RScjBJeFNuZzI2cFFtWVI1eDY4UlZDNHdHeDd3cFk1dHJZOE9DZlBNaFFNaHJQYlE1LVJubGdmdDJRbm5SVm1INUpGZ2RKdEZpa2FuNXVnaTJpYlBmdlZaaDdfYnQ1NWxteDF2Wk1FWGFn?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "diplomatic"
+   ],
+   "score": 1,
+   "origin": "scraped"
+  },
+  {
    "id": "6f2eeaef50d6",
    "date": "2026-11-26",
    "title": "Maryan Jama and the Freedom to Understand Israel in Somaliland - The Times of Israel",
@@ -2011,6 +2217,36 @@
     "SL",
     "UAE"
    ]
+  },
+  {
+   "id": "a2407208516d",
+   "date": "2026-11-17",
+   "title": "#Daily_Brief: #Somalia accuses #UAE of undermining national unity, backing armed militias He also accused the UAE of playing a role in Israel’s recognition of #Somaliland. The president further alleged that #Berbera port was used in January 2026 to facilitate the departure of a fugitive Yemeni militia leader without Mogadishu’s consent. The accusations come months after Somalia’s federal government announced on 12 January 2026 that it had annulled all agreements with the UAE, including security and defense cooperation arrangements and agreements involving ports in Berbera, #Bosaso and #Kismayo. https://addisstandard.com/short-news/ - Facebook",
+   "source": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOR3VwUGFTY3ZrREdYZEZ5NXRqQlVFb1cxNFAxZTdCRXNyZXBUejk2bFA0NnlWckdsTmY4NlF0ZVJ1M0gwSWFqTG5ybUd4cnZaR1MwMmNtSGU5TE9HUGZobk9WM2ZfVFlMMGFXVHJmV2c0SS1RaldXWWl4MXdUbnhZd3U0Tzk3ekFIZUZoZy1CaG9xSjZMZ3RyQWJqazJEZk5OOXNFT0hQN0MzYTM4RmpxeC1DSUZkMmMzcm1zc29OekJYQnlLQWlKTXdXZUN4d0xXSFpQamdIUTFrck4teDZj?oc=5",
+   "actors": [
+    "SL",
+    "UAE",
+    "IL"
+   ],
+   "others": [
+    "Somalia(FGS)"
+   ],
+   "dyads": [
+    "SL-UAE",
+    "SL-IL",
+    "UAE-IL",
+    "TRI"
+   ],
+   "types": [
+    "recognition",
+    "military",
+    "economic",
+    "condemnation",
+    "external-pressure"
+   ],
+   "score": 0,
+   "origin": "scraped"
   },
   {
    "id": "33f0becb951a",
@@ -4941,6 +5177,26 @@
     "recognition"
    ],
    "score": 2,
+   "origin": "scraped"
+  },
+  {
+   "id": "fbfd49a658ee",
+   "date": "2026-09-03",
+   "title": "The New Strategic Encirclement Around Somaliland: From Aden to South Somalia - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVTVmaHlNNjNuU0RPVFU2eDJVQnRkQlRmaGg4UW1qdHltZUkybms3eXZJckdrOVRDcmF1WmgzbzBSN2IwUlVtcjJERGRnT1NrXzB5UnR3SjY0Y3hyeGVXbW9wUHhjTDQybEdtQ1dQWDVUYkxOSktnX2xQcld1bjJOYmhJVVNqTzhMd2ZTX01YcXFUS0RyX3BVTzVDWWNMRVFsNUwyMWkwTGR5MXhi?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
    "origin": "scraped"
   },
   {
@@ -12135,6 +12391,26 @@
     "external-pressure"
    ],
    "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "f6883dd89f2d",
+   "date": "2025-12-27",
+   "title": "Israel becomes first country to formally recognise Somaliland as independent state - Dawn",
+   "source": "Dawn",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9CbzNkeGItTTFvNTlnX3FCa0d6THhFY3U3NVBQQUMxYlVDWjlGSWxZUllRUmRXQmFSM2pzbzVZWEdBY181c1hybw?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 2,
    "origin": "scraped"
   },
   {
