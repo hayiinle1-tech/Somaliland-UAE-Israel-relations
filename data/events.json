@@ -1,6 +1,134 @@
 {
- "updated": "2026-12-19T10:02:55+00:00",
+ "updated": "2026-12-20T10:09:03+00:00",
  "events": [
+  {
+   "id": "ead78732a972",
+   "date": "2026-12-20",
+   "title": "UAE envoy appointment to Somaliland sparks Somalia backlash - Hiiraan Online",
+   "source": "Hiiraan Online",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTmJRV094T3Y5TW1lNzR1bVJSSEN6UzFUbEM0NExtc1dBYk1lLWszRWZ2VnhYQWtWNkIxQnJ6QUlGYmxvc3BoR0FMM3J3QTUyWkhqdEdCTUJVNktSaEtPNmozbDVyaUZsSHpPbk9YZ1lqMEpfbVZvandSQW0zWlRYZTA0d0ZzeS12SWN4d2EtZ0NlaFc0MjZHUGw3UFo4Y29hXzdENEVhVVZvVUdCSHVZ?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "14b5ebf92d07",
+   "date": "2026-12-20",
+   "title": "Territorial Integrity and Nullification Politics in Somalia’s Response to the UAE in Somaliland - horn review",
+   "source": "horn review",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSTBuWklnMUFVVGJ2MTFuWVNYSVZGNW8yZE94WGtsVFBieUthaF9vY0xBVWhPZnpnbXVCZFRidU5adElvZjBZcGpBd2ZnYUZhSDdVQ0M5ZWZOTnN2VGxUSjRUaFVjdTN2YUc2UGFGdnpsOTk1S1V2U1BYUDZHcVc2UkIweFJOazIyc2pBdDdRbXowY0kzZnVtYnoxT0J3OUIyQ0hUS3duOUlQQV9aeV9YaXVZZUpYYUtjbnlUb2lsMWJOdU9neXVVWQ?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "62df34a09ea1",
+   "date": "2026-12-20",
+   "title": "Somalia Demands UAE Withdraw Envoy from Somaliland - Voice of Nigeria",
+   "source": "Voice of Nigeria",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92cl96VFFJY21iSmFlcGh3em4yMEh2Q01URmFRcWZoOEJSdmY0VTRfM2d6SklDUEpXck90STZMakxqOFFGSjhTX0dvdm12cHRyRnZpRXZMejlzbXN3dXM3c2dVUGJyeEx2TTlnSDNOZzBZbkJFczlrM3Fn?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "fcff0f5b8dad",
+   "date": "2026-12-20",
+   "title": "Hamza Barre Says Term Has Ended, Accuses Puntland and Jubaland",
+   "source": "garoweonline.com",
+   "url": "https://www.garoweonline.com/en/news/somalia/politics/hamza-barre-says-term-has-ended-accuses-puntland-and-jubaland",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition",
+    "diplomatic"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "704530e966c7",
+   "date": "2026-12-20",
+   "title": "'Devastation in Gaza can't be allowed to occur again': Hakeem Jeffries opposes Israel weapons sale",
+   "source": "middleeasteye.net",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/devastation-gaza-cant-be-allowed-occur-again-hakeem-jeffries-opposes",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [
+    "USA"
+   ],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "military",
+    "economic"
+   ],
+   "score": -3,
+   "origin": "scraped"
+  },
+  {
+   "id": "ebe7d445f7c6",
+   "date": "2026-12-20",
+   "title": "UAE president and Israeli prime minister discuss bilateral relations in phone call",
+   "source": "middleeasteye.net",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/uae-president-and-israeli-prime-minister-discuss-bilateral-relations",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [
+    "USA"
+   ],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "recognition",
+    "diplomatic",
+    "economic"
+   ],
+   "score": 1,
+   "origin": "scraped"
+  },
   {
    "id": "dff20c727762",
    "date": "2026-12-19",
@@ -92,6 +220,120 @@
     "condemnation"
    ],
    "score": -5,
+   "origin": "scraped"
+  },
+  {
+   "id": "a2799875deb3",
+   "date": "2026-12-19",
+   "title": "International report - Israel's ties with Somaliland test hopes of improving relations with Turkey - RFI",
+   "source": "RFI",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSUUtVDhreXRlc3J1M3d0VTVpV3JiU3RxUUVXeHZ4Ql9PX2RsV3Z3VExGZVhfUmJKVzJyY1J3Yk1ReFExX1JrenpCQk53RFBrVkFIZ0Q0NEFFaWo2RzczamRPd0lIMWJEclNVT09DQmlrR3RsYWNyai0zWWtsbzR5NFBCbzhJTnZUc1RITmJVdTN5dVFGY1IzUE9HY3VIMXEyRWl6Nk1FWDJaLWFYaWxGSGRkZ0ttVHkzSW9ydFRMZlhPUFY3TkY3MlJxVXVRdTQ?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [
+    "Turkey"
+   ],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "economic"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "5fc808d77dda",
+   "date": "2026-12-19",
+   "title": "UAE deepens ties with Somaliland despite regional opposition - Israel National News",
+   "source": "Israel National News",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wOGtkcmFYa3dDd181NjVCeVZueElkcUg4Q2tSYW5UVzB0M3BHUzl5anJqVDNOQmtXZ01TU000VW1aUDA5eXp6bzRjV1hjSWc2WTlSSDN4aHdvQQ?oc=5",
+   "actors": [
+    "SL",
+    "UAE",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE",
+    "SL-IL",
+    "UAE-IL",
+    "TRI"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "d64e7837193b",
+   "date": "2026-12-19",
+   "title": "Somali Airlines: A Political Controversy Without a Flight to Hargeisa - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWnE3YWRFZjJsb3dCcUxSSVNsc1hUeU1CcVpTSE5oS29SWjZseHVNM2R3bG94ZURYaXVIS1Vha2hRRjdIcmpkV296NE9fVWc4eXhxMTRXMXBra3psVlVfUjVyY2pwQ1MySUwtUGdqSmliMWVFWmIxYlpENXYwVVZRckp2aWpaUHFIeW1MMWVWV3FrbmotUTJ5UllaWFFqeU9vQ2pr?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "1e6a51512c04",
+   "date": "2026-12-19",
+   "title": "UAE Sends Official Envoy to Somaliland as Israel Offers Citizens Online Visas - Legit.ng",
+   "source": "Legit.ng",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQU5GRjJDckJlbGhXbWllSm1LamRkUWlGMGpMWXRpUXZYRk5xU2toaHQ2ZEVMN1g5aDdxNXBUeTVHakZ5MVFZc2Y3ZzI5OVVqOElsR015akE1RHFXQ2xjYlpQQUY5cngzalVRLWpzQUtvN3d1SWdFRXhqVDhOWGNMZWNET1pSbFlwcTJ4MHozek11Y2YwbU51bHQza0cxR0h2M0RCR0s3Z3V4elE?oc=5",
+   "actors": [
+    "SL",
+    "UAE",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE",
+    "SL-IL",
+    "UAE-IL",
+    "TRI"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "bbfe58a90763",
+   "date": "2026-12-19",
+   "title": "Somalia: Bakaal warns Mogadishu of deeper diplomatic isolation",
+   "source": "garoweonline.com",
+   "url": "https://www.garoweonline.com/en/news/somalia/politics/somalia-bakaal-warns-mogadishu-of-deeper-diplomatic-isolation",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [
+    "Somalia(FGS)"
+   ],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "diplomatic",
+    "economic",
+    "threat"
+   ],
+   "score": 0,
    "origin": "scraped"
   },
   {
@@ -2405,6 +2647,27 @@
    "origin": "scraped"
   },
   {
+   "id": "49206bfa6664",
+   "date": "2026-11-28",
+   "title": "In reported first, Somali pirates hijack UAE ship from Yemen, security officials say - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVGREMzNHMVFHMThoTFJPQkxNTGJhcUVSRTdHa3hscFNKZ3ZjTW1jTThsWGgtS2RtcHc4VW9EYzd0aVNzT2hjYWd0eUxfYmpTSnVBQUVrcGRXVnBUZGJST3BOckJxcjFYcmhGR2p3RlhuLXg5aW1JUGZURHZMb2NWcGdneGY3RHotR05KNFBGSXMyWXJGQWRLVUtwdlBZRVhVUjlZa2xJRkowbG5CdS1BMlFpUdIBuAFBVV95cUxNMUhVYndMVG5Hd2FaTGU3Q3pPa3FxbzlBV2lOZm81SUgyb0FDVzRVVjkxallGWXVHNzJFY3BaZW1JUWNzQ3R6RWRZT2FnU1k3dDlsa295Y3ZJeWZCM3JyQXFJR1otWlRXWmQ5ekhoUkJ0c0kyODhPam1lQjlGLUN0LUw0NHg5dXFkWFVPZDRqeXlNVnFqZm9Jd2NMODRZLUlSY3EtanFRQk9wcDhoU001c0psWVNPZTlL?oc=5",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "military",
+    "economic"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "97ed9ae30738",
    "date": "2026-11-27",
    "title": "Somaliland fears Israel could reverse recognition after Netanyahu’s electoral setback - Hiiraan Online",
@@ -2647,6 +2910,26 @@
     "economic"
    ],
    "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "79405d59509c",
+   "date": "2026-11-23",
+   "title": "Somaliland Berbera port: Israel trade hub pitch abroad meets criticism at home - Mereja",
+   "source": "Mereja",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBuZW1nUzJ3X1dReVNaTzJLcmtMb1lXbkVFc2ktb09WS2FvWnl1VVZMekJndVM0cElTUDkxZ0tHaVpTZFRUeHc?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "economic"
+   ],
+   "score": 1,
    "origin": "scraped"
   },
   {
@@ -3444,6 +3727,26 @@
    "origin": "scraped"
   },
   {
+   "id": "ad3af627b28c",
+   "date": "2026-11-13",
+   "title": "Analyst says burn scars at the UAE base in Berbera suggest an arms depot was destroyed in October - Mereja",
+   "source": "Mereja",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9JckJCSTZJbEJlTTliX3d6Q3NWYjE4RzlGb29jYkhCVGZSRUNvOWhnX1FJNk1TekVfUzNWU0p0REhjUWVvRGc?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "military"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "a932f0ef824d",
    "date": "2026-11-12",
    "title": "What Will Happen To Israel’s Recognition Of Somaliland If Eisenkot Becomes Prime Minister? - i24NEWS",
@@ -3480,6 +3783,28 @@
    ],
    "types": [
     "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "340cf222d2d9",
+   "date": "2026-11-12",
+   "title": "Cruz Exposes Washington’s Somaliland Contradiction - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRWN1R2FMN2xEOHlEOUpFajNpOW5ibFJDUnQxbXU0bV9pME9WVHI4NVlHWS1nNExZaUFWYVdIZ2hwWDllTmlRc2VMZ3NETGh2T291RTh2dk9zOXE1dDBmZE1SczBrSzBHa3h5YzF3ZGFIYV9nYl9wLXNxenhkR19OSlRETldOb2taYWc?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [
+    "USA"
+   ],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
    ],
    "score": 0,
    "origin": "scraped"
@@ -3943,6 +4268,27 @@
    "types": [
     "diplomatic",
     "economic",
+    "condemnation"
+   ],
+   "score": -2,
+   "origin": "scraped"
+  },
+  {
+   "id": "3deacaba22cd",
+   "date": "2026-11-03",
+   "title": "Somalia rejects Israeli envoy and embassy plans in Somaliland - Somalia Today",
+   "source": "Somalia Today",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTERLS2VSZXFTRWYzM2gyd1phWnEwMkgxbUZyemhoM2YyNHZZX0pLZDM3ZVZ5X1V0T255R2Y3UWVKODVTeWV4NmlfSURDbmNsQjBmbHk1c1hpOHdBdnVid05feFMxcnAzemVvV3RmYk5rZHhSNm05eXNJU1FRNEIzLXUyTDlSVkY2QjMxeDRQTEJ1dWZfd2JNSWlmU2dKdWRuRHozSFF6QWlnTjg?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "diplomatic",
     "condemnation"
    ],
    "score": -2,
@@ -4445,6 +4791,26 @@
    "others": [],
    "dyads": [
     "SL-only"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "6624605f7f58",
+   "date": "2026-10-23",
+   "title": "Beyond the e-Visa Trap: Somaliland Must Build Sovereignty That Works - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVzVtclJacjQtSUtxWFVHYlAwVk10bFdnRDdFVVhQb2FnWk95dGpseHJ4NmtrSHoybHN6XzFObjBLbjlPZlFRY0NRSHpITHhWUnBEUUtQdlg2ZnVCaGMzWC1HcGpDUnhKVVZUVUlmOXNwYzc0b3g2bzFhLXMzb2t6UHF2RjFVaVdlZnpyaWxFczNFQ0U5THItYjlMbGhRR1JNVGc?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
    ],
    "types": [
     "recognition"
@@ -13826,6 +14192,27 @@
    "origin": "scraped"
   },
   {
+   "id": "e0a2aeaef765",
+   "date": "2025-12-27",
+   "title": "African regional bodies reject recognition of Somaliland by Israel - NBC News",
+   "source": "NBC News",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaHBLOHl4UTl5MVM0MUt6ZE5fOUdWZ0xtMmhGUVJZeDA3cEU3MDFoZ1NHT3JvVVg0VmZzRWJUdEpPT092WDVONUdxeUZhbnBob2xsUmJIVkgyZTZSV3JHSUZ4NmhvUHpfYlRWQmF5Rl9nbFdrM3pfM1FOMVh6VVhIRm5CeXhaYW9KblREaWtXcGJUVVBVMmlxLUZSVXhraDN5bUFKRGstVjRra3VEU0xZMmJwRDlCalFyOFE?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition",
+    "condemnation"
+   ],
+   "score": -2,
+   "origin": "scraped"
+  },
+  {
    "id": "seed-2025-12-26",
    "date": "2025-12-26",
    "title": "Israel recognises Somaliland; joint declaration signed; Somaliland states intent to join Abraham Accords",
@@ -13990,6 +14377,26 @@
     "recognition"
    ],
    "score": 2,
+   "origin": "scraped"
+  },
+  {
+   "id": "782b4076d097",
+   "date": "2025-11-26",
+   "title": "DP World launches shipping corridor between Dubai and Somaliland - Nanyang Technological University - NTU Singapore",
+   "source": "Nanyang Technological University - NTU Singapore",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVWRsX1lFZnh1a0tGSGR2SkRvaUZMeHRyYUpGWGRjYWF5OGsxS0c4ZU9UNU9nSkxkOF9ucFoyenZwd3lOVkNsNnctRzhkc2xwcTVpS3F3ME1qb21fdWdvckQtcXlyQXgtREFINHdITlNLYzBvM201S1JnLXA2QklyRzctLV8taHBKX0xMREZsSG00YXdyZmd0Y0dtS2dYWkpCNDl1VHdHbFNrZ08zY2R6a2pWMV9yZw?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "economic"
+   ],
+   "score": 0,
    "origin": "scraped"
   },
   {
