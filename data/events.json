@@ -1,6 +1,47 @@
 {
- "updated": "2026-12-21T11:49:36+00:00",
+ "updated": "2026-12-22T11:37:09+00:00",
  "events": [
+  {
+   "id": "3cc1afb6de00",
+   "date": "2026-12-22",
+   "title": "Somaliland Defends UAE-Backed Berbera Airport Projects, Bans Filming After Alleged Military Leaks - FTL Somalia",
+   "source": "FTL Somalia",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSUFOOTBPVmxUSzQ2VlgyeFdzTlB2N3VhZkJsVzFUaG0yYnJsZGs1SWRFU2Z4SnNrem9XUkZXajBzSFk0SXF1VmRzQ1drUTU0a1cxUFQ2MlBCZ0l3Mm5meldsczJjNHVybzFxZE13M2RxdFdvX2sxaUw2NlNkTWQ3ZnAtZ2Rnc0FNQll1bkZvcjJxTXVOLTBENGdyNGZDMTNwYlMzOXZtMUpnRXJmaGxIVjdoMEhfVEJXYzYyaQ?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "military",
+    "economic"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "cca0cb8b7281",
+   "date": "2026-12-22",
+   "title": "House Speaker and Acting President Closes 4th Somali Scholars Conference With Warnings Against Israel and UAE - FTL Somalia",
+   "source": "FTL Somalia",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaEN2OGFtUEE3UHNIczNWMkQyQ3R3VnJGTkplMUJjNmdzRjl6YlFjNlMtczZneW8xcHNtcnlReTRYQURWclFiUDYzMXFLaGVsc083dk1jVFBScHNIZlpreHpVdWtDbVcwbjFoU2dYLWd4UTNjR244d18wekxQZWpHZ1g4RTEzQkNPTFhtRmxIMTFDZXVnT2tQZDlKX0NIWEwyZFNxcE1WcGZsWklHWFZNNlpZX3AwR0w1aWRTTGVXZlRRQ3BZbWJ5WTNBN0tkUQ?oc=5",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "threat"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
   {
    "id": "305fd4047a43",
    "date": "2026-12-21",
@@ -19,6 +60,123 @@
     "economic"
    ],
    "score": 2,
+   "origin": "scraped"
+  },
+  {
+   "id": "3866203bf7f7",
+   "date": "2026-12-21",
+   "title": "Somaliland Marks Israeli Recognition With New Annual Public Holiday - The Media Line",
+   "source": "The Media Line",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSmk4b1hjVWdYYV91Q3QtWlFVN0Rpd0NvajY5UkludjZqWFpxdlZXSnBmamxFLUM0RERGOEJtYXpDa04xX2hlY0wtVFJPNHZDbFZSaHAyWHFDbTVja1VadHRKRTZqUFBMb0F1eE5lR3dKclA4QkRDbGdUSTRYcWJJVnF5Qi1XR3ZLT2dKZWt3aGd1SDFfem5OTzhVaW5tSnZmWUVjY1ZqVzdKVG84Wmc?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "a71da1a8702f",
+   "date": "2026-12-21",
+   "title": "Somalia demands UAE withdraw envoy from Somaliland - Tamil Guardian",
+   "source": "Tamil Guardian",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPR2lnM2hkTElUM2xOWk9vOUswMDZfQjZsTHVlcG8xajNneGJSNkp1aDZQZ1ZMamZvODhndmVZcHRxb01NSzd5dnprRjdnbEhoYnZtZG9MMWF4N182cXFZU19RdllTWUFZakI4SWU2M2k5dGxzaXBpTU1RWENtTFhyYVdsblBhZ25WSl9v?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "72f1e4386291",
+   "date": "2026-12-21",
+   "title": "'Red Sea drill by US, Israel, UAE, Bahrain a message to Iran' - Yeni Safak English",
+   "source": "Yeni Safak English",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR0lVemJwWDFFLTRpTGFKUzNOeUlUR1NGbEZncnRsVnRoblRZRkVjNU9RSnVJcWZ4cWVwMjd0RnI3RnVhTFVSZlVSaVQ3VlVGTFIxUVR0VzdWY3RxdGxnR3AwR0c0ZVhmUVNfbHA3aUxlSXJKdnFuS3RiWXB5S3ZlRmpPb1BDVGhzbnBEX2ZwaldHY0FraTZyenhVMA?oc=5",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [
+    "USA"
+   ],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "f0110b5728ea",
+   "date": "2026-12-21",
+   "title": "Houthi weapons network runs through Djibouti, Red Sea country with US naval base: Report",
+   "source": "middleeasteye.net",
+   "url": "https://www.middleeasteye.net/news/houthis-weapons-network-runs-through-djibouti-red-sea-country-us-naval-base-report",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [
+    "Ethiopia",
+    "Houthis",
+    "USA",
+    "Saudi"
+   ],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "recognition",
+    "diplomatic",
+    "military",
+    "economic",
+    "threat"
+   ],
+   "score": -1,
+   "origin": "scraped"
+  },
+  {
+   "id": "8c0f35ef0f98",
+   "date": "2026-12-21",
+   "title": "Iran will refer UAE to UN Security Council over role in US war",
+   "source": "middleeasteye.net",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-purse-uae-un-security-council-over-role-us-war",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [
+    "USA"
+   ],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "diplomatic",
+    "military",
+    "economic",
+    "condemnation",
+    "threat"
+   ],
+   "score": -6,
    "origin": "scraped"
   },
   {
@@ -1826,6 +1984,26 @@
     "diplomatic"
    ],
    "score": 1,
+   "origin": "scraped"
+  },
+  {
+   "id": "887b4fd2605d",
+   "date": "2026-12-11",
+   "title": "Dear Yair Lapid: A Message from Somaliland - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZUUxrVko2RENubG9mOUtSWS10T1dCRUNabUlNb1FRVV95YlU3T1FCT3V4LV8zaFdEZFp2TDlOOXdIUFU5SmlmalNUNHQ5OG9yWjBMSTV4MFpyRTJIUkxSY0o0d242ZDktT0J3TDF5UFNpYlBITlVQSEhhM2p1cmM?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
    "origin": "scraped"
   },
   {
@@ -4357,6 +4535,27 @@
     "condemnation"
    ],
    "score": -2,
+   "origin": "scraped"
+  },
+  {
+   "id": "fa65333928b4",
+   "date": "2026-11-03",
+   "title": "Israel Accredits First Ambassador to Somaliland, Lays Embassy Stone - ClashReport",
+   "source": "ClashReport",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN0xsX0NFUjYzNDliQ096NlN2U0QxX3R6amE3czRzWUJaaHdZMml2NW1RZXFkNFBaUFJ0cVYzVXdMR0R0NXQySkxXTHg1WTF6NHZhWmlEY3J5c2F6czNFY040ZFcyU2pLQlpzenlfZTlkVUVXeVl3RERMeGFTLWZtRTZYMlNmWmpobkhzamhBVTlMQ3k4YzhfdldqQ3JOMDNXOEJlWjRxcTAzM0trem4zaF9EM2xKZzQxdmFOZGpUSEs?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "diplomatic",
+    "economic"
+   ],
+   "score": 0,
    "origin": "scraped"
   },
   {
@@ -12573,6 +12772,27 @@
     "economic"
    ],
    "score": 2,
+   "origin": "scraped"
+  },
+  {
+   "id": "83a315c423a6",
+   "date": "2026-01-13",
+   "title": "UAE used military bases in Red Sea region to aid Israel's war against Hamas, leaks reveal - Yahoo",
+   "source": "Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM0czakZkaFJnTVI5aEl3cFA5TE4xZldRQU5SdXBrOWZ0bUhtR1k4SXZYY202aEtpZ1RmQmF0WTc2VUVZYkJ1WWlqZkFWQ1UyUFR6T254a1ZfcS1VNHFSS0d5SEJ0dDFOV3AxOFFkNU9yR2plZFFYRElyZDl1SXhXWHZvTXE?oc=5",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "military",
+    "economic"
+   ],
+   "score": 0,
    "origin": "scraped"
   },
   {
