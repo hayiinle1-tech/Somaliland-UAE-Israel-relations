@@ -1,6 +1,67 @@
 {
- "updated": "2026-12-22T11:37:09+00:00",
+ "updated": "2026-12-23T11:29:05+00:00",
  "events": [
+  {
+   "id": "887890b629c6",
+   "date": "2026-12-23",
+   "title": "Somaliland Courts US With a Strategic Port, but Recognition Remains Elusive - globalpost.com",
+   "source": "globalpost.com",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSm5xS1NESHluZHhBUzdSaWZfcjhqblpXckJVenp3RXFZR3pVOHBDMmJtMXlOTDV6SU9GczZPWXo0WkxyRndycnpaYThQUjhPWE9WVTBFNWNoMmxuQWU3MzlEXzkzN09HdEUweFBNdkU3dzZESWhCbFZ2QmpNdWhkYnktUnhWeGVlalpkUVlaOFZadlNvQXdrOTVqeVdBRVUtOGJGSnB1a2FNT3lXVWc?oc=5",
+   "actors": [
+    "SL"
+   ],
+   "others": [
+    "USA"
+   ],
+   "dyads": [
+    "SL-only"
+   ],
+   "types": [
+    "recognition",
+    "economic"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "ee2e15daf8c4",
+   "date": "2026-12-23",
+   "title": "Somaliland parliament approves December 26 as Recognition Day public holiday - Hiiraan Online",
+   "source": "Hiiraan Online",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSTV6aGVYSUNIYnhMMlYtX1plaEpwVk9jaDlqZ015b0o1OVVaQTUyR1BLVWV6YU11WUhKeVBueE5vTGRaanA5OXRGb1JzVktGQ0V0eDkxSF9BLThEeE1KQmtKckx2WUF3VmdraHRqdjlLcVZlYUFVbzR5T2ZIVDR1czBPbnVuYVpUTHBQVWRnMEd2eTA0OTV4emJialpnY0JDM2RBakplclNVMldMcW1FWm1zeEVwdnVoUEdhNS1Cb3VmSU13eHc?oc=5",
+   "actors": [
+    "SL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-only"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "a08dbb42e2bc",
+   "date": "2026-12-23",
+   "title": "Macron urges Israeli withdrawal from Lebanon, oil prices climb and UAE amends early prisoner release law",
+   "source": "thenationalnews.com",
+   "url": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/23/macron-urges-israeli-withdrawal-from-lebanon-oil-prices-climb-and-uae-amends-early-prisoner-release-law/",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
   {
    "id": "3cc1afb6de00",
    "date": "2026-12-22",
@@ -35,6 +96,32 @@
    "others": [],
    "dyads": [
     "UAE-IL"
+   ],
+   "types": [
+    "threat"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "153a1acc4ca0",
+   "date": "2026-12-22",
+   "title": "Despite warnings from China and Saudi Arabia, UAE defies opposition, dispatches envoy and pours $35 million into breakaway Somaliland as Israel deepens ties - Business Insider Africa",
+   "source": "Business Insider Africa",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQeTZBeUpBRVRWakdxdnk3TGFXYmNYY2pZT3ZDaHl1OUlHdWp0N1liSU9iZF9tUXJ6VWxPZDFOZEt5NVh0b2g1NHp5ZzladURacTM5ZkRFdkc5NnJsVTBtOWUxWDVVVEhLWWxvVy1XS1l6eFNtbGJ2TFN6Mm1YZkZBQTBtZVd6WnVWN21tZ1VfMjY5UnNWYmpqdXZaRERsdVUxTll3dm1FWFoycGpWNkJ4aHNfa2hyd3hiQkFFYU0yeWJVaUVaRjVHR2tnMnc5M21mMldxc2xzdw?oc=5",
+   "actors": [
+    "SL",
+    "UAE",
+    "IL"
+   ],
+   "others": [
+    "Saudi"
+   ],
+   "dyads": [
+    "SL-UAE",
+    "SL-IL",
+    "UAE-IL",
+    "TRI"
    ],
    "types": [
     "threat"
@@ -2512,6 +2599,27 @@
    "title": "Somalia reaffirms rejection of Israel's Somaliland recognition at Doha Forum - Türkiye Today",
    "source": "Türkiye Today",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOXNEU3A2dWY1UzZlZHNlNFZpMUQwSG8tWk9adXhmWTZaNTZZZ24wcUdGYUw5elhPOWYxTDJMTmNFY05GVkkxWmF1Rmd5Qk84R0FRaDE0Y0FTb0JQcTRVdy14dy1pYXNKTklHYmtUZFNpVlJ3UlJRUHNPZF9aTkZjN293MXNFZDlhU01leXhyT3RqSFZvbkItNFZTV0hCSGM3RC05MTJlRU5NNXVOdmtSV0s2Z3V0UUNkWEE?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition",
+    "condemnation"
+   ],
+   "score": -2,
+   "origin": "scraped"
+  },
+  {
+   "id": "d2da9f69850c",
+   "date": "2026-12-06",
+   "title": "Somalia's deputy PM reiterates rejection of Israel's recognition of Somaliland | Africa News - Yeni Safak English",
+   "source": "Yeni Safak English",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPU2FFWEZ2MDRsSy05TXRHV3JHekFreXlSSzI4dUlMUGNFOFFBUEdHbGJ5V0NrdlBzQjF1amJTenhGSjhjM18xVlNkTDhIbXprTkhtT3IzQ3lQbWFqMS10WXZ6ME1lNnE5eVBkaEFVLVdWMURORTFoRFRfS2ZGTnd5YkF1UTJOZDIzLVpyVzZ3aXFZNl90T0pOUjNEOGhZb0hGY2l5Zjg0am0wcElvZ2VLa1hiUlZEUQ?oc=5",
    "actors": [
     "SL",
     "IL"
@@ -13716,6 +13824,26 @@
    ],
    "types": [
     "military"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "845ead1edeee",
+   "date": "2026-01-01",
+   "title": "Israel’s Recognition of Somaliland: A Dangerous Precedent in Fragile Horn of Africa - Politics Today",
+   "source": "Politics Today",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZmxKc0pHZGJ3UjNTWDlZMzJpSEc2TFpmNGhEblRnbTVFSUZsV0tHZGRMVHBwczNvNVFZYzRsNEt3YW1WaXdtbXRCc2JwY2U4aTRmdUhxRlI1M2R4WlJyME9tNXlKR3VPSGVRaWFZMXo0YjJnRWRmeEJUb1ZDeUpJLWhaVnc0UHlkV0ZfTE5qeUk4U19kc0xsNnEyUC1LOWhSSHhjSlpfR3d3UG50?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
    ],
    "score": 0,
    "origin": "scraped"
