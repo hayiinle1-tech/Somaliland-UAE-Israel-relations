@@ -1,6 +1,82 @@
 {
- "updated": "2026-12-24T11:29:02+00:00",
+ "updated": "2026-12-25T11:31:47+00:00",
  "events": [
+  {
+   "id": "905569d88a95",
+   "date": "2026-12-25",
+   "title": "One Year After Israel’s Recognition: What comes next for Somaliland? - Addis Standard",
+   "source": "Addis Standard",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORWx2SV9Jck1fd1RSNHJXenFmeGswV3ZfSlZYQ1g0RWU1d2hjS3hfOEh6eGtpbm1JazRDYmpZaWx0UzhDbnp2VVJwLW5jUXNOUTloSXZncGh2dVIwY3BmNUtEWlR6RE5QR2hMX1AxcTdRdFd1Z1o1Ukkya3JObDV1ZFNXZFlucTUtcFcwaEk5MVZ2S3g3YzM4?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "c709927ef852",
+   "date": "2026-12-25",
+   "title": "From diplomatic gains to economic ruin: The winners and losers of the Hormuz crisis",
+   "source": "middleeasteye.net",
+   "url": "https://www.middleeasteye.net/news/diplomatic-gains-economic-ruin-winners-losers-hormuz-crisis",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [
+    "Houthis",
+    "USA",
+    "Egypt",
+    "Saudi"
+   ],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "diplomatic",
+    "military",
+    "economic",
+    "condemnation",
+    "threat",
+    "external-pressure"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "cf61e7c165ae",
+   "date": "2026-12-25",
+   "title": "Why Egypt cannot afford to gamble on Sisi's promise to leave in 2030",
+   "source": "middleeasteye.net",
+   "url": "https://www.middleeasteye.net/opinion/egypt-sisi-2030-vice-president-military-transition-economy",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [
+    "USA",
+    "Egypt"
+   ],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "recognition",
+    "diplomatic",
+    "military",
+    "economic"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
   {
    "id": "d42dbe4efd17",
    "date": "2026-12-24",
@@ -78,6 +154,26 @@
    ],
    "types": [
     "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "0d968176963e",
+   "date": "2026-12-24",
+   "title": "Somaliland declares annual holiday marking Israel recognition - The New Arab",
+   "source": "The New Arab",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSkFPOGxmMThndV9UYkNpQUN1U1hBRjVoUzU1U2syb2hhMGlzTmhzdXpDR3d0SnRiMkZmWFV4Wjg0X0UteGl5N000SHBweWw1dkFTbEpBUkx2Rk5aamhua3FqSnRlU3dwaWd5b2tKWDZ5OGYyb3BYdzVOdi1tcFJnNXBzRFNrMTZJU0FvUFpjc0FFZnRD0gGaAUFVX3lxTFB1U1E5d2JsbDFUaVpIZ2M4cVBENk1jQVMySFVhR0RUOTBWQTVvY2VRSHlaQXBLeTNrbUt2TmZyMkdIWTg5LXVoU2FCbGVrV1pGWGY1M1pndkFiY3dKOXpzSXhYTFBRODNRaXU0VjRDNVNpa2ZGbUF6X2ZJNThsYkhTUmwzcG1URVBMdWExWXcycjhibTg0bUtUaVE?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
    ],
    "score": 0,
    "origin": "scraped"
@@ -4133,6 +4229,27 @@
     "external-pressure"
    ],
    "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "fe285123f44b",
+   "date": "2026-11-16",
+   "title": "Somaliland detains five Americans over alleged national security threats - The Jerusalem Post",
+   "source": "The Jerusalem Post",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnMzFoZDNtaE91VmRZWTFaSm9MNDRhc21FMjk0NW1FS19XR0pKVGVGbGNnRGM0YU1yWlFYZEliNmNRWm9Hbk1OVzdZaUk2RDZ3T3dPT1JsbENhZUlxbE9F?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "military",
+    "threat"
+   ],
+   "score": -4,
    "origin": "scraped"
   },
   {
