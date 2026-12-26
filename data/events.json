@@ -1,6 +1,95 @@
 {
- "updated": "2026-12-25T11:31:47+00:00",
+ "updated": "2026-12-26T10:58:57+00:00",
  "events": [
+  {
+   "id": "4e94ce462f7a",
+   "date": "2026-12-26",
+   "title": "A year after recognizing Somaliland, Israel has more to do - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUHh0czhBZG9VYlhtSFkta0xCYVRjUVdib0c5X3NrSUxicV96eVBYR1VTMGU2V1FzcVo4LUlueEZaM3UxRURnUmVYSUlZdUZJeEFib1hTcTM3UmlUOXNiUTc2b0I4NmNwRHZLTTBlU3RVOEpLaV9sUXYtNGxGa0ZGbVBtNkpxWE53R3Q1YVltdjhJdmEw?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "af3b613ab1a1",
+   "date": "2026-12-26",
+   "title": "Beyond Recognition: Confronting Antisemitism Through Education in Somaliland - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOb0RpblZYNGlXc2ZYZjdMQTEzRklGYXBVZ1BEdjRMRTVBanNPTVVHSEZfekJXMld0N3ZEMVpyRXozTTNNcUFjWi1PejlyeEpfMkg4eHRoT25UTndJTENZaVhJa2d5TmNCaVJRV3Y3d2E4TTlqT21qUjJkZ0VhRFNodFlZRkJqYkc4VnZkOXJnaUdaakhHVTJleDFjekJzME9JV0lEejloM01SWVVU?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "8447952f106b",
+   "date": "2026-12-26",
+   "title": "Somaliland marks first National Recognition Day - Channel Africa",
+   "source": "Channel Africa",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQWUyVTZSVjY5dHB0WEJlanZZQjBXODBzLTdWaFU4V0lla1JYd1U1UU9lQzlxeXhtTEpoV2dMN1hfbEF3YjJhbW1ndkFlOE5iTVR3Zko3OWg4WURBYXFkZ0x5aW9fX1dSUXhOcGs4QXRVS1JqRGk5bkxoaG12QW50S0RWd2M3aHA2VWhJVXRjS3ZOZ1plOEJCQi1hcGZhR0Ez?oc=5",
+   "actors": [
+    "SL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-only"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "852fcad18fdf",
+   "date": "2026-12-26",
+   "title": "Sisi initiated contact with Eisenkot with the hope of strengthening Israel ties, sources say",
+   "source": "middleeasteye.net",
+   "url": "https://www.middleeasteye.net/news/egypt-sisi-initiated-contact-eisenkot-hope-strengthen-israel-ties-sources-say",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [
+    "Ethiopia",
+    "USA",
+    "Egypt"
+   ],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition",
+    "diplomatic",
+    "military",
+    "economic",
+    "condemnation",
+    "threat",
+    "external-pressure"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
   {
    "id": "905569d88a95",
    "date": "2026-12-25",
@@ -73,6 +162,46 @@
     "diplomatic",
     "military",
     "economic"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "0825152e99c9",
+   "date": "2026-12-25",
+   "title": "Israel and Somaliland: A Year of Relations Deepens Horn of Africa Crises - ASHARQ AL-AWSAT English",
+   "source": "ASHARQ AL-AWSAT English",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTHQ2d2JNdU9Hd0dXbnhfLWVuSlV2RW40eUkwNTdMbHBvZ1VhTnp2cTN1cWhHMDlmemtmaUVhY3ZQbnBsb3dKYTlvZ0JsZUw2cnJOWXExQWl3MzNXVFlNdGJ2OGVzcXVEbE42VVZWR1haMlBqcGxJX1k4YzRmejRtTldpTV9rLVU1ME81bFo5ckFIdUpnMmZUa1NjaVA0UnQyY1RIajdxVWxiSmc?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "ee0dd3980f50",
+   "date": "2026-12-25",
+   "title": "Somaliland marks Israel recognition as wider bid stalls - Somalia Today",
+   "source": "Somalia Today",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUElpSHRRVHpicU44MFhvQlQ3cHBjYV9JZTNsUThIYlNDc3hBMkVlX0JWLU93ZE1lOXRZRDF5U3NoMHlGbTg4d2JPOXVGal9CY0MxMzNzZHJSMEQ2dXVDOGFpbWQ4YnpmY2g0Rlh1UTMycnNpcUxiQml3c1phZHRhTTJiZzZCdlUyVXhsQnRBa0Ywbm5MSUloaEpwMjBWQ1ZSRnZF?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
    ],
    "score": 0,
    "origin": "scraped"
@@ -676,6 +805,26 @@
    "origin": "scraped"
   },
   {
+   "id": "9741a52cfe6f",
+   "date": "2026-12-20",
+   "title": "Somalia demands UAE withdraws Somaliland envoy - APAnews - Agence de Presse Africaine",
+   "source": "APAnews - Agence de Presse Africaine",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VVnEtSUNvVWVBTEYybDBSTjBaZnpLUUhtaWpTbWwzeVFMYmZmTzR3N0YxUlRGbWU4dURlZmNwSnhKM29OT2hBQVBuV05vbjlsTFBhY1dHTkp1SzRqWUtMb3lzQktPMVJFOVRMUDZ6dll3NjlNSEE?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "dff20c727762",
    "date": "2026-12-19",
    "title": "#Video_News :- #Somali deputy speaker accuses #Ethiopia, #UAE and #Israel of interference as foreign minister says government shared evidence over Southwest conflict watch - Facebook",
@@ -898,6 +1047,30 @@
    ],
    "types": [
     "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "9a182383cdb2",
+   "date": "2026-12-19",
+   "title": "Eight months later, UAE follows Israel by naming ambassador to breakaway Somaliland - Tehran Times",
+   "source": "Tehran Times",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ3pud1l2bl83MDVfXzg2aVJTMWJkbzdMckZkMHNMRzlDUm9vVnlKNXppQmZQWEJvN0FiMWg5RWk5bEJfS1U2YWhwREp3Y3phWmdwSEVPRVpDRGVibEMxWVFBTlRHYlU0Y013dWRJSlgyTXVMRzJlLTVQNV9TWGs4LVRzQU9XRnIySzc0NGRLa3BoSmFEUElCdlY5NExsUnhnTWhKZlJn?oc=5",
+   "actors": [
+    "SL",
+    "UAE",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE",
+    "SL-IL",
+    "UAE-IL",
+    "TRI"
+   ],
+   "types": [
+    "diplomatic"
    ],
    "score": 0,
    "origin": "scraped"
@@ -5800,6 +5973,26 @@
    "others": [],
    "dyads": [
     "UAE-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "f0234a41b908",
+   "date": "2026-10-19",
+   "title": "Somaliland Israel's invisible diplomatic presence in Hargeisa - Africa Intelligence",
+   "source": "Africa Intelligence",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOS01LUWlyMHQzM01JNVJ4ZWU0d05rVDV0ZkE4MXlZdHN0MllybkxTNnFhdHZ1XzVsNFl0bkJmTzd4Uk45SkVOTGZJdW9YVm1LX0tvWTR3N2o1ekdLWVdfTjZBOU9pMlpuc0JsaXZ5SDM4dzdFOGNmcUR6cDRFMkZyeVdkTzRmS2xQdVZLQVB1cXA1am1KeUlMa2VobzhlTm5xOXZabDREWXFtTC1YYnRWZ2RJUkpNZlRreXVMS3JEQzduN2VwNnFjUnhLS1JFMDBpV1d1Zg?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
    ],
    "types": [
     "other"
@@ -12386,6 +12579,27 @@
    "date": "2026-01-28",
    "title": "Israel Recognizing Somaliland Could Lead to IDF Base There - Defense Mirror",
    "source": "Defense Mirror",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWGZYY1kteWo1QnJZTGptSEp2dHJfMm5aM0o0Y0I1NWkwQ0dlZFBveGNFcXpKNm5zUHlEUGxQbVBWSzhoUFl6eS1lOFd2TC1KTW9ZWkk5RUFrclpXbjNEeVVDVG1vRlBEd1pVRWRpdmswVFF1Sk5yMXVOMU00VUxRQW1Mdk0xQnBPdTBoZWotbC1STS1BTldJZHh5RQ?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition",
+    "military"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "6ecda470a84f",
+   "date": "2026-01-28",
+   "title": "Israel Recognizing Somaliland Could Lead to IDF Base There - Defensemirror.com",
+   "source": "Defensemirror.com",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWGZYY1kteWo1QnJZTGptSEp2dHJfMm5aM0o0Y0I1NWkwQ0dlZFBveGNFcXpKNm5zUHlEUGxQbVBWSzhoUFl6eS1lOFd2TC1KTW9ZWkk5RUFrclpXbjNEeVVDVG1vRlBEd1pVRWRpdmswVFF1Sk5yMXVOMU00VUxRQW1Mdk0xQnBPdTBoZWotbC1STS1BTldJZHh5RQ?oc=5",
    "actors": [
     "SL",
