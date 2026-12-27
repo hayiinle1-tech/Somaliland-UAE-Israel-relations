@@ -1,6 +1,75 @@
 {
- "updated": "2026-12-26T10:58:57+00:00",
+ "updated": "2026-12-27T11:10:39+00:00",
  "events": [
+  {
+   "id": "13aa15748092",
+   "date": "2026-12-27",
+   "title": "Beyond Recognition: What Somaliland Has Gained from Israel in One Year - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUkg4Z1JFM05qem1pZDJFQUE2Sm5uRFlvR0Y4aEpIbW1yTm5wckRNb1hDd29TOUV4ZU5NSlV2MU11VkNNeklNVl9YaXl2MXhoUFlJazVLOW1mM0twY1p6SVhBZERMVjVXVGVCTmFmdEwwMkFiR3BZRjRKTVhGYjc2V1YwUzRncFdPaFlnUl9oRk9oXzBiV3MyV1hYaTc4dURlNEpkMg?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "fa00c8436624",
+   "date": "2026-12-27",
+   "title": "Is the United Arab Emirates Finally Dancing to Somaliland’s Tune? - Middle East Forum",
+   "source": "Middle East Forum",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZXlsMnNQQlZtMXdpSGFrckstdXNjWk9OaEhQZTlrVnFKbkhmM2ktUURVMWNVaUw1UkJDcm5BLXZsTzEzTTZlTWZvZzJyc2hpRnQ5ZW5TUy1PZjNNTjlyUVVyQWdaS3dXQ1lsdjhOYjlzS1dRTWg3cExYbmV1cnpJMHY4SXJaQURJMEVidDNsTVM1TEd3UnZPU2wzR08zaGNLdWc?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "2975cd24f7b0",
+   "date": "2026-12-27",
+   "title": "Turkey shielded Hamas chief from Israeli plot in Netanyahu's final weeks, report says",
+   "source": "middleeasteye.net",
+   "url": "https://www.middleeasteye.net/news/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report-says",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [
+    "USA",
+    "Turkey",
+    "Egypt"
+   ],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "diplomatic",
+    "military",
+    "economic",
+    "condemnation",
+    "threat",
+    "external-pressure"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
   {
    "id": "4e94ce462f7a",
    "date": "2026-12-26",
@@ -86,6 +155,125 @@
     "condemnation",
     "threat",
     "external-pressure"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "4201d3601fad",
+   "date": "2026-12-26",
+   "title": "The Blogs: A year after recognizing Somaliland, Israel has more to do | Burhan Adam - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUHh0czhBZG9VYlhtSFkta0xCYVRjUVdib0c5X3NrSUxicV96eVBYR1VTMGU2V1FzcVo4LUlueEZaM3UxRURnUmVYSUlZdUZJeEFib1hTcTM3UmlUOXNiUTc2b0I4NmNwRHZLTTBlU3RVOEpLaV9sUXYtNGxGa0ZGbVBtNkpxWE53R3Q1YVltdjhJdmEw?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "64c556761bf4",
+   "date": "2026-12-26",
+   "title": "Israel's Somaliland recognition must transcend Benjamin Netanyahu and Gadi Eisenkot - The Jerusalem Post",
+   "source": "The Jerusalem Post",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9aSmFsM0FERVNTaGxLMk1uc0JOcDhLUUhhMDVUQWZUZlFKQ3BsdEdmM0piYVNQenJYRXFEaDdVYnZvR2ZyM3N1V3RhOE5rV2RBTXJ4WDlvYw?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "ac41e5ff5ff1",
+   "date": "2026-12-26",
+   "title": "The Blogs: Israel-Somaliland: Brothers Who Found One Another - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTEpmUUtRWUNxVERneks5UmxFb2k5dkpSNV8zLU4tVTdGVExWZGtva0dTZHo4ZFNxQ25QVldiV1NqU2Y1aVZjSkd1dm56MWh1Sl9PTmpMSXpCcXV5MmxlZEJWVXdMdFYtZlRoX1p1NG53T09UQlZBUU5ZYjFSOVlIUC1aZmVLWDB2?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "831f70d6e861",
+   "date": "2026-12-26",
+   "title": "Somaliland Marks First Anniversary of Recognition by Israel - Dawan Africa",
+   "source": "Dawan Africa",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQjdnVWRRTEtGUV9nb1F6eFIzc09NcDNzZlVMVDdCcllDTDQ2bnVjVmtva0dsd1hLOUszQmJmSWlxdlFJWGFhNG9fWHlPSjM2dDVFMDdvM0hWTmJuZzJCT25jb3RyUHVRWkZtRHRldy03cGRTS0FIRnUtNnVBUDlPSUY0cWJaZXA0b3pQcUI2ckdmaFk?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "c37afb0a54e8",
+   "date": "2026-12-26",
+   "title": "Indonesia and statehood questions: From Somaliland to Bougainville - ANTARA News",
+   "source": "ANTARA News",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcUpFbDhWc2ltSTVLQkNYYXVxck0yaUpxREhXRGVZaVltQXN0ckNzZ0VYdXFCbkFCaDlEM2FJOGl5YVNOWUhKQTB2UG42SmEwOHROWHlGUVZCejI4MWNESXZ4QzNWVzRlTTVONkl6bDJteGVPSXFGOEoydzdXaWVsUDh6aWUyY09FZFZmT19LMlVqVUdmTjVJVkxjQkRqeFItOXpXRU130gGrAUFVX3lxTFBUTE5zbEROdEQ3NHJMdFoyU3RTOWFKSUhBWlhEclZZWTl4NVMwOGRiQ2gyY2F3YWlnVjVmeks2em1jU3dZR0pScjdwSmx2S2dKem1RSFRPNlliLUhFcndSQUgwWnZfTHJLNFJ5dHVva3c1TThRYjVvUFhBNnFaUXdELVpfaFRXU2NEZ1lISVowcnZNQ3RxbV9MbWVvY2ZmZWUyUmRoR3RBVEpxQQ?oc=5",
+   "actors": [
+    "SL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-only"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "559d16efe052",
+   "date": "2026-12-26",
+   "title": "Somalia: Irro Says Self-Declared Somaliland Is 'Not an Enemy to Anyone'",
+   "source": "garoweonline.com",
+   "url": "https://www.garoweonline.com/en/news/somaliland/somalia-irro-says-self-declared-somaliland-is-not-an-enemy-to-anyone",
+   "actors": [
+    "SL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-only"
+   ],
+   "types": [
+    "recognition",
+    "economic"
    ],
    "score": 0,
    "origin": "scraped"
@@ -9581,6 +9769,26 @@
    "origin": "scraped"
   },
   {
+   "id": "4ed436a86144",
+   "date": "2026-06-19",
+   "title": "Israel, Somaliland Recognition, Electoral Structure, and the Transformation… - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTDdlR2VXbzhKTFl1VWloWkRlXzFGVFA1dF9xV2IyYjdZUkdTeHotaXhMV01GaFhSS0JHZVBKQWd5ek5uNHZRUjFKUWYxTWVqNmxUOTdFSGh6ZTBIV1FZSFBPY0Jack5RdU1KbkFGS2prblhKbk9UVk5BTEplWFhtU0dqZFFfc1RLczRjdkNNRE1PeHVJMVI1emE0aGx6UVNISnU0TV8wQ2M?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "52ab7ea99b83",
    "date": "2026-06-18",
    "title": "Somalia warns Israel against meddling in Somaliland - Al Jazeera",
@@ -11050,6 +11258,25 @@
    "origin": "scraped"
   },
   {
+   "id": "bb11d3af82f4",
+   "date": "2026-04-27",
+   "title": "Somaliland: the long road to recognition - IRIS - Institut de relations internationales et stratégiques",
+   "source": "IRIS - Institut de relations internationales et stratégiques",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB0enFJSkRUWUlYNmF1dnBqSjVRazQ2X05Ma0hvOHZrZE50T1hwTUJjTjJESmcwbzhSMVRRSWhjd3pIMDJvcjNXSlhtaFdkTWx4aEt5c1BIRUtjRFRzblA0REsteW1aWnZMOFdNbkZGZGlKVmxQTFZMZnBWSQ?oc=5",
+   "actors": [
+    "SL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-only"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "b014ae729b03",
    "date": "2026-04-26",
    "title": "Israel Appoints First Ambassador to Somaliland After Recent Diplomatic Ties, Approves New Envoys to Singapore - Haaretz",
@@ -11108,6 +11335,26 @@
     "other"
    ],
    "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "db0fb8e66777",
+   "date": "2026-04-21",
+   "title": "How Israel recognized Somaliland - مدى مصر",
+   "source": "مدى مصر",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNalhreHlscER2S0dzbks4TjlaTnJGai13cVp1LXQ4bk50VVdJOWdMdDNwSWZTQWsydlplNURsbVVkOGN1WDBTM0gzRnJCLXhNSWhRZ1ZOR09MbDdMZHNqX2hfdFN4YThWRjVzR0cwR2x1WmR5c2RwdDdKVHpya3NUVGxXZHpBbGpuMXRuRWhZbE1wUTg?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 2,
    "origin": "scraped"
   },
   {
@@ -11234,6 +11481,26 @@
    "origin": "scraped"
   },
   {
+   "id": "358b34a63dd7",
+   "date": "2026-04-03",
+   "title": "Mohamud tightens grip after Somaliland recognition - GIS Reports",
+   "source": "GIS Reports",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zbEMtNTZYS2I2X1c4Ym5OZFNrMVplOXo5d0NzRTZuLXJZYlZaaE1Ib1A4SzA1R2ROejJIS1lJMWduVGxCaDBhUHhsQXgyQW5BUF9rV0JGWTY2Mkp2Ny1adA?oc=5",
+   "actors": [
+    "SL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-only"
+   ],
+   "types": [
+    "recognition",
+    "economic"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "b14ec0193b89",
    "date": "2026-04-01",
    "title": "Berbera as a Gateway: Unlocking Trade Between Africa and Israel - The Times of Israel",
@@ -11249,6 +11516,26 @@
    ],
    "types": [
     "economic"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "00e2219b088d",
+   "date": "2026-03-19",
+   "title": "Recognition Looms for Somaliland: Strategic Implications in the Horn of Africa - Military.com",
+   "source": "Military.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdWgyTGc5cldfMmJTNGlRb0VTWkY5WmNLNzFodWszN2VOYU9COFRHZ0JFOTU0TXZ1dnM1OU5SUHhWSE5BeXBtZC1wSHIyX3hpSTRyeTMtcVVSYWVYeXlTVnpJRU52c0VLSjNudUVuLTZVSHhnMDhrUl9GSnQzVzU4V3k0Q18wMDZrQUtFLTN4Mmt1a2trNzlyamhKS1RRRjR4Wnk0bHlRWjdiQUJaYlNvV3VGMGFGZw?oc=5",
+   "actors": [
+    "SL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-only"
+   ],
+   "types": [
+    "recognition",
+    "military"
    ],
    "score": 0,
    "origin": "scraped"
@@ -11291,6 +11578,28 @@
     "military"
    ],
    "score": 2,
+   "origin": "scraped"
+  },
+  {
+   "id": "50d8afaad98d",
+   "date": "2026-03-16",
+   "title": "Israel's Recognition of Somaliland: What Are the Implications for US Foreign Policy? - FPRI Events - Foreign Policy Research Institute",
+   "source": "Foreign Policy Research Institute",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY04wOG5OV25TZFpPNUp2RDN4TWRERkhZaU9GcE9nTm1MNXRVV2Y5eXdOM2h3Y2VudUVrbTYzN0xRMHhMUEF1MC1uNTRtSGRpb1M1SElwSGZwcGhNT1BOa2hHUEhsTXNzR1hyeUZ0UjQ3Ynk5Rmt3SWg3VlFIeXF0MjVwTmlyMHR2LW1malgyUlNSSFhpZU1GZ1QxWXRweUIxV3QxTnppQzlDdWdQQm5sMmdscDA?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [
+    "USA"
+   ],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
    "origin": "scraped"
   },
   {
@@ -12099,6 +12408,28 @@
    "origin": "scraped"
   },
   {
+   "id": "29ca1b8096cc",
+   "date": "2026-02-25",
+   "title": "After Israel’s Recognition of Somaliland, Will Trump Follow? - Inkstick Media",
+   "source": "Inkstick Media",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ18yUDVBaVF5VWxCbk1yTTVDNXdOa25oUGdSV2UzZjRVNnN5X3VnWFpFcjBwNFhSSWI0ZFctdHdXZUhabXdOQTJMcTV6bFZfdFkxcDNHSG1UbDFiOUl2SS1xUkhpOEhvdXBVWDNZZEk2Q0pKOV9SS0U1bjVOTU12blp2YURGZ0RBcExqNA?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [
+    "USA"
+   ],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "36c3d060f17f",
    "date": "2026-02-22",
    "title": "Seeking recognition, Somaliland minister says US can access its minerals, military bases - The Times of Israel",
@@ -12230,6 +12561,28 @@
    "origin": "scraped"
   },
   {
+   "id": "ca2043418ef6",
+   "date": "2026-02-17",
+   "title": "Turkey's Erdogan says Israel's recognition of Somaliland benefits nobody - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdTJjMWd3c3V5ci0zRWlCbkNhMHp3RGRsNHJueXVhSldocm90WWFVRG5fMEliSDJOTkk1UFdMNVRLVTZmNjNKWnBaYUc2YllCN3c2b192WEdRbzM4MFJucjBKR01qZ0xfVTlDZ2MwbHpwNTdFVXpfcGtXWFhXTXRZeDV3MVJ2c1RPWTlVSXRtNmFtUGMwRHl6dUs2N21ubHBhYXpDbEJfWUd1MkZsTHNEQ1g4OHJfbkFBaWhTZWFB?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [
+    "Turkey"
+   ],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "seed-2026-02-15",
    "date": "2026-02-15",
    "title": "Somaliland appoints first ambassador to Israel (Mohamed Hagi)",
@@ -12267,6 +12620,28 @@
     "recognition"
    ],
    "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "4151a0cfaca1",
+   "date": "2026-02-13",
+   "title": "Why the US and Its Allies Should Follow Israel’s Lead and Recognize Somaliland - Hudson Institute",
+   "source": "Hudson Institute",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLVlCZlFSNGVXeC1QaXBWMW9MaVhuNWQzWW9CRjljT0xxTmxYbnZOTEtKNVdYZjhxRlRnZ2lIcTRYZ1ZZcWhtNjRtcmpfdFpxZkJSdXZMblluVXRHUkE5NTZVRkdBRTdxQnpMRzVGN2kza2NxdlRQa251RmJZbVd0UmswQThySGRRY3NkNVI1TjNPY0JjQXEyQ3NNZlFSNGxmajVIa3lSbk8tTGVBRnhGX3dHa1B4NWNLTnc?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [
+    "USA"
+   ],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 2,
    "origin": "scraped"
   },
   {
