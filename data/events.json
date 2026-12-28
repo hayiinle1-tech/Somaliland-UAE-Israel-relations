@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-27T11:10:39+00:00",
+ "updated": "2026-12-28T13:06:54+00:00",
  "events": [
+  {
+   "id": "d124cbf3f77e",
+   "date": "2026-12-28",
+   "title": "Somaliland President Irro Pardons 681 Prisoners to Mark Recognition Anniversary - Mereja",
+   "source": "Mereja",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9Gc1ZvVllyOWN5MHJhMXdJVXRCemc3S3ZLeVp6aXZ2Sjh4eTk1UXFHWGlrX2pOc0pNZVh4Ym1ucGZTc294MWc?oc=5",
+   "actors": [
+    "SL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-only"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "14101dadb509",
+   "date": "2026-12-28",
+   "title": "The Hargeisa Investment Pitch: Deals, Diplomacy, and the Limits of Unrecognized Statehood - FTL Somalia",
+   "source": "FTL Somalia",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLWMyZFAyNzJHZVNxNF9IMnpmOTdTNHpQMElMVGlRemw4TEpKc0dHWGczTHpBSW1PaE5tSlczUV9KbXBMclpjajlkbmRKaTFhUjFrd1hoRWowZDI5OUVnVHZnRzFuejZHVjNSUWVqQkZmSkFQcjhfdHY2WEZsSGRsQWtqWDFXWDRyUWFhbkc1SHhVZTVPejFYVm11dnlVbHJYVzBlTGZpQkhJMl9pd2JR?oc=5",
+   "actors": [
+    "SL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-only"
+   ],
+   "types": [
+    "recognition",
+    "economic"
+   ],
+   "score": 2,
+   "origin": "scraped"
+  },
+  {
+   "id": "ef8e3fcac8c8",
+   "date": "2026-12-28",
+   "title": "From Historical Sovereignty to Diplomatic Recognition: Why Somaliland’s future cannot remain hostage to Mogadishu - Addis Standard",
+   "source": "Addis Standard",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaTJFNkhTdlYtWW9qZGthN2RRYUpRcHV3N0Uzb0RWRDBTcHZwMm5GLS1feEpEMHRETkJVRnZ3TUVmeGRnY2lHOGU4TmtrOXJmYlFmSk8yOXYxM3o2RG5HUS1HdFI2MGVlRWltczZ1a1FfVC1qQ0U4dWNCaENEMHNVaXBGZmYzNUxDOWg4N2p3UkJHWlZGOFplUERWekpDclRXeHFIR3VoSExYaS1mNFNiVmRRamdUYzhMZ3NpczVISDl4Q1p2WWhiWFZYOVFnMzhGYWprdQ?oc=5",
+   "actors": [
+    "SL"
+   ],
+   "others": [
+    "Somalia(FGS)"
+   ],
+   "dyads": [
+    "SL-only"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
   {
    "id": "13aa15748092",
    "date": "2026-12-27",
@@ -66,6 +126,89 @@
     "condemnation",
     "threat",
     "external-pressure"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "eefbf6743b4c",
+   "date": "2026-12-27",
+   "title": "Israel pressed to defend Somaliland as China backs Somalia over a move that angered Beijing, Turkey sends fighter jets and Egypt readies troops - Business Insider Africa",
+   "source": "Business Insider Africa",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMkxvRElTT1RpYVBmdUNJYUluT2ViSmxqYnktZkowTEFuNkJLaEQtSmVLVndHRFNtdElqamJDTnFUaGFCR0dIdk9zQl9nNkNNM1d6ZHg2bkQzbm9OSHBOTkZ2c3drbmxROHBha29fWHlNa2Rjem1LYVdaTXcwa2hzRHVjcFZxQ2ptOXdPZWRqVEhNT3g2WmFVckNCOG9DYnRkWDZodV90T1pWbk5PM25iUW9yNmhmM1JxU2poN0U0ZlZYeVQzNzNiR3dudER4UTFJaWc?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [
+    "Turkey",
+    "Egypt"
+   ],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "military"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "364ead09619d",
+   "date": "2026-12-27",
+   "title": "The Blogs: Beyond Recognition: What Somaliland Has Gained from Israel in One Year - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUkg4Z1JFM05qem1pZDJFQUE2Sm5uRFlvR0Y4aEpIbW1yTm5wckRNb1hDd29TOUV4ZU5NSlV2MU11VkNNeklNVl9YaXl2MXhoUFlJazVLOW1mM0twY1p6SVhBZERMVjVXVGVCTmFmdEwwMkFiR3BZRjRKTVhGYjc2V1YwUzRncFdPaFlnUl9oRk9oXzBiV3MyV1hYaTc4dURlNEpkMg?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "045ee6a11ae3",
+   "date": "2026-12-27",
+   "title": "Somaliland Pardons 681 Prisoners to Mark Anniversary of Israel's Recognition - Dawan Africa",
+   "source": "Dawan Africa",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbTcyYkxoTXlUVnNXT25SZnhRUjVkcmdfdU5ITkgyaFNwWU8xZ3FLaUh1M3c1dEhWNXowbEtTa3BVYnU0VUpfWWNNelpPR3BDSUstQWRxV0NKLWlCa3hFcDhITDV6NnFIZUhHbDRRX2hVemFHeG42SEhrN1k2bnVGdUdNUnk4d0p0YnBVQkJMVzZNUlpsRTZONjBwSHl4MXV6WXBwTmw2T04?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "0635399ed533",
+   "date": "2026-12-27",
+   "title": "Madaxweynaha Somaliland oo aqoonsigii Israel dartiis cafis ugu fidiyey 681 maxbuus. - Horseed Media",
+   "source": "Horseed Media",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVGN6czFLREt0VGl0QkpBa0JLTVdBQWp4UHJocjNBOU5YYkgwWTlIZmdoaHR5STZiY052ZW8xYmNydUhNcGFUTVF3Rms3dVV2a2toeG5mdnd0ckRWVHF2UkFqaXc1WlIwTjg4c2xZYlZvZ0hxMlRoc2Y1T01qY1dLa2xUT2EzMFJEeWEzenB3V2d6aHhXbi1GTmljMkF3VV9jWFk5UFk5d1NHazJxV0pvM1VfZWdpQQ?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
    ],
    "score": 0,
    "origin": "scraped"
@@ -5176,6 +5319,28 @@
     "condemnation"
    ],
    "score": -2,
+   "origin": "scraped"
+  },
+  {
+   "id": "75043eaa583d",
+   "date": "2026-11-04",
+   "title": "Trump Lost Congress. Somaliland Has Not Lost Washington - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcTR0VUNQZkxISmhZaDZFNHM4cHZDUU5ZcjRnWmJsTnd1aDNNd3pnd0lma2o3ZFdwcDNkejNCS0o2THMxdm8zREE2NnBUZE11dUVBQU1ORnB4S05XaGhlM0NSUndtY19OWnBlb3BfM053WnpYS21RUlhobkZnc2RjUTJPd28yYTNpSEJQVmJ6NDY?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [
+    "USA"
+   ],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
    "origin": "scraped"
   },
   {
@@ -15812,6 +15977,26 @@
    "others": [
     "USA"
    ],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 2,
+   "origin": "scraped"
+  },
+  {
+   "id": "bddd5c8fb0df",
+   "date": "2025-12-26",
+   "title": "Israel Becomes the First Nation to Recognize Somaliland (Published 2025) - The New York Times",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUExTM0IwMjFyUm45V1RwbFVBUzY4QmptWlpscVRzM1NjaEFrdGdzSkhqdUxDOW9jNWNxWEVfajFacmU3Sld5XzltMV9rRVgzdGhsc1ZkV3R4WnM5ZXFjTzRoNWJXbEU5ZmpxajZhcExSaE9IWmNpMDVYMjBkVHJ0Vm5PR2s1T3BFejgzaw?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
    "dyads": [
     "SL-IL"
    ],
