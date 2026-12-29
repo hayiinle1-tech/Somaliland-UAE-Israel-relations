@@ -1,6 +1,68 @@
 {
- "updated": "2026-12-28T13:06:54+00:00",
+ "updated": "2026-12-29T12:33:00+00:00",
  "events": [
+  {
+   "id": "e2bf9d11d141",
+   "date": "2026-12-29",
+   "title": "Hamas leader Khalil al-Hayya not moved to 'fortified' Istanbul site, Turkish daily disputes BBC report",
+   "source": "middleeasteye.net",
+   "url": "https://www.middleeasteye.net/news/hamas-leader-khalil-al-hayya-not-moved-fortified-istanbul-site-turkish-daily-disputes-bbc-report",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [
+    "USA",
+    "Turkey"
+   ],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "diplomatic",
+    "military",
+    "economic",
+    "threat"
+   ],
+   "score": -4,
+   "origin": "scraped"
+  },
+  {
+   "id": "b88011ad3155",
+   "date": "2026-12-29",
+   "title": "Middle East Eye's picks of the year 2026",
+   "source": "middleeasteye.net",
+   "url": "https://www.middleeasteye.net/news/middle-east-eye-picks-year-2026",
+   "actors": [
+    "SL",
+    "UAE",
+    "IL"
+   ],
+   "others": [
+    "Ethiopia",
+    "Houthis",
+    "USA",
+    "Turkey",
+    "Egypt",
+    "Saudi"
+   ],
+   "dyads": [
+    "SL-UAE",
+    "SL-IL",
+    "UAE-IL",
+    "TRI"
+   ],
+   "types": [
+    "diplomatic",
+    "military",
+    "economic",
+    "condemnation",
+    "threat",
+    "external-pressure"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
   {
    "id": "d124cbf3f77e",
    "date": "2026-12-28",
@@ -54,6 +116,26 @@
    ],
    "dyads": [
     "SL-only"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "e66ff8e5ae61",
+   "date": "2026-12-28",
+   "title": "Beyond Recognition: One Year of Israel Somaliland Relations and the Road Ahead - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQll1dkZsbXpycHR2SDNpSDV5Z2VpdnRfTC1WM0MwTTVmWk1SVDlZa3RUVDExVHVMay1Gd1dWVDgxeFY2dDdpTE5uQkF0V0hTTkstM3UzQ19PbWtrVjROd25ZeE5YRmhGSzBTdGxxdG8xYTc1VTBTanVPNGdlVW4tU2NKZ1BrN3Q3cVExYk9tTTdhQXFSaWRPVFBsQ3JNa0tfREZtR1M3NmpFOXd6M1lz?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
    ],
    "types": [
     "recognition"
@@ -5598,6 +5680,26 @@
    "title": "Israel’s first ambassador to Somaliland presents credentials in Hargeisa as work begins on an embassy - Mereja",
    "source": "Mereja",
    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB6c0xzVjdKRlAxOUZwTTRxaEJ3UkZMYnZLTVZSUXNVa0RjZGF3Qk9jVHVWdGREQVFRbi11TjZFeW1oenhBN2c?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "diplomatic"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "b396d397950e",
+   "date": "2026-11-02",
+   "title": "Israeli Ambassador to Somaliland Michael Lotem presents credentials - The Jerusalem Post",
+   "source": "The Jerusalem Post",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTcFUzclJHNFNQU0dCSlhuZ3A3eUh3d0lQd2hyQkJSU2xHYThyQUIwWGZBaGNfajJjSl9KWTh3WFdlejVNTUN6cFR0RVpudUtISlctVUIyZXFhcjlr?oc=5",
    "actors": [
     "SL",
     "IL"
@@ -15820,6 +15922,50 @@
    "origin": "scraped"
   },
   {
+   "id": "b6b4cf55e049",
+   "date": "2025-12-27",
+   "title": "Egypt leads regional condemnation of Israel’s recognition of breakaway Somaliland - Daily News Egypt",
+   "source": "Daily News Egypt",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd1NSbzNWdFF4MkJBaElrYWYzR0s1eW1Oak0wVjBRNEFDMDM5X214d2s4V05vT0dhNFJrTTJVOG41LU41NEQ2XzZ3SGZ0Uy12UUFDZThJWkxqNE1MamR6YWthVnQ4dXA0Ull1bGZVbDdnVDYxOFIyMFloYjlFZlVFeHduRE1LVmNraXdTQmNMbWUxSm5mSWRGMWFVYl9xRkFxWEtub0lOTFRBV2d4LUkya21ZbmY0N1VFVnRv?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [
+    "Egypt"
+   ],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition",
+    "condemnation",
+    "external-pressure"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "df85284dfbf0",
+   "date": "2025-12-27",
+   "title": "Israel recognises Somaliland as independent state in landmark diplomatic move - Heidoh",
+   "source": "Heidoh",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOHUwcmtiVmRaTWljR1JkSFVYTmxCRUNtWEtYVTNqd0Q4NjE5MGNvd012NWRtUmxlUVZtaC1vS3VLbjg0SkxYeGZkZjRmelVOOFFzN2F2ZmZYYmdWVV9CZ0VRLTdMWE1PTzlYWmlKSktPUlFsUkx3X3RuSnZLRVRDdnpLdzdXTDNLODU3ZXduOXVWMGtLVVBEdUNITks0cTA4M01FcWZPYkgwNnc?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 2,
+   "origin": "scraped"
+  },
+  {
    "id": "seed-2025-12-26",
    "date": "2025-12-26",
    "title": "Israel recognises Somaliland; joint declaration signed; Somaliland states intent to join Abraham Accords",
@@ -15992,6 +16138,48 @@
    "title": "Israel Becomes the First Nation to Recognize Somaliland (Published 2025) - The New York Times",
    "source": "The New York Times",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUExTM0IwMjFyUm45V1RwbFVBUzY4QmptWlpscVRzM1NjaEFrdGdzSkhqdUxDOW9jNWNxWEVfajFacmU3Sld5XzltMV9rRVgzdGhsc1ZkV3R4WnM5ZXFjTzRoNWJXbEU5ZmpxajZhcExSaE9IWmNpMDVYMjBkVHJ0Vm5PR2s1T3BFejgzaw?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 2,
+   "origin": "scraped"
+  },
+  {
+   "id": "12e1c0f399f9",
+   "date": "2025-12-26",
+   "title": "'Does anyone know what Somaliland is?': Trump signals skepticism over Israeli recognition initiative - Ynetnews",
+   "source": "Ynetnews",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PbklXUnd3d3JROWRCT2FJRXprNXNkakNMTWVTVllrN21nc0JndG11bjRwWWNSelJMUGpnd0dLcmd5RnhGM3RPc3duNjlQMDBaM3JlZGx3?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [
+    "USA"
+   ],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 2,
+   "origin": "scraped"
+  },
+  {
+   "id": "77ec133565d5",
+   "date": "2025-12-26",
+   "title": "Somalia: Israel Becomes First Nation to Recognize Somaliland - allAfrica.com",
+   "source": "allAfrica.com",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rb3pFal9NY3VPdG5uVlFTZ1BnSXVmLWRTa3JycWJ3SFU2VlREc1lueU9kbkwzUW9sVVhxNXFlYVQ1eDhCbUtsN1AtbVZyc0MzNVVRVTFVN0hCTHc?oc=5",
    "actors": [
     "SL",
     "IL"
