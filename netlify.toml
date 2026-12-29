@@ -1,0 +1,9 @@
+# This site now lives on GitHub Pages (free, no deploy credits):
+#   https://hayiinle1-tech.github.io/Somaliland-UAE-Israel-relations/
+# The old Netlify address only redirects there (see _redirects).
+[build]
+  publish = "."
+  command = ""
+  # Skip Netlify builds unless the redirect setup itself changes, so the
+  # scraper's data commits no longer use Netlify credits.
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- _redirects netlify.toml"
