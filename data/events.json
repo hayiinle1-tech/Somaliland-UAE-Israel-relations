@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-29T12:33:00+00:00",
+ "updated": "2026-12-30T11:53:09+00:00",
  "events": [
+  {
+   "id": "51e775c0ab4f",
+   "date": "2026-12-30",
+   "title": "Somaliland ruling party moves to define its ideology a year after Israel recognition - The Standard",
+   "source": "The Standard",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ3ZJQUhBSFBkQmc0dldaUDFpZWlpU2JXaUNvelYyZVg5czZwSmdoSE9oRTI5R043REZZY2dvbU5EZlpZcDl6M2pBWEpsTk5ZNUduaGtNVlhmTTVQTVB6R093X1lsOEU5dFoxbzQ2RXJCcjJDTnBUejNjdVNnYU9FYTczTWZaRlh0T0xDLVZNamJMWGhSVG8xSWVqU191NlcySkV4VURnaC1wSlpna3ZacTZrSmc4MzFIZ0xxT1R1aTlWOUthMUFNakpMRmZQZEszZmZJU09UT2dQZw?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "6c1bd5639f99",
+   "date": "2026-12-30",
+   "title": "News: Somaliland inaugurates direct Berbera–UAE shipping service, deepening maritime trade links - Addis Standard",
+   "source": "Addis Standard",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbXNxeHlpc2FjblF1T1p4NkFfaGpyNHR5Z2hEVnFWcGFoTU1nNFI0cUZiSWx5RVRRbDJoZmcxRVg4WHJPTEpnbzYzR3phek4tLWFtTERKczNZOXpmSy1adWtjRHpHQ21WNkk4MERqWWhRSmpOMkRUZDRCdkJyLTlKbDBxMUtfbWdwWE56S05KQ2ZPTi1pbkxsdllUM2tXUGtYYUxkeXpjd3o4anE3VzAxT2o5MTR1TTA?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "economic"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "7457de5b01ae",
+   "date": "2026-12-30",
+   "title": "Somaliland hatches new direct shipping line between Berbera and UAE - The Tanzania Times",
+   "source": "The Tanzania Times",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUlY0dWV4a1phNFhCYlEtb0h2WDBJYWlyeG5sd21zbDBNYkZrSXpHcGxZeXZ1NGhLRGFTNktXek9CbGJWUnhyTTMtM05vdTBrTnRmbTJjNDlfNTE2M2dGNV84TEdHNkVpYUhFS1A1RWV3QkJ3VFMxV01jVkk2SlA1VEt1TXNYa2VTM1NyZ0NUX1dwUmw1U0R6a0ZJa29PdEpfRmM0anpCdWJ4UU9yTk03U2pn?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "47e7e149c766",
+   "date": "2026-12-30",
+   "title": "Blair 'aggressively' lobbying Burnham to drop UK opposition to Lana Nusseibeh",
+   "source": "middleeasteye.net",
+   "url": "https://www.middleeasteye.net/news/blair-aggressively-lobbying-burnham-drop-uk-opposition-lana-nusseibeh",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [
+    "USA",
+    "Saudi"
+   ],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "recognition",
+    "diplomatic",
+    "military",
+    "economic",
+    "condemnation",
+    "external-pressure"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "b6694f295b83",
+   "date": "2026-12-30",
+   "title": "Cuba denounces US strikes, Israel prepares to join Unicef board and Abu Dhabi introduces new rent rules",
+   "source": "thenationalnews.com",
+   "url": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/30/cuba-denounces-us-strikes-israel-prepares-to-join-unicef-board-and-abu-dhabi-introduces-new-rent-rules/",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [
+    "USA"
+   ],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "threat"
+   ],
+   "score": -4,
+   "origin": "scraped"
+  },
   {
    "id": "e2bf9d11d141",
    "date": "2026-12-29",
@@ -5426,6 +5536,26 @@
    "origin": "scraped"
   },
   {
+   "id": "e06eb16101f4",
+   "date": "2026-11-04",
+   "title": "Somalia calls Israel’s envoy in Hargeisa null and void as the Arab League joins condemnation - Mereja",
+   "source": "Mereja",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE4tUUwzNVREcll0V3ZJLXVUaDZiUGNTNnk5TnlYQmVueE9iYkhnamxsbXFfbEc0Sjk5Zkh5Vlg5YTVya0VjdUE?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "condemnation"
+   ],
+   "score": -2,
+   "origin": "scraped"
+  },
+  {
    "id": "4e9dd737ea8b",
    "date": "2026-11-03",
    "title": "Israel deepens Somaliland ties with first ambassador, testing regional balance - South China Morning Post",
@@ -10480,6 +10610,26 @@
    "origin": "scraped"
   },
   {
+   "id": "ab7e47befdeb",
+   "date": "2026-06-13",
+   "title": "Somalia denounces Israel’s recognition of Somaliland as exploitation - TRT World",
+   "source": "TRT World",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05MERRdm9BRk5fR3pId0h6dTB4UEVqWVQ2T0RtY01xdFFFUWtkRTRJT0VqRk5jLTdMa01yQlJxa0ozc0M4MjhCTDJleWFja2E4R2RwN2k4b0U?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "30b44326e83f",
    "date": "2026-06-11",
    "title": "Somaliland and Israeli Influence on the Eastern Coast of Africa - Sudan Horizon",
@@ -14860,6 +15010,28 @@
    "origin": "scraped"
   },
   {
+   "id": "b1eb2f367ad9",
+   "date": "2026-01-04",
+   "title": "Israel’s Somaliland Play Against Turkey Doomed To Fail – OpEd - Eurasia Review",
+   "source": "Eurasia Review",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSXJhZzRxUm9wTmJSYm9TcVVyVEt0XzJjbkl0d3gteDJYRUhEaTV3c0VhQ29ZSkRlYnJ4cmpiSzZRb0hhNGV1QloxbXBVVDJJV01rX1V0ZFZUR0VxSkk3LUoyZWZtZ1p6bUJDWktVZmZWMG5Tbm8yeWZOQ0Zvd0VVN1dVXzdOYm9EeXl4QldxUEFxOGNWNmhTQ1ZSU2UwdDQ?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [
+    "Turkey"
+   ],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "730a85e89771",
    "date": "2026-01-03",
    "title": "MEA FactCheck flags fake posts on PM Modi–Somaliland talks, denies recognition claims - The New Indian Express",
@@ -15121,6 +15293,48 @@
     "recognition",
     "military",
     "economic"
+   ],
+   "score": 2,
+   "origin": "scraped"
+  },
+  {
+   "id": "085acbf98c4a",
+   "date": "2025-12-31",
+   "title": "Report: Somaliland agreed to receive displaced Gazans in exchange for Israeli recognition - Haaretz",
+   "source": "Haaretz",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOQ1dHc1ZzeHM4VU1WQlQ3ZHA0UzNJNVJHWHlPbktnckk2dFhFc2llN3Z5T2ZoNkFFUGZ5NGgxMlJxUGlzajJOWG03OTZMMXU3MHhmd3hWd3hkaGZOOUJSVFhKSl9kNzFwZmRDSXNDUndaMUlPeXlYbERILWVqWHlrZUdFQlRYdHhBNUtwNHc1aTU2SGVqcVpXVl9ocGlzdjIxVlcwZnlkRXVHb3gxektPeWdMb1ExeEF6Q294eTRfYTRUeXlrQjRYM1dMT1RtM1RVclJnTGZfTXNoN2F5LUhWanlYcUlUNHVMR1NXYlUyOFk2dmw3N3dWQ0REMHpCYmNCQ0ZBRVl4NFBzV3JneGwzaC1EYklpdEIyUjBYUw?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition",
+    "economic"
+   ],
+   "score": 2,
+   "origin": "scraped"
+  },
+  {
+   "id": "92ed876a507e",
+   "date": "2025-12-31",
+   "title": "Israel recognised Somaliland in exchange for base, Palestinian displacement: Somalia's Mohamud - TRT World",
+   "source": "TRT World",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EMU9vLUpxSUZDTnJsckJIcTBfUDhWSy1INU9mZGMxVHMwTzk1LUYwUzB0bTN6VGtyVmdTcWdNMVEwcXRBM0JTN25NbTRLa2xkVlN3N3dHNlU?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition",
+    "military"
    ],
    "score": 2,
    "origin": "scraped"
@@ -15958,6 +16172,27 @@
    "others": [],
    "dyads": [
     "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 2,
+   "origin": "scraped"
+  },
+  {
+   "id": "a1a6ef15e153",
+   "date": "2025-12-27",
+   "title": "President Trump Dismisses Claims of Intention to Recognize Somaliland Region of Somalia - Somali National News Agency",
+   "source": "Somali National News Agency",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTXVybkU1a0dfQUE2QjdZS0x4SThLbC02ZE9aUTZDTWVNRDBTQno1OWFxa0VPT2pRV0pUMEFaZzFCenlzS2FZVVpwQ0pUOC04d1RvdGw0UU55WGdnbnMwb2I2eTh2Vm9LWG14cWNEMm1oSFl1WUJaN0tHVHRjQ3RRTEVPZXl3dXhwUGhITUFFbVMzbFFraUVral9iYk05V1laNmk5b2NHU3hTdkdZdW5xd0gtWGVPUQ?oc=5",
+   "actors": [
+    "SL"
+   ],
+   "others": [
+    "USA"
+   ],
+   "dyads": [
+    "SL-only"
    ],
    "types": [
     "recognition"
