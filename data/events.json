@@ -1,6 +1,68 @@
 {
- "updated": "2026-12-30T11:53:09+00:00",
+ "updated": "2026-12-31T12:20:02+00:00",
  "events": [
+  {
+   "id": "b12ae49327ac",
+   "date": "2026-12-31",
+   "title": "Trump’s Remittance Ban: Somaliland’s Next Test of Economic Sovereignty - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM01hMGhiNXZ3dUh4SmlDTWYzY194eTBLdFMtU1FNS2otXzVNcW1tbzhrbVA5X0Nmd1pVTnVvYy03R2dzUjZkRDl1eHNCTTFYRHNYaDN6S3JGYlU0ZHR0YlludThvaHE3ZWNuMFZoaEE5U2d2XzZ2c085dDNGUmd4dkNrR3MwUzYwUm1KZUJoWGh5T1lNN0JOMkU5SEhsWE1QZUE?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [
+    "USA"
+   ],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "b9889e17097c",
+   "date": "2026-12-31",
+   "title": "Somaliland launches direct shipping service between Berbera and UAE’s Khor Fakkan port - Hiiraan Online",
+   "source": "Hiiraan Online",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSlNDc1NLeVdxQS10ZGRBMXZKRTBLS3BUSVhkLWI5Q2hSWGY3eG5PeGxLc3BvaE5YZW92c01FLUU3b2l4RGJ3U2R2YTVTNkdySVNxdThISTdScXBmbDJHZ09xTFB5SFRVYjYydlI1cHhPSG5uYWozQVN5UnRwVWFRaVJBb0dFdW0zZy0wRDRZdkxEbFJDdmRsVG5SSHYxZ081TVpfTlV5czA1UVhFd0lCSlJXbTlNNG9RMDBtclhHdTZxV3NvQkhLWWNYbUdXdHpaLWc?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "economic"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "c7e07ee4284e",
+   "date": "2026-12-31",
+   "title": "Israel strikes Hezbollah weapons shipment, flydubai co-pilot faces trial and UAE to welcome 2027",
+   "source": "thenationalnews.com",
+   "url": "https://www.thenationalnews.com/podcasts/trending-middle-east/2026/12/31/israel-strikes-hezbollah-weapons-shipment-flydubai-co-pilot-faces-trial-and-uae-welcomes-2027/",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "threat"
+   ],
+   "score": -2,
+   "origin": "scraped"
+  },
   {
    "id": "51e775c0ab4f",
    "date": "2026-12-30",
@@ -109,6 +171,66 @@
     "threat"
    ],
    "score": -4,
+   "origin": "scraped"
+  },
+  {
+   "id": "425fe18cb401",
+   "date": "2026-12-30",
+   "title": "Somaliland president set for 2029 nomination after securing Israeli recognition - The Jerusalem Post",
+   "source": "The Jerusalem Post",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pdTlhWi1INDRheDk2bDdNeDBLYWVVTjZ6M2xTeTV6Vk5UQnF6WEFOR1VoLUphZjFCa21DNmxHeERpQUJjZ25TNElUUmR5bTNUSk9WdVVrQmpYdE5TVGhn?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "recognition"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "1757788143a7",
+   "date": "2026-12-30",
+   "title": "Somaliland President Irro expects nomination for 2029 elections — Jerusalem Post - UA.NEWS",
+   "source": "UA.NEWS",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOW9SdWdScnJ5aG9yRG1TZmhjdzR3b2ZkY3FQaHBmNzBwVXFybnhhZXF4NDJ4UWNNS3RFTHhMNW9qTjNKbm5DRDZUM2dSZWI5enh2bVF0RmpXaWhrMmtFWHk4b1l1akRkekpLTC1UTjkxcEFrVVY5N193VUY4azNNaGdLUDBES3c3SzdHcU1SZTVJaURrWmtwRVphX1c3dzkxTFdoTlhCaFlwWnRlWVVKV2VBemY?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "a48d468e2313",
+   "date": "2026-12-30",
+   "title": "Somaliland launches new direct shipping line between Berbera Port and the UAE - The Tanzania Times",
+   "source": "The Tanzania Times",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUlY0dWV4a1phNFhCYlEtb0h2WDBJYWlyeG5sd21zbDBNYkZrSXpHcGxZeXZ1NGhLRGFTNktXek9CbGJWUnhyTTMtM05vdTBrTnRmbTJjNDlfNTE2M2dGNV84TEdHNkVpYUhFS1A1RWV3QkJ3VFMxV01jVkk2SlA1VEt1TXNYa2VTM1NyZ0NUX1dwUmw1U0R6a0ZJa29PdEpfRmM0anpCdWJ4UU9yTk03U2pn?oc=5",
+   "actors": [
+    "SL",
+    "UAE"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-UAE"
+   ],
+   "types": [
+    "economic"
+   ],
+   "score": 0,
    "origin": "scraped"
   },
   {
@@ -11019,6 +11141,26 @@
    "id": "8291743a89cd",
    "date": "2026-05-22",
    "title": "Israel Pulls Somaliland Into Red Sea Rivalries - الحرة",
+   "source": "الحرة",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBkdlptMG4ydDhSc2J4b21nWjBZb2Z1MjBISVVXTTl5VWpVRDdjRnB1MXBHdGdnMEdRZnFuOTZXeDBuQQ?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "998102cb1256",
+   "date": "2026-05-22",
+   "title": "Israel Pulls Somaliland Into Red Sea Rivalries | Alhurra - الحرة",
    "source": "الحرة",
    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBkdlptMG4ydDhSc2J4b21nWjBZb2Z1MjBISVVXTTl5VWpVRDdjRnB1MXBHdGdnMEdRZnFuOTZXeDBuQQ?oc=5",
    "actors": [
