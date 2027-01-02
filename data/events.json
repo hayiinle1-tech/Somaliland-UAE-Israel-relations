@@ -1,6 +1,131 @@
 {
- "updated": "2027-01-01T12:50:03+00:00",
+ "updated": "2027-01-02T11:29:54+00:00",
  "events": [
+  {
+   "id": "70b4a8df639a",
+   "date": "2027-01-02",
+   "title": "At least six children killed in renewed US-Israeli attacks on Iran, official says",
+   "source": "middleeasteye.net",
+   "url": "https://www.middleeasteye.net/news/children-among-fatalities-renewed-us-israeli-strikes-iran-including-one-year-old-infant",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [
+    "USA",
+    "Saudi"
+   ],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "military",
+    "economic",
+    "threat"
+   ],
+   "score": -4,
+   "origin": "scraped"
+  },
+  {
+   "id": "c29d8197eb80",
+   "date": "2027-01-02",
+   "title": "Burnham urged Trump not to strike Iran. Will the US use Britain's bases to do so?",
+   "source": "middleeasteye.net",
+   "url": "https://www.middleeasteye.net/news/iran-war-burnham-urged-trump-not-strike-will-us-use-britain-bases",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [
+    "USA",
+    "Saudi"
+   ],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "diplomatic",
+    "military",
+    "economic",
+    "threat"
+   ],
+   "score": -1,
+   "origin": "scraped"
+  },
+  {
+   "id": "d035fc05f82f",
+   "date": "2027-01-02",
+   "title": "Iran's Pezeshkian vows 'crushing' response to US-Israeli attacks",
+   "source": "middleeasteye.net",
+   "url": "https://www.middleeasteye.net/news/irans-pezeshkian-vows-crushing-response-us-israeli-attacks",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [
+    "USA",
+    "Saudi"
+   ],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "diplomatic",
+    "military",
+    "economic",
+    "threat"
+   ],
+   "score": -6,
+   "origin": "scraped"
+  },
+  {
+   "id": "86f5b5b04186",
+   "date": "2027-01-02",
+   "title": "Jordan says seven missiles intercepted as IRGC hits bases in Saudi, UAE",
+   "source": "middleeasteye.net",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/jordan-says-seven-missiles-intercepted-irgc-hits-bases-saudi-uae",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [
+    "USA",
+    "Saudi"
+   ],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "recognition",
+    "military",
+    "economic",
+    "condemnation",
+    "threat",
+    "external-pressure"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "df620360634b",
+   "date": "2027-01-01",
+   "title": "The Blogs: Israel–Somaliland: Building Partnership - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81TWdKR3p2bmJYV2FISVdQbW5laXNlRnZNT2tocFlpTmFKdDI1VTU1NWNiUGNkYmR2azRpQUhnaHBzcmluS00zb3lHZTQxR01hTkJhQ21Wc2VvRGZWLWpCVjNFdjBNcWxIcmtSWkY4Tnp4cEpORUgwWThpNA?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 2,
+   "origin": "scraped"
+  },
   {
    "id": "b12ae49327ac",
    "date": "2026-12-31",
@@ -8045,6 +8170,28 @@
    "origin": "scraped"
   },
   {
+   "id": "7338b27519d9",
+   "date": "2026-09-18",
+   "title": "From Hargeisa to Washington: Somaliland Makes Its Strategic Case to America - The Times of Israel",
+   "source": "The Times of Israel",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcEVGUndtT1NOcjdwRmdGZnNjdG50RjNPeU04Qnpkek9UU0I3cWZhRXpzeWJXR0E0NWhnUkFVWGU2MnhoN0gxTDZHbmtTMkd0WkJJdGd4eDlGbFg2bERVUEZRaEJqd1JBTGtERzF1R0JrX2RhV3dvSUpMc19VVDhBSHI4OTZsNmpSSm1BSmVMVXM4ZXNuV3VvRTROTmJFWlhzSkNlcm8wUEF3T2c?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [
+    "USA"
+   ],
+   "dyads": [
+    "SL-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
    "id": "06172b9a965a",
    "date": "2026-09-17",
    "title": "To Stop the Houthis, Recognize Somaliland and South Arabia - Middle East Forum",
@@ -9386,6 +9533,29 @@
     "recognition"
    ],
    "score": 2,
+   "origin": "scraped"
+  },
+  {
+   "id": "5d5789581d13",
+   "date": "2026-07-28",
+   "title": "DW News. . The US-Israel war against Iran could have been a chance to reunite the two Gulf monarchies and former allies, the United Arab Emirates (UAE) and Saudi Arabia. Instead, their rivalry is deepening. Here’s why. #geoboard #dwgeopolitics - Facebook",
+   "source": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVE16aEVlMVFHajlRZjBJUU5VTkl6Y3QyeHBSSzMyMzgyeFdsdUhoYW9qNUtuckNxc3FydmxfY0tPX1RXN2gyRnRJOWlpTWZQSXZGUHQxOTNTdG52dmFwSXl4NFVkUWdsanJFelpTaTM5V0UtREExNVB1b3NhTzJUR0N3UllBVkdDZ2pSQWtVbGhfVXAzVEFmNUVjWDZMMFJ6R3VJUUhDOW4tZWloRk5DZnAweml5T0VGUjlQMkxoanB3OXlHbEtDQnFDN0xETlUwZ2xQZTJzS0pVWmNueE9ITg?oc=5",
+   "actors": [
+    "UAE",
+    "IL"
+   ],
+   "others": [
+    "USA",
+    "Saudi"
+   ],
+   "dyads": [
+    "UAE-IL"
+   ],
+   "types": [
+    "other"
+   ],
+   "score": 0,
    "origin": "scraped"
   },
   {
@@ -12439,6 +12609,26 @@
    "others": [],
    "dyads": [
     "SL-UAE"
+   ],
+   "types": [
+    "economic"
+   ],
+   "score": 0,
+   "origin": "scraped"
+  },
+  {
+   "id": "f2d94e497f1e",
+   "date": "2026-03-06",
+   "title": "Somaliland's Israel deal could put Berbera port at risk - ET Infra",
+   "source": "ET Infra",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONHFOU0dlNlR2ZFRiUWl5SnF3MTdya0NWNjlXZG9pY0IwTGN6Yk9PU2F6UzF5WVBib3E0RkZ0WUlkR0NRbmFGZXF1ejhoZXNTSkIxenpGS1g3ejB2b2xaNFppOUtQR2JjZ3hrdkEtRkh5NTQyTlQ5TFZLVExrWW5zYWNaS2Zrd2tISHpyem0tOTVVb0RyR19hc1l0MHpKNV9meExNaFo5Njl4RDVLVThiRVhYSGhOVVJXN1dYbTRGejAwWEV1OGx1akdlMUVhQWFNaTN4NkJQN2g4c2xQb0VxU29pMNIB6AFBVV95cUxOUWZPS29ZNEpIa3ZsRlRjZGdCbGZHNGQzNHhEWGp5NW9xMW5CQjJkTWROVEVhQWtFUzRfSXRzVHBXcXBIVnN6UXpTc1AzcHlDU1ZrbXp5NXRUczctN1lreVoxb3pLMWVMNzFhYkgwU096cVVCTzhQV1JwY0RCNGdEd3YwbHl2bXhmZjdYNVJaaVhudVJsY2RSZmIzODJVS0dPSk1tZUg4QVA5cFJhLUR4YmJseEVzazc3TFppTkNtMGI4VHp5TUpFa1lvd1FXcFYyRGxKbmtCV2lGeE1ldE5Ob2ljT0JOY3NZ?oc=5",
+   "actors": [
+    "SL",
+    "IL"
+   ],
+   "others": [],
+   "dyads": [
+    "SL-IL"
    ],
    "types": [
     "economic"
